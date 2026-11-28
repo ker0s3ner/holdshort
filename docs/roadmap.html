@@ -34,11 +34,23 @@
     <div class="roadmap-col">
       <span class="tag now">Shipped recently</span>
       <ul>
-        <li>A real Approach position — arrivals fly a ~18nm final with a real
-          altitude/speed/heading profile instead of spawning straight onto the
-          runway, vectoring clearances (heading, altitude, speed, cleared
-          approach), a CRC-style abbreviated command entry, and its own
-          range-ring radar scope</li>
+        <li>Approach position — arrivals fly in from about 18nm with an
+          altitude/speed/heading profile and can be vectored with heading,
+          altitude, speed, and approach clearances</li>
+        <li>Center position and a wide-range Center Radar view. Departures remain
+          under Center after climb-out, turn direct to their filed destination, and
+          can be vectored or resumed direct through a 150NM local training area.
+          Center datablocks show filed routes, and procedural traffic uses regional
+          destinations from the 154-airport catalog.
+          Center can issue <code>DCT &lt;ICAO&gt;</code> to route through an airport within the
+          150NM training area before resuming direct to the filed destination.
+          Full en-route routes, sector boundaries, and inter-center handoffs are
+          still future work.</li>
+        <li>Delivery position for engine-start and pushback clearances. The old
+          Ramp profile remains supported as an alias.</li>
+        <li>Five CRC-inspired display modes: SAID reference, ASDE-X/SMR, Tower Cab,
+          STARS terminal radar, and ERAM Center radar. The SAID-style view shows transponder
+          tracks as a non-interactive surface reference; Tower Cab uses satellite imagery and marks mapped control-tower positions.</li>
         <li>Real position separation — ground can't issue a takeoff clearance just
           because the button exists; the backend checks who's actually responsible
           for an aircraft in its current phase</li>
@@ -60,16 +72,18 @@
           its own final independently</li>
         <li>A write API for plugins — issuing clearances from plugin code, not
           just reading telemetry (a real sandboxing/trust problem on its own)</li>
-        <li>More airports and countries, prioritized by request</li>
+        <li>More airport layouts and countries, prioritized by request. The
+          current catalog has 154 airports across 15 countries; Burbank is bundled
+          and the rest are installed on demand.</li>
         <li>Richer flight-strip/flight-plan data (squawk, route, remarks)</li>
       </ul>
     </div>
     <div class="roadmap-col">
       <span class="tag later">Later</span>
       <ul>
-        <li>Center/en-route control, beyond the terminal area Approach now covers
-          — a genuinely separate simulation domain (navaids, airways, sector
-          boundaries), not an extension of what exists</li>
+        <li>Complete en-route Center simulation: larger flight routes, sector
+          boundaries, realistic handoff flow, and traffic that continues beyond
+          the airport-area simulation</li>
         <li>Shared multiplayer sessions (a VATSIM-style shared network between
           separate Holdshort instances) — the World Traffic Map plugin is a preview
           of what this could look like, but today it only sees your own local

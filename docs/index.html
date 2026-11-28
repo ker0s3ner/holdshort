@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Holdshort — a ground-ops ATC simulator</title>
-<meta name="description" content="Holdshort is a ground-operations ATC simulator with real-world taxiway and runway geometry, A* taxi routing, procedural AI traffic, and voice-driven clearances." />
+<title>Holdshort — airport and radar ATC simulator</title>
+<meta name="description" content="Holdshort is an airport ATC simulator with real-world airport layouts, surface and tower views, terminal radar, a local-area Center scope, AI traffic, and voice-driven clearances." />
 <link rel="icon" href="assets/favicon.ico" />
 <link rel="stylesheet" href="style.css" />
 </head>
@@ -26,12 +26,12 @@
 <main>
   <section class="hero">
     <img src="assets/icon.png" class="icon-lg" alt="" />
-    <h1>Ground control, for real airports.</h1>
+    <h1>Airport control, built around real layouts.</h1>
     <p class="lede">
-      A ground-operations ATC simulator built on real-world taxiway, runway, and gate
-      geometry pulled straight from OpenStreetMap — with A* taxi routing, a full
-      ground/tower clearance state machine, procedural AI traffic, and voice-driven
-      clearances you speak and hear like a real cab.
+      A desktop ATC simulator with real-world runway and mapped taxiway, gate, apron, and tower
+      data from OpenStreetMap. Work Delivery, Ground, Tower, Approach, or the local-area
+      Center position; issue clearances by voice or command line; and watch AI traffic
+      move through the airport.
     </p>
     <div class="btn-row">
       <a class="btn" href="https://github.com/ker0s3ner/holdshort/releases/latest">Download for macOS</a>
@@ -54,9 +54,10 @@
       data, not a hand-drawn approximation.</p>
     </div>
     <div class="card">
-      <h3>Full clearance state machine</h3>
-      <p>Pushback, taxi, hold short, line up and wait, takeoff, landing rollout,
-      gate arrival — every step is a real clearance you issue and the aircraft obeys.</p>
+      <h3>Delivery through Tower</h3>
+      <p>Delivery handles engine start and pushback, Ground handles taxi, and Tower
+      handles runway use. Aircraft follow the clearance state machine through gate,
+      taxi, takeoff, arrival, and rollout.</p>
     </div>
     <div class="card">
       <h3>Voice in, voice out</h3>
@@ -64,15 +65,20 @@
       pilots read them back in natural, NATO-aware synthesized speech.</p>
     </div>
     <div class="card">
-      <h3>Unplayed positions automate</h3>
-      <p>Only working Ground? Ramp and Tower keep traffic moving on their own so
-      nothing gets stuck waiting on a controller who isn't there.</p>
+      <h3>Unworked positions automate</h3>
+      <p>AI controllers handle positions you are not working, so departures and
+      arrivals keep moving in a single-position session.</p>
     </div>
     <div class="card">
-      <h3>Three real views</h3>
-      <p>A Surface Movement Radar plan display, a Tower Cab view rendered over
-      real satellite imagery with a weather-visibility ring, and an Approach
-      radar scope with range rings for vectoring arrivals in.</p>
+      <h3>Five CRC-inspired display modes</h3>
+      <p>SAID reference, ASDE-X/SMR surface, Tower Cab, STARS terminal radar, and
+      ERAM Center radar views. SAID is a non-interactive reference view; CRC-inspired
+      controls include range, rotation, quick looks, datablocks, and abbreviated
+      commands. Center tracks departures through a 150NM training area with
+      filed-route overlays, direct-to-destination guidance, vectors, and direct-to-fix
+      commands (<code>DCT &lt;ICAO&gt;</code>) that resume toward the filed destination when reached. See the
+      <a href="https://docs.virtualnas.net/crc/overview/">CRC display overview</a>
+      for the systems that inspired these modes.</p>
     </div>
     <div class="card">
       <h3>Procedural, regional traffic</h3>
@@ -83,9 +89,10 @@
 
   <h2>Coverage</h2>
   <p>
-    Holdshort currently ships <strong>48 airports across 14 countries</strong>, each
-    with real converted surface data. See the <a href="coverage.html">coverage map</a>
-    for the full breakdown, or jump straight to the <a href="roadmap.html">roadmap</a>
+    Holdshort currently offers <strong>154 airports across 15 countries</strong> for
+    download. Hollywood Burbank is bundled; the others are installed on demand. See
+    the <a href="coverage.html">coverage map</a>
+    for the full breakdown, or see the <a href="roadmap.html">roadmap</a>
     to see what's being worked on next.
   </p>
 </main>

@@ -103,6 +103,7 @@ export interface AircraftSnapshot {
   is_speaking: boolean;
   altitude_ft: number;
   assigned_heading_deg: number | null;
+  direct_to_fix?: string | null;
   assigned_altitude_ft: number | null;
   assigned_speed_kt: number | null;
   cleared_approach: boolean;
@@ -168,6 +169,8 @@ export type Clearance =
   | "GoAround"
   | "CancelClearance"
   | { Vector: { heading_deg: number } }
+  | "DirectToDestination"
+  | { DirectToFix: { fix: string } }
   | { DescendAndMaintain: { altitude_ft: number } }
   | { ClimbAndMaintain: { altitude_ft: number } }
   | { AssignSpeed: { speed_kt: number } }

@@ -38,7 +38,7 @@ export interface CommandResult {
 }
 
 const HELP =
-  "HDG 090 · ALT 8000/A080/FL180 · SPD 210 · CA · leading callsign slews · " +
+  "HDG 090 · ALT 8000/A080/FL180 · SPD 210 · DCT [ICAO]|DEST · CA · leading callsign slews · " +
   "PT <pos> · MSG <pos|ALL> <text> · QL <pos|OFF> · DB ALL|SEL|OFF · RINGS ON|OFF · " +
   "LEN 6-40 · DIR 0-359 · R 20 · ROT 030 · VIS 15 · PS SAVE|LOAD|DEL|LIST <name>";
 
@@ -142,7 +142,7 @@ export async function runCommand(raw: string, ctx: CommandContext): Promise<Comm
     case "R":
     case "RNG":
     case "RANGE": {
-      if (ctx.scope !== "approach") return { ok: false, message: "! RANGE ONLY ON APP SCOPE" };
+      if (ctx.scope !== "approach" && ctx.scope !== "center") return { ok: false, message: "! RANGE ONLY ON RADAR SCOPE" };
       const n = parseFloat(tokens[1] ?? "");
       if (!Number.isFinite(n) || n < 1 || n > 400) return { ok: false, message: "? R 1-400" };
       patchScopeSettings({ rangeNm: Math.round(n) });
@@ -150,7 +150,7 @@ export async function runCommand(raw: string, ctx: CommandContext): Promise<Comm
     }
 
     case "ROT": {
-      if (ctx.scope !== "approach") return { ok: false, message: "! ROT ONLY ON APP SCOPE" };
+      if (ctx.scope !== "approach" && ctx.scope !== "center") return { ok: false, message: "! ROT ONLY ON RADAR SCOPE" };
       const n = parseFloat(tokens[1] ?? "");
       if (!Number.isFinite(n) || n < 0 || n > 359) return { ok: false, message: "? ROT 0-359" };
       patchScopeSettings({ rotationDeg: Math.round(n) });
@@ -250,6 +250,14 @@ export async function runCommand(raw: string, ctx: CommandContext): Promise<Comm
   const aCompact = /^A(\d{3})$/.exec(cmd);
   const aFeet = /^A(\d{4})$/.exec(cmd);
   const flMatch = /^FL(\d{2,3})$/.exec(cmd);
+
+  if (cmd === "DCT" && /^[A-Z0-9]{4}$/.test(arg) && arg !== "DEST") {
+    return invoke({ DirectToFix: { fix: arg } }, `DCT ${arg}`);
+  }
+
+  if (cmd === "DCT" || cmd === "DIRECT") {
+    return invoke("DirectToDestination", "DCT DEST");
+  }
 
   if (cmd === "HDG" || hMatch) {
     const deg = parseFloat(hMatch ? hMatch[1] : arg);

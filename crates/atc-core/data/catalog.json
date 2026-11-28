@@ -1,8 +1,183 @@
 [
   {
-    "icao": "EDDF",
-    "name": "Frankfurt Airport",
-    "region": "Germany"
+    "icao": "EKAE",
+    "name": "Ærø Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKAH",
+    "name": "Aarhus Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKAT",
+    "name": "Anholt Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKBI",
+    "name": "Billund Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKCH",
+    "name": "Copenhagen Kastrup Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKEB",
+    "name": "Esbjerg Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKHG",
+    "name": "Herning Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKKA",
+    "name": "Karup Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKKL",
+    "name": "Kalundborg Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKLS",
+    "name": "Læsø Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKLV",
+    "name": "Lemvig Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKMB",
+    "name": "Lolland Falster/Maribo Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKNM",
+    "name": "Morsø Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKOD",
+    "name": "Hans Christian Andersen Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKPB",
+    "name": "Kruså-Padborg Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKRD",
+    "name": "Randers Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKRK",
+    "name": "Copenhagen Roskilde Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKRN",
+    "name": "Bornholm Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKRS",
+    "name": "Ringsted Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKSB",
+    "name": "Sønderborg Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKSN",
+    "name": "Sindal Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKSP",
+    "name": "Vojens/Skrydstrup Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKSS",
+    "name": "Samsø Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKST",
+    "name": "Sydfyn/Tåsinge Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKSV",
+    "name": "Skive Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKTD",
+    "name": "Tønder Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKTS",
+    "name": "Thisted Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKVB",
+    "name": "Viborg Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKVD",
+    "name": "Kolding/Vamdrup Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKVH",
+    "name": "Vesthimmerland Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKVJ",
+    "name": "Stauning Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EKYT",
+    "name": "Aalborg Airport",
+    "region": "Denmark"
+  },
+  {
+    "icao": "EEEI",
+    "name": "Ämari Air Base",
+    "region": "Estonia"
+  },
+  {
+    "icao": "EEKA",
+    "name": "Kärdla Airport",
+    "region": "Estonia"
+  },
+  {
+    "icao": "EEKE",
+    "name": "Kuressaare Airport",
+    "region": "Estonia"
+  },
+  {
+    "icao": "EEPU",
+    "name": "Pärnu Airport",
+    "region": "Estonia"
   },
   {
     "icao": "EETN",
@@ -10,8 +185,83 @@
     "region": "Estonia"
   },
   {
+    "icao": "EETU",
+    "name": "Tartu Airport",
+    "region": "Estonia"
+  },
+  {
+    "icao": "EFET",
+    "name": "Enontekiö Airport",
+    "region": "Finland"
+  },
+  {
     "icao": "EFHK",
     "name": "Helsinki-Vantaa Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFIV",
+    "name": "Ivalo Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFJO",
+    "name": "Joensuu Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFJY",
+    "name": "Jyväskylä Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFKE",
+    "name": "Kemi-Tornio Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFKI",
+    "name": "Kajaani Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFKK",
+    "name": "Kokkola-Pietarsaari Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFKS",
+    "name": "Kuusamo Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFKT",
+    "name": "Kittilä Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFKU",
+    "name": "Kuopio Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFLP",
+    "name": "Lappeenranta Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFMA",
+    "name": "Mariehamn Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFOU",
+    "name": "Oulu Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFPO",
+    "name": "Pori Airport",
     "region": "Finland"
   },
   {
@@ -20,14 +270,434 @@
     "region": "Finland"
   },
   {
-    "icao": "LFPG",
-    "name": "Paris Charles de Gaulle Airport",
-    "region": "France"
+    "icao": "EFSA",
+    "name": "Savonlinna Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFSI",
+    "name": "Seinäjoki Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFSO",
+    "name": "Sodankylä Airport",
+    "region": "Finland"
   },
   {
     "icao": "EFTP",
     "name": "Tampere-Pirkkala Airport",
     "region": "Finland"
+  },
+  {
+    "icao": "EFTU",
+    "name": "Turku Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFUT",
+    "name": "Utti Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFVA",
+    "name": "Vaasa Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "LFBD",
+    "name": "Bordeaux-Mérignac Airport",
+    "region": "France"
+  },
+  {
+    "icao": "LFBO",
+    "name": "Toulouse-Blagnac Airport",
+    "region": "France"
+  },
+  {
+    "icao": "LFKB",
+    "name": "Bastia Poretta Airport",
+    "region": "France"
+  },
+  {
+    "icao": "LFKJ",
+    "name": "Ajaccio Napoleon Bonaparte Airport",
+    "region": "France"
+  },
+  {
+    "icao": "LFLC",
+    "name": "Clermont-Ferrand Auvergne Airport",
+    "region": "France"
+  },
+  {
+    "icao": "LFLL",
+    "name": "Lyon-Saint Exupéry Airport",
+    "region": "France"
+  },
+  {
+    "icao": "LFML",
+    "name": "Marseille Provence Airport",
+    "region": "France"
+  },
+  {
+    "icao": "LFMN",
+    "name": "Nice Côte d’Azur Airport",
+    "region": "France"
+  },
+  {
+    "icao": "LFMT",
+    "name": "Montpellier-Méditerranée Airport",
+    "region": "France"
+  },
+  {
+    "icao": "LFPG",
+    "name": "Paris Charles de Gaulle Airport",
+    "region": "France"
+  },
+  {
+    "icao": "LFQQ",
+    "name": "Lille Airport",
+    "region": "France"
+  },
+  {
+    "icao": "LFRN",
+    "name": "Rennes-Saint-Jacques Airport",
+    "region": "France"
+  },
+  {
+    "icao": "LFRS",
+    "name": "Nantes Atlantique Airport",
+    "region": "France"
+  },
+  {
+    "icao": "LFST",
+    "name": "Strasbourg Airport",
+    "region": "France"
+  },
+  {
+    "icao": "EDDB",
+    "name": "Berlin Brandenburg Airport",
+    "region": "Germany"
+  },
+  {
+    "icao": "EDDF",
+    "name": "Frankfurt Airport",
+    "region": "Germany"
+  },
+  {
+    "icao": "EDDH",
+    "name": "Hamburg Airport",
+    "region": "Germany"
+  },
+  {
+    "icao": "EDDK",
+    "name": "Cologne Bonn Airport",
+    "region": "Germany"
+  },
+  {
+    "icao": "EDDL",
+    "name": "Düsseldorf Airport",
+    "region": "Germany"
+  },
+  {
+    "icao": "EDDM",
+    "name": "Munich Airport",
+    "region": "Germany"
+  },
+  {
+    "icao": "EDDN",
+    "name": "Nuremberg Airport",
+    "region": "Germany"
+  },
+  {
+    "icao": "EDDP",
+    "name": "Leipzig/Halle Airport",
+    "region": "Germany"
+  },
+  {
+    "icao": "EDDS",
+    "name": "Stuttgart Airport",
+    "region": "Germany"
+  },
+  {
+    "icao": "EDDV",
+    "name": "Hannover Airport",
+    "region": "Germany"
+  },
+  {
+    "icao": "EDDW",
+    "name": "Bremen Airport",
+    "region": "Germany"
+  },
+  {
+    "icao": "EICK",
+    "name": "Cork Airport",
+    "region": "Ireland"
+  },
+  {
+    "icao": "EIDW",
+    "name": "Dublin Airport",
+    "region": "Ireland"
+  },
+  {
+    "icao": "EINN",
+    "name": "Shannon Airport",
+    "region": "Ireland"
+  },
+  {
+    "icao": "RJTT",
+    "name": "Tokyo Haneda Airport",
+    "region": "Japan"
+  },
+  {
+    "icao": "EVLA",
+    "name": "Liepāja International Airport",
+    "region": "Latvia"
+  },
+  {
+    "icao": "EVRA",
+    "name": "Riga International Airport",
+    "region": "Latvia"
+  },
+  {
+    "icao": "EVTA",
+    "name": "Jūrmala Airport",
+    "region": "Latvia"
+  },
+  {
+    "icao": "EYKA",
+    "name": "Kaunas Airport",
+    "region": "Lithuania"
+  },
+  {
+    "icao": "EYPA",
+    "name": "Palanga International Airport",
+    "region": "Lithuania"
+  },
+  {
+    "icao": "EYSA",
+    "name": "Šiauliai International Airport",
+    "region": "Lithuania"
+  },
+  {
+    "icao": "EYSB",
+    "name": "Barysiai Airfield",
+    "region": "Lithuania"
+  },
+  {
+    "icao": "EYVI",
+    "name": "Vilnius Airport",
+    "region": "Lithuania"
+  },
+  {
+    "icao": "ENAL",
+    "name": "Ålesund Airport, Vigra",
+    "region": "Norway"
+  },
+  {
+    "icao": "ENAN",
+    "name": "Andøya Airport, Andenes",
+    "region": "Norway"
+  },
+  {
+    "icao": "ENAT",
+    "name": "Alta Airport",
+    "region": "Norway"
+  },
+  {
+    "icao": "ENBO",
+    "name": "Bodø Airport",
+    "region": "Norway"
+  },
+  {
+    "icao": "ENBR",
+    "name": "Bergen Flesland Airport",
+    "region": "Norway"
+  },
+  {
+    "icao": "ENCN",
+    "name": "Kristiansand Airport, Kjevik",
+    "region": "Norway"
+  },
+  {
+    "icao": "ENDU",
+    "name": "Bardufoss Airport",
+    "region": "Norway"
+  },
+  {
+    "icao": "ENEV",
+    "name": "Harstad/Narvik Airport, Evenes",
+    "region": "Norway"
+  },
+  {
+    "icao": "ENFL",
+    "name": "Florø Airport",
+    "region": "Norway"
+  },
+  {
+    "icao": "ENGM",
+    "name": "Oslo Gardermoen Airport",
+    "region": "Norway"
+  },
+  {
+    "icao": "ENHD",
+    "name": "Haugesund Airport, Karmøy",
+    "region": "Norway"
+  },
+  {
+    "icao": "ENKB",
+    "name": "Kristiansund Airport, Kvernberget",
+    "region": "Norway"
+  },
+  {
+    "icao": "ENKR",
+    "name": "Kirkenes Airport, Høybuktmoen",
+    "region": "Norway"
+  },
+  {
+    "icao": "ENML",
+    "name": "Molde Airport, Årø",
+    "region": "Norway"
+  },
+  {
+    "icao": "ENNA",
+    "name": "Lakselv Airport, Banak",
+    "region": "Norway"
+  },
+  {
+    "icao": "ENSB",
+    "name": "Svalbard Airport, Longyear",
+    "region": "Norway"
+  },
+  {
+    "icao": "ENTC",
+    "name": "Tromsø Airport, Langnes",
+    "region": "Norway"
+  },
+  {
+    "icao": "ENTO",
+    "name": "Sandefjord Airport, Torp",
+    "region": "Norway"
+  },
+  {
+    "icao": "ENVA",
+    "name": "Trondheim Vaernes Airport",
+    "region": "Norway"
+  },
+  {
+    "icao": "ENZV",
+    "name": "Stavanger Sola Airport",
+    "region": "Norway"
+  },
+  {
+    "icao": "ESGG",
+    "name": "Gothenburg Landvetter Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESGJ",
+    "name": "Jönköping Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESMQ",
+    "name": "Kalmar Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESMS",
+    "name": "Malmo Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESMX",
+    "name": "Växjö Småland Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESNQ",
+    "name": "Kiruna Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESNS",
+    "name": "Skellefteå Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESNU",
+    "name": "Umeå Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESNX",
+    "name": "Arvidsjaur Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESNZ",
+    "name": "Åre Östersund Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESOE",
+    "name": "Örebro Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESOK",
+    "name": "Karlstad Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESOW",
+    "name": "Stockholm Västerås Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESPA",
+    "name": "Luleå Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESSA",
+    "name": "Stockholm Arlanda Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESSB",
+    "name": "Stockholm Bromma Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESSD",
+    "name": "Borlänge Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESSU",
+    "name": "Eskilstuna Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESSV",
+    "name": "Visby Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESUT",
+    "name": "Hemavan Tärnaby Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "LTFM",
+    "name": "Istanbul Airport",
+    "region": "Turkey"
+  },
+  {
+    "icao": "OMDB",
+    "name": "Dubai International Airport",
+    "region": "United Arab Emirates"
   },
   {
     "icao": "EGBB",
@@ -70,86 +740,6 @@
     "region": "United Kingdom"
   },
   {
-    "icao": "EICK",
-    "name": "Cork Airport",
-    "region": "Ireland"
-  },
-  {
-    "icao": "EIDW",
-    "name": "Dublin Airport",
-    "region": "Ireland"
-  },
-  {
-    "icao": "EINN",
-    "name": "Shannon Airport",
-    "region": "Ireland"
-  },
-  {
-    "icao": "EKBI",
-    "name": "Billund Airport",
-    "region": "Denmark"
-  },
-  {
-    "icao": "EKCH",
-    "name": "Copenhagen Kastrup Airport",
-    "region": "Denmark"
-  },
-  {
-    "icao": "ENBR",
-    "name": "Bergen Flesland Airport",
-    "region": "Norway"
-  },
-  {
-    "icao": "ENGM",
-    "name": "Oslo Gardermoen Airport",
-    "region": "Norway"
-  },
-  {
-    "icao": "ENVA",
-    "name": "Trondheim Vaernes Airport",
-    "region": "Norway"
-  },
-  {
-    "icao": "ENZV",
-    "name": "Stavanger Sola Airport",
-    "region": "Norway"
-  },
-  {
-    "icao": "ESGG",
-    "name": "Gothenburg Landvetter Airport",
-    "region": "Sweden"
-  },
-  {
-    "icao": "ESMS",
-    "name": "Malmo Airport",
-    "region": "Sweden"
-  },
-  {
-    "icao": "ESSA",
-    "name": "Stockholm Arlanda Airport",
-    "region": "Sweden"
-  },
-  {
-    "icao": "ESSB",
-    "name": "Stockholm Bromma Airport",
-    "region": "Sweden"
-  },
-  {
-    "icao": "EVRA",
-    "name": "Riga International Airport",
-    "region": "Latvia"
-  },
-  {
-    "icao": "EYKA",
-    "name": "Kaunas Airport",
-    "region": "Lithuania"
-  },
-  {
-    "icao": "EYVI",
-    "name": "Vilnius Airport",
-    "region": "Lithuania"
-  },
-  {
     "icao": "KATL",
     "name": "Hartsfield-Jackson Atlanta International Airport",
     "region": "United States"
@@ -178,70 +768,5 @@
     "icao": "KORD",
     "name": "Chicago O'Hare International Airport",
     "region": "United States"
-  },
-  {
-    "icao": "LTFM",
-    "name": "Istanbul Airport",
-    "region": "Turkey"
-  },
-  {
-    "icao": "OMDB",
-    "name": "Dubai International Airport",
-    "region": "United Arab Emirates"
-  },
-  {
-    "icao": "RJTT",
-    "name": "Tokyo Haneda Airport",
-    "region": "Japan"
-  },
-  {
-    "icao": "EYPA",
-    "name": "Palanga International Airport",
-    "region": "Lithuania"
-  },
-  {
-    "icao": "EYSA",
-    "name": "Šiauliai International Airport",
-    "region": "Lithuania"
-  },
-  {
-    "icao": "EYSB",
-    "name": "Barysiai Airfield",
-    "region": "Lithuania"
-  },
-  {
-    "icao": "EEEI",
-    "name": "Ämari Air Base",
-    "region": "Estonia"
-  },
-  {
-    "icao": "EEKA",
-    "name": "Kärdla Airport",
-    "region": "Estonia"
-  },
-  {
-    "icao": "EEKE",
-    "name": "Kuressaare Airport",
-    "region": "Estonia"
-  },
-  {
-    "icao": "EEPU",
-    "name": "Pärnu Airport",
-    "region": "Estonia"
-  },
-  {
-    "icao": "EETU",
-    "name": "Tartu Airport",
-    "region": "Estonia"
-  },
-  {
-    "icao": "EVLA",
-    "name": "Liepāja International Airport",
-    "region": "Latvia"
-  },
-  {
-    "icao": "EVTA",
-    "name": "Jūrmala Airport",
-    "region": "Latvia"
   }
 ]

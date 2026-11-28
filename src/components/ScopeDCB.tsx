@@ -43,6 +43,7 @@ interface Props {
 }
 
 const RANGE_STEPS = [0, 2, 5, 10, 20, 30, 40, 60]; // 0 = fit
+const CENTER_RANGE_STEPS = [0, 20, 40, 60, 80, 100, 150, 200, 300, 400]; // 0 = fit
 const ROT_STEP = 15;
 const DIR_STEP = 45;
 
@@ -154,8 +155,13 @@ export function ScopeDCB({ scope, role, selectedCallsign, onOpenMessages }: Prop
   };
 
   const stepRange = (dir: 1 | -1) => {
-    const idx = RANGE_STEPS.indexOf(settings.rangeNm);
-    const next = RANGE_STEPS[(idx + dir + RANGE_STEPS.length) % RANGE_STEPS.length];
+    const steps = scope === "center" ? CENTER_RANGE_STEPS : RANGE_STEPS;
+    const idx = steps.indexOf(settings.rangeNm);
+    const next = idx < 0
+      ? dir > 0
+        ? steps.find((step) => step > settings.rangeNm) ?? steps[steps.length - 1]
+        : [...steps].reverse().find((step) => step < settings.rangeNm) ?? steps[0]
+      : steps[(idx + dir + steps.length) % steps.length];
     patchScopeSettings({ rangeNm: next });
   };
 
@@ -254,7 +260,7 @@ export function ScopeDCB({ scope, role, selectedCallsign, onOpenMessages }: Prop
         )}
       </span>
 
-      {scope === "approach" && (
+      {(scope === "approach" || scope === "center") && (
         <span className="dcb-group">
           <Spinner
             label="RANGE"

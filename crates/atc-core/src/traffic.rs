@@ -64,6 +64,14 @@ const TURKEY_AIRPORTS: &[&str] = &["LTFM", "EGLL", "EDDF", "OMDB"];
 const UAE_AIRPORTS: &[&str] = &["OMDB", "LTFM", "EGLL", "EDDF"];
 const JAPAN_AIRPORTS: &[&str] = &["RJTT", "RJAA", "RJBB", "RJCC"];
 
+const AIRPORT_CATALOG: &str = include_str!("../data/catalog.json");
+
+#[derive(Deserialize)]
+struct CatalogAirport {
+    icao: String,
+    region: String,
+}
+
 /// (ICAO aircraft type, ICAO wake turbulence category letter if "heavy" or
 /// "super" - real callsigns append this on the radio, e.g. "United 2356
 /// heavy", so it's part of the flight's identity, not just cosmetic.
@@ -85,21 +93,39 @@ const AIRCRAFT_TYPES: &[(&str, Option<char>)] = &[
 /// plausible other end of the flight) is picked from a region-appropriate
 /// pool keyed off the controlled airport's own ICAO prefix, not a single
 /// global list.
-fn region_pools(icao: &str) -> (&'static [Airline], &'static [&'static str]) {
+fn region_pools(icao: &str) -> (&'static [Airline], &'static [&'static str], &'static [&'static str]) {
     let icao = icao.to_uppercase();
     if icao.starts_with("LT") {
-        (TURKEY_AIRLINES, TURKEY_AIRPORTS)
+        (TURKEY_AIRLINES, TURKEY_AIRPORTS, &["Turkey"])
     } else if icao.starts_with("OM") {
-        (UAE_AIRLINES, UAE_AIRPORTS)
+        (UAE_AIRLINES, UAE_AIRPORTS, &["United Arab Emirates"])
     } else if icao.starts_with('R') {
-        (JAPAN_AIRLINES, JAPAN_AIRPORTS)
+        (JAPAN_AIRLINES, JAPAN_AIRPORTS, &["Japan"])
     } else if icao.starts_with('K') || icao.starts_with('C') {
-        (US_AIRLINES, US_AIRPORTS)
+        (US_AIRLINES, US_AIRPORTS, &["United States"])
     } else if icao.starts_with('E') || icao.starts_with('L') {
-        (EUROPE_AIRLINES, EUROPE_AIRPORTS)
+        (EUROPE_AIRLINES, EUROPE_AIRPORTS, &[
+            "Denmark", "Estonia", "Finland", "France", "Germany", "Ireland",
+            "Latvia", "Lithuania", "Norway", "Sweden", "United Kingdom",
+        ])
     } else {
-        (US_AIRLINES, US_AIRPORTS)
+        (US_AIRLINES, US_AIRPORTS, &["United States"])
     }
+}
+
+fn destination_pool(icao: &str) -> Vec<String> {
+    let (_, network_airports, countries) = region_pools(icao);
+    let catalog: Vec<CatalogAirport> = serde_json::from_str(AIRPORT_CATALOG)
+        .expect("airport catalog must contain ICAO and region fields");
+    let mut airports: Vec<String> = network_airports.iter().map(|code| (*code).to_string()).collect();
+    airports.extend(
+        catalog.into_iter()
+            .filter(|airport| countries.contains(&airport.region.as_str()))
+            .map(|airport| airport.icao),
+    );
+    airports.sort();
+    airports.dedup();
+    airports
 }
 
 /// Procedurally generates a plausible mix of departure and arrival traffic:
@@ -113,7 +139,7 @@ pub struct TrafficGenerator {
     pub next_spawn_in_s: f64,
     pub spawn_interval_s: f64,
     airlines: &'static [Airline],
-    other_airports: &'static [&'static str],
+    other_airports: Vec<String>,
     rng: StdRng,
     pub arrival_spacing_nm: f64,
 }
@@ -129,7 +155,8 @@ impl TrafficGenerator {
     }
 
     pub fn new_with_seed_and_spacing(spawn_interval_s: f64, airport_icao: &str, seed: u64, arrival_spacing_nm: f64) -> Self {
-        let (airlines, other_airports) = region_pools(airport_icao);
+        let (airlines, _, _) = region_pools(airport_icao);
+        let other_airports = destination_pool(airport_icao);
         TrafficGenerator {
             next_spawn_in_s: spawn_interval_s,
             spawn_interval_s,
@@ -255,6 +282,7 @@ impl TrafficGenerator {
             {
                 if let Some(ac) = sim.aircraft.get_mut(&callsign) {
                     ac.flight_plan.origin = other_airport.to_string();
+                    ac.flight_plan.route = format!("{} DCT {}", other_airport, sim.airport.icao);
                     ac.flight_plan.wake_category = match wake_category {
                         Some('H') => WakeCategory::Heavy,
                         _ => WakeCategory::Medium,
@@ -268,6 +296,7 @@ impl TrafficGenerator {
         {
             if let Some(ac) = sim.aircraft.get_mut(&callsign) {
                 ac.flight_plan.destination = other_airport.to_string();
+                ac.flight_plan.route = format!("{} DCT {}", sim.airport.icao, other_airport);
                 ac.flight_plan.wake_category = match wake_category {
                     Some('H') => WakeCategory::Heavy,
                     _ => WakeCategory::Medium,

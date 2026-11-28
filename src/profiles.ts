@@ -56,7 +56,7 @@ export function importProfile(json: string): Profile {
     name: String(data.name ?? "Imported profile"),
     icao: String(data.icao ?? ""),
     role: (data.role ?? "ground") as ControllerRole,
-    displayType: ["smr", "tower", "terminal", "enroute"].includes(data.displayType) ? data.displayType : "smr",
+    displayType: ["smr", "said", "tower", "terminal", "enroute"].includes(data.displayType) ? data.displayType : "smr",
   };
   saveProfiles([...loadProfiles(), profile]);
   return profile;

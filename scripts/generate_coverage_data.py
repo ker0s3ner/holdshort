@@ -1,7 +1,7 @@
-"""Regenerates docs/data/coverage.json from the app's own airport catalog.
+"""Regenerates Pages coverage and the shared app/Rust airport coordinate map.
 
-Run this after adding/removing airports so the website's coverage map
-stays in sync with what's actually bundled in the app:
+Run this after adding airports so Pages and Center route guidance stay in
+sync with the airport catalog:
 
     python3 scripts/generate_coverage_data.py
 """
@@ -10,6 +10,7 @@ import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "crates", "atc-core", "data")
+COORDS_PATH = os.path.join(DATA_DIR, "airport_coords.json")
 
 ISO = {
     "Denmark": 208, "Estonia": 233, "Finland": 246, "France": 250, "Germany": 276,
@@ -18,9 +19,9 @@ ISO = {
     "United Arab Emirates": 784, "United Kingdom": 826, "United States": 840,
 }
 
-# Countries whose bundled airports are essentially the whole country's
-# commercial/general-aviation airport list, not just a sample.
-FULL_COVERAGE = {"Estonia", "Latvia", "Lithuania"}
+# Countries where the catalog includes the country-level list used for the
+# coverage map. Denmark follows NAVIAIR VFG AD 1.3's public aerodromes.
+FULL_COVERAGE = {"Denmark", "Estonia", "Latvia", "Lithuania"}
 
 # Countries deliberately left out, with the reason shown on hover.
 EXCLUDED = [
@@ -43,10 +44,13 @@ EXCLUDED = [
 def main():
     catalog = json.load(open(os.path.join(DATA_DIR, "catalog.json")))
     by_region = {}
+    coordinates = json.load(open(COORDS_PATH))
     for a in catalog:
         icao = a["icao"]
         airport = json.load(open(os.path.join(DATA_DIR, f"{icao.lower()}.json")))
         rp = airport.get("reference_point", {})
+        if rp.get("lat") is not None and rp.get("lon") is not None:
+            coordinates[icao] = [rp["lat"], rp["lon"]]
         by_region.setdefault(a["region"], []).append({
             "icao": icao,
             "name": a["name"],
@@ -67,8 +71,11 @@ def main():
     out_path = os.path.join(ROOT, "docs", "data", "coverage.json")
     with open(out_path, "w") as f:
         json.dump(out, f, indent=2)
+    with open(COORDS_PATH, "w") as f:
+        json.dump(coordinates, f, indent=2, sort_keys=True)
     print(f"wrote {out_path}: {len(countries)} countries, "
           f"{sum(len(c['airports']) for c in countries)} airports")
+    print(f"updated {COORDS_PATH}: {len(coordinates)} route coordinates")
 
 
 if __name__ == "__main__":

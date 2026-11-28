@@ -20,6 +20,10 @@ pub enum Clearance {
     /// Approach vectoring - a fixed heading to fly, overriding the
     /// aircraft's own direct-to-threshold/climb-out default.
     Vector { heading_deg: f64 },
+    /// Resume navigation toward the filed destination after a vector.
+    DirectToDestination,
+    /// Fly directly to a named airport waypoint, then resume the filed route.
+    DirectToFix { fix: String },
     DescendAndMaintain { altitude_ft: f64 },
     ClimbAndMaintain { altitude_ft: f64 },
     AssignSpeed { speed_kt: f64 },

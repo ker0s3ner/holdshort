@@ -1,0 +1,52 @@
+{
+  "icao": "EKNM",
+  "name": "Mors\u00f8 Airport",
+  "reference_point": {
+    "lat": 56.82458565,
+    "lon": 8.78569865
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "1334359109",
+      "lat": 56.8257669,
+      "lon": 8.7781407,
+      "x": -460.39,
+      "y": 131.5
+    },
+    {
+      "id": "1334359110",
+      "lat": 56.8234044,
+      "lon": 8.7932566,
+      "x": 460.39,
+      "y": -131.5
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "1334359109",
+      "to": "1334359110",
+      "kind": "runway",
+      "ref": "11/29",
+      "length_m": 957.6
+    }
+  ],
+  "runways": [
+    {
+      "ref": "11/29",
+      "ends": [
+        "11",
+        "29"
+      ],
+      "width_m": 30.0,
+      "surface": "grass",
+      "node_start": "1334359109",
+      "node_end": "1334359110",
+      "heading_deg": 105.9
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

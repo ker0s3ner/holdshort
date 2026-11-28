@@ -1,4 +1,5 @@
 pub mod aircraft;
+pub mod airport_coords;
 pub mod airports;
 pub mod clearance;
 pub mod graph;

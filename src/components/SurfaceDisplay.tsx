@@ -9,6 +9,7 @@ interface Props {
   airport: AirportData;
   aircraft: AircraftSnapshot[];
   role: ControllerRole;
+  surfaceMode?: "asde-x" | "said";
   selectedCallsign: string | null;
   onSelectAircraft: (callsign: string | null) => void;
   recentHandoffs: Map<string, HandoffEvent>;
@@ -67,6 +68,7 @@ export function SurfaceDisplay({
   airport,
   aircraft,
   role,
+  surfaceMode = "asde-x",
   selectedCallsign,
   onSelectAircraft,
   recentHandoffs,
@@ -78,6 +80,7 @@ export function SurfaceDisplay({
   const selectedRef = useRef<string | null>(selectedCallsign);
   const handoffsRef = useRef(recentHandoffs);
   const roleRef = useRef(role);
+  const surfaceModeRef = useRef(surfaceMode);
 
   useEffect(() => {
     aircraftRef.current = aircraft;
@@ -85,6 +88,9 @@ export function SurfaceDisplay({
   useEffect(() => {
     roleRef.current = role;
   }, [role]);
+  useEffect(() => {
+    surfaceModeRef.current = surfaceMode;
+  }, [surfaceMode]);
   useEffect(() => {
     selectedRef.current = selectedCallsign;
   }, [selectedCallsign]);
@@ -295,7 +301,10 @@ export function SurfaceDisplay({
         }
       }
 
-      for (const ac of aircraftRef.current) {
+      const surfaceTargets = surfaceModeRef.current === "said"
+        ? aircraftRef.current.filter((ac) => Boolean(ac.squawk && ac.squawk !== "0000"))
+        : aircraftRef.current;
+      for (const ac of surfaceTargets) {
         const { sx, sy } = toScreen(ac.x, ac.y);
         const isSelected = ac.callsign === selectedRef.current;
         const isArrival = ac.state === "LandingRollout" || ac.state === "OnApproach";
@@ -367,6 +376,15 @@ export function SurfaceDisplay({
         }
       }
 
+      if (surfaceModeRef.current === "said") {
+        ctx.fillStyle = "rgba(0, 0, 0, 0.7)";
+        ctx.fillRect(8, 8, 282, 22);
+        ctx.fillStyle = palette.runwayLabel;
+        ctx.font = "bold 11px monospace";
+        ctx.textBaseline = "middle";
+        ctx.fillText("SAID REFERENCE · TRANSPONDER TRACKS", 14, 19);
+      }
+
       ctx.restore();
     };
 
@@ -383,7 +401,10 @@ export function SurfaceDisplay({
       const my = clientY - rect.top;
       let closest: string | null = null;
       let bestDist = 14;
-      for (const ac of aircraftRef.current) {
+      const targets = surfaceModeRef.current === "said"
+        ? aircraftRef.current.filter((ac) => Boolean(ac.squawk && ac.squawk !== "0000"))
+        : aircraftRef.current;
+      for (const ac of targets) {
         const { sx, sy } = toScreen(ac.x, ac.y);
         const d = Math.hypot(sx - mx, sy - my);
         if (d < bestDist) {
@@ -397,7 +418,7 @@ export function SurfaceDisplay({
     const onMouseDown = (e: MouseEvent) => {
       const hit = findAircraftAt(e.clientX, e.clientY);
       if (hit) {
-        onSelectAircraft(hit === selectedRef.current ? null : hit);
+        if (surfaceModeRef.current !== "said") onSelectAircraft(hit === selectedRef.current ? null : hit);
         return;
       }
       dragRef.current = { x: e.clientX, y: e.clientY };

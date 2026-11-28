@@ -21,7 +21,7 @@ import type { AircraftSnapshot, ControllerRole } from "./types";
 export type DatablockMode = "all" | "selected" | "none";
 
 /** Which scope the DCB/command line are currently driving. */
-export type ScopeKind = "smr" | "tower" | "approach";
+export type ScopeKind = "smr" | "tower" | "approach" | "center";
 
 export interface LeaderStyle {
   /** Degrees, 0 = straight up, increasing clockwise. */
@@ -36,7 +36,7 @@ export interface ScopeSettings {
   showGateLabels: boolean;
   datablockMode: DatablockMode;
   leader: LeaderStyle;
-  /** Range rings overlay (SMR + Approach; Tower uses its visibility ring). */
+  /** Range rings overlay (SMR + radar scopes; Tower uses its visibility ring). */
   rings: boolean;
   /** Scope rotation in degrees, 0 = north-up (Approach). */
   rotationDeg: number;
@@ -280,6 +280,7 @@ function inScopeDomain(ac: AircraftSnapshot, scope: ScopeKind): boolean {
     case "tower":
       return ac.state !== "Departed";
     case "approach":
+    case "center":
       return (
         ac.state === "OnApproach" ||
         ac.state === "Departed" ||

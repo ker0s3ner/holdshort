@@ -350,6 +350,33 @@ export function TowerCabView({
         ctx.setLineDash([]);
       }
 
+      // Mark the real control tower when the airport data includes an OSM
+      // tower position. Draw this above pavement so it stays legible at
+      // both airport overview and close taxi views.
+      for (const tower of airport.towers ?? []) {
+        const { sx, sy } = toScreen(tower.x, tower.y);
+        const radius = Math.max(5, Math.min(9, 6 * (scale / 2.2)));
+        ctx.save();
+        ctx.fillStyle = "rgba(8, 18, 20, 0.88)";
+        ctx.strokeStyle = palette.runwayLabel;
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.arc(sx, sy, radius, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.moveTo(sx, sy - radius * 0.55);
+        ctx.lineTo(sx, sy + radius * 0.55);
+        ctx.moveTo(sx - radius * 0.55, sy);
+        ctx.lineTo(sx + radius * 0.55, sy);
+        ctx.stroke();
+        ctx.fillStyle = palette.runwayLabel;
+        ctx.font = "bold 9px monospace";
+        ctx.textBaseline = "middle";
+        ctx.fillText("TWR", sx + radius + 3, sy);
+        ctx.restore();
+      }
+
       const { showRunwayLabels, showTaxiwayLabels, showGateLabels, datablockMode } = S;
 
       ctx.fillStyle = palette.diagram;

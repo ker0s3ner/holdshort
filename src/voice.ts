@@ -29,12 +29,15 @@ export function describeClearance(clearance: Clearance): string {
         return "disregard, cancel clearance";
       case "ClearedApproach":
         return "cleared approach";
+      case "DirectToDestination":
+        return "resume direct to your filed destination";
     }
   }
   if ("TaxiToRunway" in clearance) return "taxi to the runway";
   if ("TaxiToGate" in clearance) return `taxi to gate ${clearance.TaxiToGate.gate_ref}`;
   if ("HoldShort" in clearance) return "hold short";
   if ("Vector" in clearance) return `turn heading ${Math.round(clearance.Vector.heading_deg)}`;
+  if ("DirectToFix" in clearance) return `proceed direct to ${clearance.DirectToFix.fix}`;
   if ("DescendAndMaintain" in clearance) {
     return `descend and maintain ${Math.round(clearance.DescendAndMaintain.altitude_ft)}`;
   }

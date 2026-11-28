@@ -24,6 +24,11 @@ export function parseClearance(heard: string): Clearance | null {
 
   if (/\bgo\s*around\b/.test(text)) return "GoAround";
   if (/\bcancel\b/.test(text) || /\bdisregard\b/.test(text)) return "CancelClearance";
+  if (/\b(?:resume\s+direct|direct\s+to\s+(?:the\s+)?(?:destination|filed\s+destination))\b/.test(text)) {
+    return "DirectToDestination";
+  }
+  const directFix = text.match(/\bdirect\s+to\s+([a-z0-9]{4})\b/);
+  if (directFix) return { DirectToFix: { fix: directFix[1].toUpperCase() } };
 
   if (/\bclear(ed)?\s*(for\s*the\s*|for\s*)?(ils\s*|visual\s*|rnav\s*)?approach\b/.test(text)) {
     return "ClearedApproach";
@@ -91,11 +96,17 @@ export function parseClearance(heard: string): Clearance | null {
  *   D30   -> descend and maintain 3,000
  *   C50   -> climb and maintain 5,000
  *   S210  -> assign speed 210
+ *   DCT   -> resume direct to the filed destination
+ *   DCT KJFK -> fly direct to the named airport, then continue to destination
  *   CA    -> cleared approach
  *   GA    -> go around
  */
 export function parseCommand(input: string): Clearance | null {
   const text = input.trim().toUpperCase();
+  if (text === "DCT" || text === "DIRECT") return "DirectToDestination";
+  if (text === "DCT DEST" || text === "DCT DESTINATION") return "DirectToDestination";
+  const directFix = /^DCT\s+([A-Z0-9]{4})$/.exec(text);
+  if (directFix && directFix[1] !== "DEST") return { DirectToFix: { fix: directFix[1] } };
   if (text === "CA") return "ClearedApproach";
   if (text === "GA") return "GoAround";
 

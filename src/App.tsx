@@ -288,9 +288,11 @@ function App() {
 
   // Which scope the DCB and command line are driving this session.
   const scopeKind: ScopeKind =
-    role === "approach" || role === "center" || viewMode === "terminal" || viewMode === "enroute"
-      ? "approach"
-      : viewMode === "smr" ? "smr" : "tower";
+    role === "center" || viewMode === "enroute"
+      ? "center"
+      : role === "approach" || viewMode === "terminal"
+        ? "approach"
+        : viewMode === "smr" || viewMode === "said" ? "smr" : "tower";
 
   return (
     <div className="app-shell">
@@ -345,11 +347,12 @@ function App() {
                 onSelectAircraft={setSelectedCallsign}
                 recentHandoffs={handoffsRef.current}
               />
-            ) : viewMode === "smr" ? (
+            ) : viewMode === "smr" || viewMode === "said" ? (
               <SurfaceDisplay
                 airport={airport}
                 aircraft={displayedAircraft}
                 role={role}
+                surfaceMode={viewMode === "said" ? "said" : "asde-x"}
                 selectedCallsign={selectedCallsign}
                 onSelectAircraft={setSelectedCallsign}
                 recentHandoffs={handoffsRef.current}

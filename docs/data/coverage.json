@@ -3,8 +3,26 @@
     {
       "name": "Denmark",
       "iso": 208,
-      "status": "partial",
+      "status": "full",
       "airports": [
+        {
+          "icao": "EKAE",
+          "name": "\u00c6r\u00f8 Airport",
+          "lat": 54.852899074999996,
+          "lon": 10.456104500000002
+        },
+        {
+          "icao": "EKAH",
+          "name": "Aarhus Airport",
+          "lat": 56.304420076,
+          "lon": 10.619099847999998
+        },
+        {
+          "icao": "EKAT",
+          "name": "Anholt Airport",
+          "lat": 56.69877643333333,
+          "lon": 11.556204633333332
+        },
         {
           "icao": "EKBI",
           "name": "Billund Airport",
@@ -16,6 +34,168 @@
           "name": "Copenhagen Kastrup Airport",
           "lat": 55.61532590634923,
           "lon": 12.642799758730158
+        },
+        {
+          "icao": "EKEB",
+          "name": "Esbjerg Airport",
+          "lat": 55.526273599999996,
+          "lon": 8.556623486666666
+        },
+        {
+          "icao": "EKHG",
+          "name": "Herning Airport",
+          "lat": 56.18510706470589,
+          "lon": 9.042488176470588
+        },
+        {
+          "icao": "EKKA",
+          "name": "Karup Airport",
+          "lat": 56.29905923541665,
+          "lon": 9.107969610416665
+        },
+        {
+          "icao": "EKKL",
+          "name": "Kalundborg Airport",
+          "lat": 55.7000498,
+          "lon": 11.25002185
+        },
+        {
+          "icao": "EKLS",
+          "name": "L\u00e6s\u00f8 Airport",
+          "lat": 57.27758263333334,
+          "lon": 11.001494833333334
+        },
+        {
+          "icao": "EKLV",
+          "name": "Lemvig Airport",
+          "lat": 56.502947733333336,
+          "lon": 8.310673833333333
+        },
+        {
+          "icao": "EKMB",
+          "name": "Lolland Falster/Maribo Airport",
+          "lat": 54.699239475,
+          "lon": 11.4416978
+        },
+        {
+          "icao": "EKNM",
+          "name": "Mors\u00f8 Airport",
+          "lat": 56.82458565,
+          "lon": 8.78569865
+        },
+        {
+          "icao": "EKOD",
+          "name": "Hans Christian Andersen Airport",
+          "lat": 55.47509318333334,
+          "lon": 10.326189141666667
+        },
+        {
+          "icao": "EKPB",
+          "name": "Krus\u00e5-Padborg Airport",
+          "lat": 54.869098900000004,
+          "lon": 9.276880883333332
+        },
+        {
+          "icao": "EKRD",
+          "name": "Randers Airport",
+          "lat": 56.50642223333333,
+          "lon": 10.0349279
+        },
+        {
+          "icao": "EKRK",
+          "name": "Copenhagen Roskilde Airport",
+          "lat": 55.584941,
+          "lon": 12.130830412499998
+        },
+        {
+          "icao": "EKRN",
+          "name": "Bornholm Airport",
+          "lat": 55.06366787142857,
+          "lon": 14.759152592857143
+        },
+        {
+          "icao": "EKRS",
+          "name": "Ringsted Airport",
+          "lat": 55.4261386,
+          "lon": 11.807377
+        },
+        {
+          "icao": "EKSB",
+          "name": "S\u00f8nderborg Airport",
+          "lat": 54.96369663846155,
+          "lon": 9.792728853846155
+        },
+        {
+          "icao": "EKSN",
+          "name": "Sindal Airport",
+          "lat": 57.50346308,
+          "lon": 10.227539539999999
+        },
+        {
+          "icao": "EKSP",
+          "name": "Vojens/Skrydstrup Airport",
+          "lat": 55.22015696818182,
+          "lon": 9.266319940909092
+        },
+        {
+          "icao": "EKSS",
+          "name": "Sams\u00f8 Airport",
+          "lat": 55.88913373333333,
+          "lon": 10.6133176
+        },
+        {
+          "icao": "EKST",
+          "name": "Sydfyn/T\u00e5singe Airport",
+          "lat": 55.01630762,
+          "lon": 10.5639602
+        },
+        {
+          "icao": "EKSV",
+          "name": "Skive Airport",
+          "lat": 56.55217604999999,
+          "lon": 9.169950525
+        },
+        {
+          "icao": "EKTD",
+          "name": "T\u00f8nder Airport",
+          "lat": 54.92914676666667,
+          "lon": 8.841876566666667
+        },
+        {
+          "icao": "EKTS",
+          "name": "Thisted Airport",
+          "lat": 57.068373814285714,
+          "lon": 8.709601685714286
+        },
+        {
+          "icao": "EKVB",
+          "name": "Viborg Airport",
+          "lat": 56.410087250000004,
+          "lon": 9.4097977
+        },
+        {
+          "icao": "EKVD",
+          "name": "Kolding/Vamdrup Airport",
+          "lat": 55.43669841,
+          "lon": 9.33105261
+        },
+        {
+          "icao": "EKVH",
+          "name": "Vesthimmerland Airport",
+          "lat": 56.845509119999996,
+          "lon": 9.46084126
+        },
+        {
+          "icao": "EKVJ",
+          "name": "Stauning Airport",
+          "lat": 55.990122025,
+          "lon": 8.3539662875
+        },
+        {
+          "icao": "EKYT",
+          "name": "Aalborg Airport",
+          "lat": 57.094090713043485,
+          "lon": 9.856319917391305
         }
       ]
     },
@@ -68,10 +248,94 @@
       "status": "partial",
       "airports": [
         {
+          "icao": "EFET",
+          "name": "Enonteki\u00f6 Airport",
+          "lat": 68.36192113333333,
+          "lon": 23.4230555
+        },
+        {
           "icao": "EFHK",
           "name": "Helsinki-Vantaa Airport",
           "lat": 60.32114117916665,
           "lon": 24.953134143055546
+        },
+        {
+          "icao": "EFIV",
+          "name": "Ivalo Airport",
+          "lat": 68.60933723333333,
+          "lon": 27.41141208333333
+        },
+        {
+          "icao": "EFJO",
+          "name": "Joensuu Airport",
+          "lat": 62.661235149999996,
+          "lon": 29.617377899999997
+        },
+        {
+          "icao": "EFJY",
+          "name": "Jyv\u00e4skyl\u00e4 Airport",
+          "lat": 62.40058070833334,
+          "lon": 25.675718199999995
+        },
+        {
+          "icao": "EFKE",
+          "name": "Kemi-Tornio Airport",
+          "lat": 65.78102098000001,
+          "lon": 24.582156599999998
+        },
+        {
+          "icao": "EFKI",
+          "name": "Kajaani Airport",
+          "lat": 64.28539247500001,
+          "lon": 27.691433825000004
+        },
+        {
+          "icao": "EFKK",
+          "name": "Kokkola-Pietarsaari Airport",
+          "lat": 63.72032452857143,
+          "lon": 23.140466857142858
+        },
+        {
+          "icao": "EFKS",
+          "name": "Kuusamo Airport",
+          "lat": 65.98976270000001,
+          "lon": 29.233386749999998
+        },
+        {
+          "icao": "EFKT",
+          "name": "Kittil\u00e4 Airport",
+          "lat": 67.7002113625,
+          "lon": 24.847346512500003
+        },
+        {
+          "icao": "EFKU",
+          "name": "Kuopio Airport",
+          "lat": 63.00863458749999,
+          "lon": 27.7963621625
+        },
+        {
+          "icao": "EFLP",
+          "name": "Lappeenranta Airport",
+          "lat": 61.04471969,
+          "lon": 28.14519389
+        },
+        {
+          "icao": "EFMA",
+          "name": "Mariehamn Airport",
+          "lat": 60.123986375,
+          "lon": 19.8996983
+        },
+        {
+          "icao": "EFOU",
+          "name": "Oulu Airport",
+          "lat": 64.93030302777778,
+          "lon": 25.35365397777777
+        },
+        {
+          "icao": "EFPO",
+          "name": "Pori Airport",
+          "lat": 61.46269879499998,
+          "lon": 21.796602110000002
         },
         {
           "icao": "EFRO",
@@ -80,10 +344,46 @@
           "lon": 25.833934542857143
         },
         {
+          "icao": "EFSA",
+          "name": "Savonlinna Airport",
+          "lat": 61.9436561419355,
+          "lon": 28.94323350967742
+        },
+        {
+          "icao": "EFSI",
+          "name": "Sein\u00e4joki Airport",
+          "lat": 62.693072359999995,
+          "lon": 22.8303462
+        },
+        {
+          "icao": "EFSO",
+          "name": "Sodankyl\u00e4 Airport",
+          "lat": 67.39519608,
+          "lon": 26.61902364
+        },
+        {
           "icao": "EFTP",
           "name": "Tampere-Pirkkala Airport",
           "lat": 61.41376767727272,
           "lon": 23.602683
+        },
+        {
+          "icao": "EFTU",
+          "name": "Turku Airport",
+          "lat": 60.51430620833333,
+          "lon": 22.267110066666664
+        },
+        {
+          "icao": "EFUT",
+          "name": "Utti Airport",
+          "lat": 60.895959025,
+          "lon": 26.9341581125
+        },
+        {
+          "icao": "EFVA",
+          "name": "Vaasa Airport",
+          "lat": 63.047603534999986,
+          "lon": 21.762604689999996
         }
       ]
     },
@@ -93,10 +393,88 @@
       "status": "partial",
       "airports": [
         {
+          "icao": "LFBD",
+          "name": "Bordeaux-M\u00e9rignac Airport",
+          "lat": 44.827721399999994,
+          "lon": -0.7155720826086956
+        },
+        {
+          "icao": "LFBO",
+          "name": "Toulouse-Blagnac Airport",
+          "lat": 43.62963912558139,
+          "lon": 1.362959430232558
+        },
+        {
+          "icao": "LFKB",
+          "name": "Bastia Poretta Airport",
+          "lat": 42.55597156153846,
+          "lon": 9.482348615384616
+        },
+        {
+          "icao": "LFKJ",
+          "name": "Ajaccio Napoleon Bonaparte Airport",
+          "lat": 41.92405969583333,
+          "lon": 8.802538941666667
+        },
+        {
+          "icao": "LFLC",
+          "name": "Clermont-Ferrand Auvergne Airport",
+          "lat": 45.78678954285714,
+          "lon": 3.165514433333333
+        },
+        {
+          "icao": "LFLL",
+          "name": "Lyon-Saint Exup\u00e9ry Airport",
+          "lat": 45.726488982692295,
+          "lon": 5.090121976923077
+        },
+        {
+          "icao": "LFML",
+          "name": "Marseille Provence Airport",
+          "lat": 43.43610015897437,
+          "lon": 5.213832010256411
+        },
+        {
+          "icao": "LFMN",
+          "name": "Nice C\u00f4te d\u2019Azur Airport",
+          "lat": 43.6589331138889,
+          "lon": 7.21594733611111
+        },
+        {
+          "icao": "LFMT",
+          "name": "Montpellier-M\u00e9diterran\u00e9e Airport",
+          "lat": 43.57829638333333,
+          "lon": 3.9618077333333326
+        },
+        {
           "icao": "LFPG",
           "name": "Paris Charles de Gaulle Airport",
           "lat": 49.00948192692306,
           "lon": 2.561603117307691
+        },
+        {
+          "icao": "LFQQ",
+          "name": "Lille Airport",
+          "lat": 50.56574632333332,
+          "lon": 3.097603936666667
+        },
+        {
+          "icao": "LFRN",
+          "name": "Rennes-Saint-Jacques Airport",
+          "lat": 48.07000863548386,
+          "lon": -1.732071532258064
+        },
+        {
+          "icao": "LFRS",
+          "name": "Nantes Atlantique Airport",
+          "lat": 47.154544433333335,
+          "lon": -1.6096884095238093
+        },
+        {
+          "icao": "LFST",
+          "name": "Strasbourg Airport",
+          "lat": 48.539099075,
+          "lon": 7.629564166666667
         }
       ]
     },
@@ -106,10 +484,70 @@
       "status": "partial",
       "airports": [
         {
+          "icao": "EDDB",
+          "name": "Berlin Brandenburg Airport",
+          "lat": 52.365878153333334,
+          "lon": 13.500565096666666
+        },
+        {
           "icao": "EDDF",
           "name": "Frankfurt Airport",
           "lat": 50.034299884375024,
           "lon": 8.547508005208332
+        },
+        {
+          "icao": "EDDH",
+          "name": "Hamburg Airport",
+          "lat": 53.633145468,
+          "lon": 9.991393578
+        },
+        {
+          "icao": "EDDK",
+          "name": "Cologne Bonn Airport",
+          "lat": 50.86600409076923,
+          "lon": 7.138560795384614
+        },
+        {
+          "icao": "EDDL",
+          "name": "D\u00fcsseldorf Airport",
+          "lat": 51.28780479696971,
+          "lon": 6.763817372727273
+        },
+        {
+          "icao": "EDDM",
+          "name": "Munich Airport",
+          "lat": 48.35378891562499,
+          "lon": 11.786183237499998
+        },
+        {
+          "icao": "EDDN",
+          "name": "Nuremberg Airport",
+          "lat": 49.49891792142857,
+          "lon": 11.075711292857145
+        },
+        {
+          "icao": "EDDP",
+          "name": "Leipzig/Halle Airport",
+          "lat": 51.417911132558146,
+          "lon": 12.23487951860465
+        },
+        {
+          "icao": "EDDS",
+          "name": "Stuttgart Airport",
+          "lat": 48.68911481111111,
+          "lon": 9.217956555555554
+        },
+        {
+          "icao": "EDDV",
+          "name": "Hannover Airport",
+          "lat": 52.46285079999999,
+          "lon": 9.683081008695654
+        },
+        {
+          "icao": "EDDW",
+          "name": "Bremen Airport",
+          "lat": 53.046593389655165,
+          "lon": 8.790232737931033
         }
       ]
     },
@@ -219,16 +657,112 @@
       "status": "partial",
       "airports": [
         {
+          "icao": "ENAL",
+          "name": "\u00c5lesund Airport, Vigra",
+          "lat": 62.560652118181814,
+          "lon": 6.111460536363638
+        },
+        {
+          "icao": "ENAN",
+          "name": "And\u00f8ya Airport, Andenes",
+          "lat": 69.29319614,
+          "lon": 16.140209996666663
+        },
+        {
+          "icao": "ENAT",
+          "name": "Alta Airport",
+          "lat": 69.97961910000001,
+          "lon": 23.354514238461544
+        },
+        {
+          "icao": "ENBO",
+          "name": "Bod\u00f8 Airport",
+          "lat": 67.26878127083334,
+          "lon": 14.360144741666666
+        },
+        {
           "icao": "ENBR",
           "name": "Bergen Flesland Airport",
           "lat": 60.29427161111111,
           "lon": 5.217841077777778
         },
         {
+          "icao": "ENCN",
+          "name": "Kristiansand Airport, Kjevik",
+          "lat": 58.204337579999994,
+          "lon": 8.08552758
+        },
+        {
+          "icao": "ENDU",
+          "name": "Bardufoss Airport",
+          "lat": 69.05698971818182,
+          "lon": 18.530291854545457
+        },
+        {
+          "icao": "ENEV",
+          "name": "Harstad/Narvik Airport, Evenes",
+          "lat": 68.48650929285715,
+          "lon": 16.67866480714286
+        },
+        {
+          "icao": "ENFL",
+          "name": "Flor\u00f8 Airport",
+          "lat": 61.58332794444444,
+          "lon": 5.022728188888888
+        },
+        {
           "icao": "ENGM",
           "name": "Oslo Gardermoen Airport",
           "lat": 60.1956788,
           "lon": 11.095647757142855
+        },
+        {
+          "icao": "ENHD",
+          "name": "Haugesund Airport, Karm\u00f8y",
+          "lat": 59.34337388888889,
+          "lon": 5.212171844444445
+        },
+        {
+          "icao": "ENKB",
+          "name": "Kristiansund Airport, Kvernberget",
+          "lat": 63.113193599999995,
+          "lon": 7.8336312714285725
+        },
+        {
+          "icao": "ENKR",
+          "name": "Kirkenes Airport, H\u00f8ybuktmoen",
+          "lat": 69.72393716875,
+          "lon": 29.883570118749997
+        },
+        {
+          "icao": "ENML",
+          "name": "Molde Airport, \u00c5r\u00f8",
+          "lat": 62.745001592307695,
+          "lon": 7.263859469230768
+        },
+        {
+          "icao": "ENNA",
+          "name": "Lakselv Airport, Banak",
+          "lat": 70.06614748888889,
+          "lon": 24.974114394444445
+        },
+        {
+          "icao": "ENSB",
+          "name": "Svalbard Airport, Longyear",
+          "lat": 78.24489455454547,
+          "lon": 15.487659418181819
+        },
+        {
+          "icao": "ENTC",
+          "name": "Troms\u00f8 Airport, Langnes",
+          "lat": 69.67924827142858,
+          "lon": 18.91621461428571
+        },
+        {
+          "icao": "ENTO",
+          "name": "Sandefjord Airport, Torp",
+          "lat": 59.185171583333336,
+          "lon": 10.2586565
         },
         {
           "icao": "ENVA",
@@ -256,10 +790,82 @@
           "lon": 12.279583370000001
         },
         {
+          "icao": "ESGJ",
+          "name": "J\u00f6nk\u00f6ping Airport",
+          "lat": 57.756309075000004,
+          "lon": 14.068979937500002
+        },
+        {
+          "icao": "ESMQ",
+          "name": "Kalmar Airport",
+          "lat": 56.685285766666674,
+          "lon": 16.285611225
+        },
+        {
           "icao": "ESMS",
           "name": "Malmo Airport",
           "lat": 55.531263033333325,
           "lon": 13.372842791666665
+        },
+        {
+          "icao": "ESMX",
+          "name": "V\u00e4xj\u00f6 Sm\u00e5land Airport",
+          "lat": 56.92904935714286,
+          "lon": 14.727951114285714
+        },
+        {
+          "icao": "ESNQ",
+          "name": "Kiruna Airport",
+          "lat": 67.82201195,
+          "lon": 20.33680911
+        },
+        {
+          "icao": "ESNS",
+          "name": "Skellefte\u00e5 Airport",
+          "lat": 64.62466418333334,
+          "lon": 21.07773591666667
+        },
+        {
+          "icao": "ESNU",
+          "name": "Ume\u00e5 Airport",
+          "lat": 63.78982795555555,
+          "lon": 20.286767944444446
+        },
+        {
+          "icao": "ESNX",
+          "name": "Arvidsjaur Airport",
+          "lat": 65.59433535555556,
+          "lon": 19.269134211111112
+        },
+        {
+          "icao": "ESNZ",
+          "name": "\u00c5re \u00d6stersund Airport",
+          "lat": 63.19467828571428,
+          "lon": 14.499424614285711
+        },
+        {
+          "icao": "ESOE",
+          "name": "\u00d6rebro Airport",
+          "lat": 59.22291911875,
+          "lon": 15.038945675
+        },
+        {
+          "icao": "ESOK",
+          "name": "Karlstad Airport",
+          "lat": 59.4464597,
+          "lon": 13.338362086666665
+        },
+        {
+          "icao": "ESOW",
+          "name": "Stockholm V\u00e4ster\u00e5s Airport",
+          "lat": 59.59018144166668,
+          "lon": 16.633646833333334
+        },
+        {
+          "icao": "ESPA",
+          "name": "Lule\u00e5 Airport",
+          "lat": 65.54247386153847,
+          "lon": 22.124837615384614
         },
         {
           "icao": "ESSA",
@@ -272,6 +878,30 @@
           "name": "Stockholm Bromma Airport",
           "lat": 59.35265446315791,
           "lon": 17.94645068421053
+        },
+        {
+          "icao": "ESSD",
+          "name": "Borl\u00e4nge Airport",
+          "lat": 60.42415071818182,
+          "lon": 15.509180045454544
+        },
+        {
+          "icao": "ESSU",
+          "name": "Eskilstuna Airport",
+          "lat": 59.353547475,
+          "lon": 16.708236408333335
+        },
+        {
+          "icao": "ESSV",
+          "name": "Visby Airport",
+          "lat": 57.65877104705882,
+          "lon": 18.344593911764708
+        },
+        {
+          "icao": "ESUT",
+          "name": "Hemavan T\u00e4rnaby Airport",
+          "lat": 65.80574953333333,
+          "lon": 15.083172420000002
         }
       ]
     },

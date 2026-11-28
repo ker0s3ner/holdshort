@@ -49,6 +49,8 @@ const CLEARANCE_TYPES = [
   "GoAround",
   "CancelClearance",
   "Vector",
+  "DirectToDestination",
+  "DirectToFix",
   "DescendAndMaintain",
   "ClimbAndMaintain",
   "AssignSpeed",
@@ -80,7 +82,8 @@ export function buildIntentPrompt(
     `addressed to, and which single clearance it is. Reply with ONLY a JSON object, no ` +
     `prose, in this shape:\n` +
     `{"callsign": "<exact callsign from the list, or null>", "clearance": {"type": "<TYPE>", ` +
-    `"heading_deg": <int?>, "altitude_ft": <int in feet?>, "speed_kt": <int?>, "gate_ref": "<str?>"}}\n` +
+    `"heading_deg": <int?>, "altitude_ft": <int in feet?>, "speed_kt": <int?>, ` +
+    `"gate_ref": "<str?>", "fix": "<four-character airport ICAO?>"}}\n` +
     `TYPE must be one of: ${CLEARANCE_TYPES.join(", ")}.\n` +
     `Only include the numeric field relevant to the type. Altitudes are in feet ` +
     `(e.g. flight level 180 = 18000). If no clear clearance was said, reply ` +
@@ -115,7 +118,12 @@ function toClearance(raw: unknown): Clearance | null {
     case "GoAround":
     case "CancelClearance":
     case "ClearedApproach":
+    case "DirectToDestination":
       return type;
+    case "DirectToFix":
+      return typeof obj.fix === "string" && /^[A-Z0-9]{4}$/i.test(obj.fix)
+        ? { DirectToFix: { fix: obj.fix.toUpperCase() } }
+        : null;
     case "TaxiToRunway":
       return { TaxiToRunway: { via_hold_short: null } };
     case "TaxiToGate":

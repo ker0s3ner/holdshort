@@ -56,14 +56,18 @@ const BUTTONS_BY_ROLE: Record<ControllerRole, ClearanceButton[]> = {
     { label: "Go Around", clearance: "GoAround" },
   ],
   center: [
+    { label: "Climb to 5,000", clearance: { ClimbAndMaintain: { altitude_ft: 5000 } } },
+    { label: "Descend to 3,000", clearance: { DescendAndMaintain: { altitude_ft: 3000 } } },
+    { label: "Speed 210", clearance: { AssignSpeed: { speed_kt: 210 } } },
+    { label: "Vector 090", clearance: { Vector: { heading_deg: 90 } } },
+    { label: "Direct to Destination", clearance: "DirectToDestination" },
     { label: "Cleared Approach", clearance: "ClearedApproach" },
-    { label: "Go Around", clearance: "GoAround" },
   ],
 };
 
 /** OnApproach/Departed aircraft are Approach's own, same role the Held
  * Positions list plays for Ground/Tower. */
-const APPROACH_STATES = new Set(["OnApproach", "Departed"]);
+const AIRBORNE_STATES = new Set(["OnApproach", "Departed"]);
 
 const ADJACENT_POSITIONS: Record<ControllerRole, (keyof typeof BUTTONS_BY_ROLE)[]> = {
   ramp: ["ground"],
@@ -87,7 +91,8 @@ export function ClearancePanel({
   const selected = aircraft.find((a) => a.callsign === selectedCallsign) ?? null;
   const buttons = BUTTONS_BY_ROLE[role];
   const held = aircraft.filter((a) => HELD_STATES.has(a.state));
-  const approachTraffic = aircraft.filter((a) => APPROACH_STATES.has(a.state));
+  const airborneTraffic = aircraft.filter((a) => AIRBORNE_STATES.has(a.state));
+  const usesAirborneTrafficList = role === "approach" || role === "center";
 
   const [commandText, setCommandText] = useState("");
   const [recording, setRecording] = useState(false);
@@ -242,12 +247,12 @@ export function ClearancePanel({
         ))}
       </div>
 
-      <div className="panel-subheader">Held Positions</div>
+      <div className="panel-subheader">{role === "center" ? "Center Traffic" : "Held Positions"}</div>
       <div className="held-list">
-        {role === "approach"
-          ? approachTraffic.length === 0 && <div className="muted">None on frequency.</div>
+        {usesAirborneTrafficList
+          ? airborneTraffic.length === 0 && <div className="muted">None on frequency.</div>
           : held.length === 0 && <div className="muted">None holding.</div>}
-        {(role === "approach" ? approachTraffic : held).map((ac) => (
+        {(usesAirborneTrafficList ? airborneTraffic : held).map((ac) => (
           <button
             key={ac.callsign}
             className={ac.callsign === selectedCallsign ? "aircraft-row selected" : "aircraft-row"}
@@ -256,8 +261,8 @@ export function ClearancePanel({
             <span className="callsign">{ac.callsign}</span>
             <span className="type">{ac.aircraft_type}</span>
             <span className="state">
-              {role === "approach"
-                ? `${Math.round(ac.altitude_ft)} ft`
+              {usesAirborneTrafficList
+                ? `${Math.round(ac.altitude_ft)} ft · hdg ${Math.round(ac.heading_deg)}`
                 : ac.state === "LinedUp"
                   ? "lined up"
                   : ac.state === "ReadyForTaxi"
@@ -275,6 +280,9 @@ export function ClearancePanel({
             {selected.assigned_runway} ·{" "}
             {selected.rule === "Departure" ? `dest ${selected.destination}` : `from ${selected.origin}`}
           </div>
+          {role === "center" && selected.route && (
+            <div className="detail-line detail-line-sub">Route · {selected.route}</div>
+          )}
           <div
             className={
               selected.owning_role === role ? "detail-line controller-line" : "detail-line controller-line other"
@@ -294,11 +302,13 @@ export function ClearancePanel({
                 (selected.state === "OnApproach" ? (selected.cleared_approach ? " · cleared" : " · not cleared") : "")}
           </div>
           <div className="clearance-buttons">
-            {buttons.map((b) => (
+            {buttons
+              .filter((b) => !(role === "center" && b.clearance === "ClearedApproach" && selected.rule !== "Arrival"))
+              .map((b) => (
               <button key={b.label} onClick={() => issue(b.clearance)}>
                 {b.label}
               </button>
-            ))}
+              ))}
             <button className="standby-button" onClick={sayStandby}>
               Standby
             </button>

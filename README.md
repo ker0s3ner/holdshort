@@ -9,7 +9,7 @@ Every position the human controller is not working runs on its own AI timer (pus
 ## Features
 
 - **Positions.** Delivery, Ground, Tower, Approach and Center. Legacy Ramp profiles remain loadable as a compatibility alias. On launch you pick an airport and a position.
-- **Station-dependent views.** Delivery/Ground use SMR or Tower Cab, Tower uses Tower Cab or SMR, Approach uses Terminal Radar or Tower Cab, and Center uses the wide-area Center Radar view.
+- **Station-dependent views.** Delivery/Ground use ASDE-X/SMR, SAID reference, or Tower Cab; Tower uses Tower Cab, ASDE-X/SMR, or SAID reference; Approach uses STARS terminal radar or Tower Cab; Center has a wide-range ERAM-style Center radar view. The SAID-style view shows transponder tracks as a non-interactive reference. Center datablocks show filed routes; Center works departures through a 150NM local training area, guides them direct after initial climb, and supports vectors, direct-to-airport fixes (`DCT <ICAO>`), and resume-to-destination. Procedural routes use regional choices from the 154-airport catalog; airway routing, sector boundaries, and inter-center handoffs remain future work.
 - **Scope tooling.** A scope command line, DCB, datablocks, handoff tracking, point-outs and controller messaging.
 - **Voice.** Speech-to-text on the mic (whisper.cpp through the Rust backend), a clearance/intent parser, spoken pilot readbacks and ATIS.
 - **Training.** The whole app is the training simulator: procedural traffic, runway/taxiway/airborne safety monitoring, pause/resume, replay checkpoints, explainable scoring and exportable debrief reports. There is no separate scenario picker.
@@ -18,15 +18,15 @@ Every position the human controller is not working runs on its own AI timer (pus
 
 ## Airports
 
-Only KBUR ships inside the app. Every other airport is downloaded on demand from the catalog at `crates/atc-core/data/catalog.json` (49 airports across 15 countries, now including Paris Charles de Gaulle/LFPG in France). The app fetches the catalog and per-airport files from this repository over GitHub's raw content CDN, so pushing a new airport JSON plus a catalog entry makes it installable without an app release.
+Only KBUR ships inside the app. The catalog lists 154 airports across 15 countries; all others are downloaded on demand. The app fetches the catalog and airport files from this repository over GitHub's raw content CDN, so a new airport JSON plus a catalog entry becomes installable without an app release. Run `python3 scripts/generate_coverage_data.py` to regenerate Pages coverage and sync airport coordinates used by Center routes and the world map.
 
-To add one, run the converter with the airport's ICAO code, then add it to `catalog.json`:
+The converter takes an Overpass JSON response plus the airport code, name, and output path:
 
 ```bash
-python3 tools/convert_airport.py <ICAO>
+python3 tools/convert_airport.py /path/to/overpass-response.json ICAO "Airport name" crates/atc-core/data/icao.json
 ```
 
-It pulls surface geometry from the OpenStreetMap Overpass API and converts it to the engine's graph format.
+Then add the airport and region to `catalog.json` and run the coverage generator. The converter transforms OpenStreetMap surface data into the engine's graph format; it does not download the Overpass response itself.
 
 ## Project layout
 
@@ -61,7 +61,7 @@ The TypeScript parser and scope tests in `tools/*_test.cjs` are plain Node scrip
 
 ## Releasing
 
-Releases are built and published by GitHub Actions (`.github/workflows/release.yml`) whenever a `vX.Y.Z` tag is pushed. Each release gets a signed, notarizable DMG plus `latest.json`; installed copies read that endpoint on launch and update themselves.
+Releases are built and published by GitHub Actions (`.github/workflows/release.yml`) whenever a `vX.Y.Z` tag is pushed. Commits to `main` do not update installed apps. Each tagged release gets a signed updater bundle plus `latest.json`; installed copies check that endpoint on launch and offer the update. If the app version already matches the latest release, no update banner appears.
 
 ```bash
 scripts/release.sh 0.34.0

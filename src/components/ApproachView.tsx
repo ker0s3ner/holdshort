@@ -4,6 +4,7 @@ import { fidelityOf, getQuickLook, getScopeSettings } from "../scopeDisplay";
 import { drawLeaderBlock } from "../scopeDatablock";
 import { getRadarPalette } from "../radarPalette";
 import { HANDOFF_FLASH_MS, type HandoffEvent } from "../handoffTracking";
+import { AIRPORT_COORDS } from "../airportCoords";
 
 interface Props {
   airport: AirportData;
@@ -17,6 +18,9 @@ interface Props {
 const NM_TO_M = 1852.0;
 const RING_SPACING_NM = 5;
 const RING_COUNT = 6; // out to 30nm with the default FIT range
+const CENTER_RING_SPACING_NM = 40;
+const CENTER_RING_COUNT = 5; // out to 200nm with the default FIT range
+const CENTER_SERVICE_RADIUS_NM = 150;
 
 /** Ring spacing that fits a chosen range: as many rings as stay readable
  * (at least 3), stepping through the real scope's 0.5/1/2/5/10/20NM
@@ -53,6 +57,7 @@ export function ApproachView({
   onSelectAircraft,
   recentHandoffs,
 }: Props) {
+  const isCenter = role === "center";
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const viewRef = useRef({ scale: 0.004, panX: 0, panY: 0, rot: 0 });
   const dragRef = useRef<{ x: number; y: number } | null>(null);
@@ -96,8 +101,9 @@ export function ApproachView({
     const applyRange = (rangeNm: number) => {
       const w = canvas.width / dpr;
       const h = canvas.height / dpr;
-      const radiusM =
-        rangeNm > 0 ? rangeNm * NM_TO_M : RING_SPACING_NM * RING_COUNT * NM_TO_M;
+      const radiusM = rangeNm > 0
+        ? rangeNm * NM_TO_M
+        : (isCenter ? CENTER_RING_SPACING_NM * CENTER_RING_COUNT : RING_SPACING_NM * RING_COUNT) * NM_TO_M;
       viewRef.current = {
         ...viewRef.current,
         scale: (Math.min(w, h) / 2 / radiusM) * 0.9,
@@ -141,11 +147,13 @@ export function ApproachView({
 
       const center = toScreen(0, 0);
 
-      // Range rings: the legacy 5NMFixed x 6 layout when RANGE is FIT,
-      // otherwise a scaled step out to the selected range. DCB toggles.
+      // FIT uses six 5NM rings for Approach and five 40NM rings for Center;
+      // otherwise the selected range determines ring spacing. DCB toggles.
       if (S.rings) {
-        const stepNm = S.rangeNm > 0 ? pickRingStep(S.rangeNm) : RING_SPACING_NM;
-        const maxNm = S.rangeNm > 0 ? S.rangeNm : stepNm * RING_COUNT;
+        const fitStepNm = isCenter ? CENTER_RING_SPACING_NM : RING_SPACING_NM;
+        const fitRingCount = isCenter ? CENTER_RING_COUNT : RING_COUNT;
+        const stepNm = S.rangeNm > 0 ? pickRingStep(S.rangeNm) : fitStepNm;
+        const maxNm = S.rangeNm > 0 ? S.rangeNm : stepNm * fitRingCount;
         ctx.strokeStyle = palette.gateLinkStroke;
         ctx.lineWidth = 1;
         ctx.font = "9px monospace";
@@ -159,6 +167,22 @@ export function ApproachView({
           ctx.stroke();
           ctx.fillText(`${nm}`, center.sx + r + 2, center.sy - 2);
         }
+      }
+
+      if (isCenter) {
+        const radius = CENTER_SERVICE_RADIUS_NM * NM_TO_M * viewRef.current.scale;
+        ctx.save();
+        ctx.strokeStyle = palette.aircraftArrival;
+        ctx.fillStyle = palette.aircraftArrival;
+        ctx.lineWidth = 1.5;
+        ctx.setLineDash([7, 5]);
+        ctx.beginPath();
+        ctx.arc(center.sx, center.sy, radius, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.setLineDash([]);
+        ctx.font = "bold 10px monospace";
+        ctx.fillText("SIM AREA 150 NM", center.sx + radius * 0.68, center.sy - radius * 0.73);
+        ctx.restore();
       }
 
       // Runways, for reference - at this scale the taxiway network isn't
@@ -181,7 +205,36 @@ export function ApproachView({
       ctx.font = "bold 11px monospace";
       ctx.fillText(airport.icao, center.sx + 8, center.sy + 4);
 
-      for (const ac of aircraftRef.current) {
+      const tracks = roleRef.current === "center"
+        ? aircraftRef.current.filter((ac) => ac.altitude_ft > 0)
+        : aircraftRef.current;
+      if (roleRef.current === "center") {
+        const radiusM = 6_378_137;
+        const refLatRad = airport.reference_point.lat * Math.PI / 180;
+        ctx.save();
+        ctx.globalAlpha = 0.42;
+        ctx.strokeStyle = palette.taxiwayLabel;
+        ctx.fillStyle = palette.taxiwayLabel;
+        ctx.lineWidth = 1;
+        ctx.setLineDash([5, 5]);
+        for (const ac of tracks) {
+          const routeTarget = ac.direct_to_fix ?? ac.destination;
+          const destination = AIRPORT_COORDS[routeTarget];
+          if (!destination) continue;
+          const [lat, lon] = destination;
+          const x = (lon - airport.reference_point.lon) * Math.PI / 180 * radiusM * Math.cos(refLatRad);
+          const y = (lat - airport.reference_point.lat) * Math.PI / 180 * radiusM;
+          const start = toScreen(ac.x, ac.y);
+          const end = toScreen(x, y);
+          ctx.beginPath();
+          ctx.moveTo(start.sx, start.sy);
+          ctx.lineTo(end.sx, end.sy);
+          ctx.stroke();
+          ctx.fillText(routeTarget, end.sx + 4, end.sy - 4);
+        }
+        ctx.restore();
+      }
+      for (const ac of tracks) {
         const { sx, sy } = toScreen(ac.x, ac.y);
         const isSelected = ac.callsign === selectedRef.current;
         const isArrival = ac.rule === "Arrival";
@@ -231,7 +284,8 @@ export function ApproachView({
         const showBlock =
           S.datablockMode === "all" || (S.datablockMode === "selected" && isSelected);
         if (showBlock) {
-          const fid = fidelityOf(ac, "approach", roleRef.current, getQuickLook());
+          const scope = roleRef.current === "center" ? "center" : "approach";
+          const fid = fidelityOf(ac, scope, roleRef.current, getQuickLook());
           const altHundreds = String(Math.round(ac.altitude_ft / 100)).padStart(3, "0");
           const gsTens = String(Math.round(ac.ground_speed_kt / 10)).padStart(2, "0");
           let lines: string[];
@@ -244,6 +298,8 @@ export function ApproachView({
             if (ac.assigned_speed_kt != null)
               parts.push(String(Math.round(ac.assigned_speed_kt)));
             lines = [ac.callsign, `${altHundreds} ${gsTens}`];
+            if (roleRef.current === "center" && ac.route)
+              lines.push(ac.route.toUpperCase());
             if (parts.length) lines.push(parts.join(" "));
           } else if (fid === "PDB") {
             lines = [ac.callsign, `${altHundreds} ${gsTens}`];
@@ -272,7 +328,10 @@ export function ApproachView({
       const my = clientY - rect.top;
       let closest: string | null = null;
       let bestDist = 14;
-      for (const ac of aircraftRef.current) {
+      const tracks = roleRef.current === "center"
+        ? aircraftRef.current.filter((ac) => ac.altitude_ft > 0)
+        : aircraftRef.current;
+      for (const ac of tracks) {
         const { sx, sy } = toScreen(ac.x, ac.y);
         const d = Math.hypot(sx - mx, sy - my);
         if (d < bestDist) {

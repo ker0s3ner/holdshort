@@ -1,12 +1,13 @@
 import type { ControllerRole } from "./types";
 
-export type ViewMode = "smr" | "tower" | "terminal" | "enroute";
+export type ViewMode = "smr" | "said" | "tower" | "terminal" | "enroute";
 
 export const VIEW_LABELS: Record<ViewMode, string> = {
-  smr: "SMR",
+  smr: "ASDE-X / SMR",
+  said: "SAID Reference",
   tower: "Tower Cab",
-  terminal: "Terminal Radar",
-  enroute: "Center Radar",
+  terminal: "STARS Terminal Radar",
+  enroute: "ERAM Center Radar",
 };
 
 /** Display choices follow the station, like CRC: a center position does not
@@ -18,11 +19,11 @@ export function viewsForRole(role: ControllerRole): ViewMode[] {
     case "approach":
       return ["terminal", "tower"];
     case "tower":
-      return ["tower", "smr"];
+      return ["tower", "smr", "said"];
     case "ground":
     case "delivery":
     case "ramp":
-      return ["smr", "tower"];
+      return ["smr", "said", "tower"];
   }
 }
 

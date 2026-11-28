@@ -123,15 +123,17 @@ pub struct Aircraft {
     /// glideslope, a standard speed profile) - None means "flying its own
     /// profile", Some means Approach has actually vectored it.
     pub assigned_heading_deg: Option<f64>,
+    /// Temporary en-route fix assigned by Center. Once reached, navigation
+    /// resumes toward the filed destination.
+    pub direct_to_fix: Option<String>,
     pub assigned_altitude_ft: Option<f64>,
     pub assigned_speed_kt: Option<f64>,
     /// Required before an arrival may transition from OnApproach into
     /// LandingRollout - without it, the aircraft holds short final rather
     /// than landing itself.
     pub cleared_approach: bool,
-    /// Sim clock timestamp when this aircraft entered Departed (climb-out),
-    /// so it can be removed from the sim after a bounded, realistic climb
-    /// instead of either vanishing instantly or climbing forever.
+    /// Sim clock timestamp when this aircraft entered the airborne departure
+    /// phase, retained for route timing and handoff/debrief history.
     pub departed_at_s: Option<f64>,
     /// Node id of a hold-short restriction, if any; aircraft will not
     /// proceed past this point until the restriction is cleared.

@@ -47,9 +47,15 @@ const AUTO_APPROACH_CLEARANCE_DELAY_S: f64 = 20.0;
 const DEPARTURE_CRUISE_ALT_FT: f64 = 10_000.0;
 /// ~1800 ft/min initial climb.
 const DEPARTURE_CLIMB_RATE_FPS: f64 = 30.0;
-/// How long a departure stays visible climbing out before being handed
-/// off/removed, win or lose on reaching DEPARTURE_CRUISE_ALT_FT first.
-const DEPARTURE_VISIBLE_MAX_S: f64 = 90.0;
+const DEPARTURE_DIRECT_TO_ALT_FT: f64 = 3_000.0;
+const DEPARTURE_DIRECT_TO_AFTER_S: f64 = 90.0;
+/// Radius of the simplified local Center training area. Departures remain
+/// under Center after leveling at cruise and leave the simulation only when
+/// they reach this boundary; real ARTCC sectors and adjacent-center handoffs
+/// are outside this airport-local model.
+const CENTER_SERVICE_RADIUS_M: f64 = 150.0 * 1852.0;
+const DESTINATION_ARRIVAL_RADIUS_M: f64 = 3.0 * 1852.0;
+const CENTER_FIX_ARRIVAL_RADIUS_M: f64 = 2.0 * 1852.0;
 
 #[derive(Debug, Clone, Serialize)]
 pub struct SimEvent {
@@ -183,6 +189,7 @@ impl Simulation {
             ready_since_s: Some(self.clock_s),
             altitude_ft: 0.0,
             assigned_heading_deg: None,
+            direct_to_fix: None,
             assigned_altitude_ft: None,
             assigned_speed_kt: None,
             cleared_approach: false,
@@ -281,6 +288,7 @@ impl Simulation {
             // spawns instead of climbing to "catch up" to the glideslope.
             altitude_ft: APPROACH_SPAWN_DISTANCE_M * GLIDESLOPE_FT_PER_M,
             assigned_heading_deg: None,
+            direct_to_fix: None,
             assigned_altitude_ft: None,
             assigned_speed_kt: None,
             cleared_approach: false,
@@ -320,6 +328,22 @@ impl Simulation {
                 .find_path(&current, &gate_node)
                 .ok_or_else(|| "no route to gate".to_string())?;
             Some(route)
+        } else {
+            None
+        };
+
+        let direct_fix = if let Clearance::DirectToFix { ref fix } = cmd.clearance {
+            let fix = fix.trim().to_ascii_uppercase();
+            let (x, y) = crate::airport_coords::destination_xy(
+                &fix,
+                self.airport.reference_point.lat,
+                self.airport.reference_point.lon,
+            )
+            .ok_or_else(|| format!("unknown route fix {fix}"))?;
+            if x.hypot(y) > CENTER_SERVICE_RADIUS_M {
+                return Err(format!("route fix {fix} is outside the 150NM training area"));
+            }
+            Some(fix)
         } else {
             None
         };
@@ -454,6 +478,29 @@ impl Simulation {
             Clearance::Vector { heading_deg } => {
                 ac.assigned_heading_deg = Some(heading_deg.rem_euclid(360.0));
             }
+            Clearance::DirectToDestination => {
+                ac.assigned_heading_deg = None;
+                ac.direct_to_fix = None;
+                ac.flight_plan.route = format!(
+                    "{} DCT {}",
+                    ac.flight_plan.origin, ac.flight_plan.destination
+                );
+            }
+            Clearance::DirectToFix { .. } => {
+                let fix = direct_fix.expect("pre-resolved above");
+                if active_role != ControllerRole::Center {
+                    return Err("direct-to fixes are a Center clearance".to_string());
+                }
+                if ac.state != AircraftState::Departed {
+                    return Err(format!("{} is not an airborne departure", ac.callsign));
+                }
+                ac.assigned_heading_deg = None;
+                ac.flight_plan.route = format!(
+                    "{} DCT {} DCT {}",
+                    ac.flight_plan.origin, fix, ac.flight_plan.destination
+                );
+                ac.direct_to_fix = Some(fix);
+            }
             Clearance::DescendAndMaintain { altitude_ft } | Clearance::ClimbAndMaintain { altitude_ft } => {
                 ac.assigned_altitude_ft = Some(altitude_ft.max(0.0));
             }
@@ -472,6 +519,8 @@ impl Simulation {
         self.clock_s = (self.clock_s + dt_s) % 86400.0;
         let mut events = Vec::new();
         let mut done: Vec<String> = Vec::new();
+        let airport_lat = self.airport.reference_point.lat;
+        let airport_lon = self.airport.reference_point.lon;
 
         for ac in self.aircraft.values_mut() {
             match ac.state {
@@ -558,13 +607,42 @@ impl Simulation {
                     }
                 }
                 AircraftState::Departed => {
-                    // A bounded, visible climb-out instead of vanishing the
-                    // instant takeoff speed is hit - Approach's airspace,
-                    // responds to Vector/ClimbAndMaintain/AssignSpeed like
-                    // OnApproach does, until it reaches cruise or simply
-                    // flies far enough out to hand off.
-                    let since = ac.departed_at_s.unwrap_or(self.clock_s);
-                    let target_heading = ac.assigned_heading_deg.unwrap_or(ac.heading_deg);
+                    // Follow the runway heading through initial climb, then
+                    // fly direct to the filed destination when its coordinates
+                    // are known. A controller vector takes precedence over the
+                    // route guidance and is cleared by returning direct.
+                    let destination = crate::airport_coords::destination_xy(
+                        &ac.flight_plan.destination,
+                        airport_lat,
+                        airport_lon,
+                    );
+                    let elapsed = (self.clock_s - ac.departed_at_s.unwrap_or(self.clock_s))
+                        .rem_euclid(86400.0);
+                    let fix_xy = ac.direct_to_fix.as_ref().and_then(|fix| {
+                        crate::airport_coords::destination_xy(fix, airport_lat, airport_lon)
+                    });
+                    if ac.assigned_heading_deg.is_none() {
+                        if let Some((fix_x, fix_y)) = fix_xy {
+                            if (fix_x - ac.x).hypot(fix_y - ac.y)
+                                <= CENTER_FIX_ARRIVAL_RADIUS_M
+                            {
+                                ac.direct_to_fix = None;
+                            }
+                        }
+                    }
+                    let waypoint = ac.direct_to_fix.as_ref().and_then(|fix| {
+                        crate::airport_coords::destination_xy(fix, airport_lat, airport_lon)
+                    });
+                    let direct_heading = if ac.altitude_ft >= DEPARTURE_DIRECT_TO_ALT_FT
+                        || elapsed >= DEPARTURE_DIRECT_TO_AFTER_S
+                    {
+                        waypoint.or(destination).map(|(x, y)| {
+                            ((x - ac.x).atan2(y - ac.y).to_degrees() + 360.0) % 360.0
+                        })
+                    } else {
+                        None
+                    };
+                    let target_heading = ac.assigned_heading_deg.or(direct_heading).unwrap_or(ac.heading_deg);
                     turn_toward(ac, target_heading, dt_s);
                     let target_speed = ac.assigned_speed_kt.unwrap_or(250.0);
                     ac.ground_speed_kt =
@@ -575,9 +653,13 @@ impl Simulation {
                     let heading_rad = ac.heading_deg.to_radians();
                     ac.x += heading_rad.sin() * move_dist;
                     ac.y += heading_rad.cos() * move_dist;
-                    if ac.altitude_ft >= DEPARTURE_CRUISE_ALT_FT
-                        || self.clock_s - since >= DEPARTURE_VISIBLE_MAX_S
-                    {
+                    let reached_destination = ac.assigned_heading_deg.is_none()
+                        && ac.direct_to_fix.is_none()
+                        && destination.is_some_and(|(x, y)| {
+                            (x - ac.x).hypot(y - ac.y) <= DESTINATION_ARRIVAL_RADIUS_M
+                        });
+                    let left_service_area = ac.x.hypot(ac.y) >= CENTER_SERVICE_RADIUS_M;
+                    if reached_destination || left_service_area {
                         done.push(ac.callsign.clone());
                     }
                 }
