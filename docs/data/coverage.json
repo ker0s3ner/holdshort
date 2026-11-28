@@ -308,6 +308,12 @@
           "lon": 24.582156599999998
         },
         {
+          "icao": "EFKH",
+          "name": "Kuhmo Airport",
+          "lat": 64.11303409615385,
+          "lon": 29.438223361538455
+        },
+        {
           "icao": "EFKI",
           "name": "Kajaani Airport",
           "lat": 64.28539247500001,
@@ -386,6 +392,24 @@
           "lon": 21.796602110000002
         },
         {
+          "icao": "EFRA",
+          "name": "Rautavaara Airport",
+          "lat": 63.426464164705884,
+          "lon": 28.12443602352941
+        },
+        {
+          "icao": "EFRH",
+          "name": "Raahe-Pattijoki Airport",
+          "lat": 64.6882926,
+          "lon": 24.6953517
+        },
+        {
+          "icao": "EFRN",
+          "name": "Rantasalmi Airport",
+          "lat": 62.066356866666666,
+          "lon": 28.356812483333332
+        },
+        {
           "icao": "EFRO",
           "name": "Rovaniemi Airport",
           "lat": 66.56666685,
@@ -396,6 +420,12 @@
           "name": "Savonlinna Airport",
           "lat": 61.9436561419355,
           "lon": 28.94323350967742
+        },
+        {
+          "icao": "EFSE",
+          "name": "Sel\u00e4np\u00e4\u00e4 Airport",
+          "lat": 61.063553014285716,
+          "lon": 26.796293285714285
         },
         {
           "icao": "EFSI",
@@ -432,6 +462,12 @@
           "name": "Vaasa Airport",
           "lat": 63.047603534999986,
           "lon": 21.762604689999996
+        },
+        {
+          "icao": "EFYL",
+          "name": "Ylivieska Airport",
+          "lat": 64.05449023333334,
+          "lon": 24.722366333333337
         }
       ]
     },

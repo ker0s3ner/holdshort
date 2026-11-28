@@ -1,0 +1,205 @@
+{
+  "icao": "EFRH",
+  "name": "Raahe-Pattijoki Airport",
+  "reference_point": {
+    "lat": 64.6882926,
+    "lon": 24.6953517
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "2272975553",
+      "lat": 64.6870436,
+      "lon": 24.7053726,
+      "x": 476.93,
+      "y": -139.04
+    },
+    {
+      "id": "2272975644",
+      "lat": 64.6895416,
+      "lon": 24.6853308,
+      "x": -476.93,
+      "y": 139.04
+    },
+    {
+      "id": "synstand1",
+      "lat": 64.68784405971343,
+      "lon": 24.70122934633101,
+      "x": 279.74,
+      "y": -49.93
+    },
+    {
+      "id": "synstand2",
+      "lat": 64.68775505884888,
+      "lon": 24.70186772902887,
+      "x": 310.12,
+      "y": -59.84
+    },
+    {
+      "id": "synstand3",
+      "lat": 64.6875725760797,
+      "lon": 24.702433617348852,
+      "x": 337.06,
+      "y": -80.15
+    },
+    {
+      "id": "synstand4",
+      "lat": 64.68753974033775,
+      "lon": 24.701971213182045,
+      "x": 315.05,
+      "y": -83.81
+    },
+    {
+      "id": "synstand5",
+      "lat": 64.68764123865895,
+      "lon": 24.701307602590592,
+      "x": 283.46,
+      "y": -72.51
+    },
+    {
+      "id": "synstand6",
+      "lat": 64.68771948802782,
+      "lon": 24.700509408703276,
+      "x": 245.48,
+      "y": -63.8
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "2272975644",
+      "to": "2272975553",
+      "kind": "runway",
+      "ref": "10/28",
+      "length_m": 993.57
+    },
+    {
+      "id": "synlink1",
+      "from": "synstand1",
+      "to": "2272975553",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 216.39
+    },
+    {
+      "id": "synlink2",
+      "from": "synstand2",
+      "to": "2272975553",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 184.66
+    },
+    {
+      "id": "synlink3",
+      "from": "synstand3",
+      "to": "2272975553",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 151.76
+    },
+    {
+      "id": "synlink4",
+      "from": "synstand4",
+      "to": "2272975553",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 171.04
+    },
+    {
+      "id": "synlink5",
+      "from": "synstand5",
+      "to": "2272975553",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 204.59
+    },
+    {
+      "id": "synlink6",
+      "from": "synstand6",
+      "to": "2272975553",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 243.38
+    }
+  ],
+  "runways": [
+    {
+      "ref": "10/28",
+      "ends": [
+        "10",
+        "28"
+      ],
+      "width_m": 15.0,
+      "surface": "asphalt",
+      "node_start": "2272975644",
+      "node_end": "2272975553",
+      "heading_deg": 106.3
+    }
+  ],
+  "parking_positions": [
+    {
+      "id": "synstand1",
+      "ref": "STAND 1",
+      "node": "synstand1",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand2",
+      "ref": "STAND 2",
+      "node": "synstand2",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand3",
+      "ref": "STAND 3",
+      "node": "synstand3",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand4",
+      "ref": "STAND 4",
+      "node": "synstand4",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand5",
+      "ref": "STAND 5",
+      "node": "synstand5",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand6",
+      "ref": "STAND 6",
+      "node": "synstand6",
+      "parking_type": "gate"
+    }
+  ],
+  "areas": [
+    {
+      "kind": "apron",
+      "points": [
+        [
+          276.02,
+          -46.59
+        ],
+        [
+          338.11,
+          -65.81
+        ],
+        [
+          344.65,
+          -95.21
+        ],
+        [
+          239.77,
+          -63.61
+        ],
+        [
+          276.02,
+          -46.59
+        ]
+      ]
+    }
+  ],
+  "towers": []
+}

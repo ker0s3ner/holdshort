@@ -240,6 +240,11 @@
     "region": "Finland"
   },
   {
+    "icao": "EFKH",
+    "name": "Kuhmo Airport",
+    "region": "Finland"
+  },
+  {
     "icao": "EFKI",
     "name": "Kajaani Airport",
     "region": "Finland"
@@ -305,6 +310,21 @@
     "region": "Finland"
   },
   {
+    "icao": "EFRA",
+    "name": "Rautavaara Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFRH",
+    "name": "Raahe-Pattijoki Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFRN",
+    "name": "Rantasalmi Airport",
+    "region": "Finland"
+  },
+  {
     "icao": "EFRO",
     "name": "Rovaniemi Airport",
     "region": "Finland"
@@ -312,6 +332,11 @@
   {
     "icao": "EFSA",
     "name": "Savonlinna Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFSE",
+    "name": "Selänpää Airport",
     "region": "Finland"
   },
   {
@@ -342,6 +367,11 @@
   {
     "icao": "EFVA",
     "name": "Vaasa Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFYL",
+    "name": "Ylivieska Airport",
     "region": "Finland"
   },
   {

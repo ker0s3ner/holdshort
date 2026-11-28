@@ -9,7 +9,7 @@ Every position the human controller is not working runs on its own AI timer (pus
 ## Features
 
 - **Positions.** Delivery, Ground, Tower, Approach and Center. Legacy Ramp profiles remain loadable as a compatibility alias. On launch you pick an airport and a position.
-- **Station-dependent views.** Delivery/Ground use ASDE-X/SMR, SAID reference, or Tower Cab; Tower uses Tower Cab, ASDE-X/SMR, or SAID reference; Approach uses STARS terminal radar or Tower Cab; Center has a wide-range ERAM-style Center radar view. The SAID-style view shows transponder tracks as a non-interactive reference. Center datablocks show filed routes; Center works departures through a 150NM local training area, guides them direct after initial climb, and supports vectors, direct-to-airport fixes (`DCT <ICAO>`), and resume-to-destination. Procedural routes use regional choices from the 162-airport catalog; airway routing, sector boundaries, and inter-center handoffs remain future work.
+- **Station-dependent views.** Delivery/Ground use ASDE-X/SMR, SAID reference, or Tower Cab; Tower uses Tower Cab, ASDE-X/SMR, or SAID reference; Approach uses STARS terminal radar or Tower Cab; Center has a wide-range ERAM-style Center radar view. The SAID-style view shows transponder tracks as a non-interactive reference. Center datablocks show filed routes; Center works departures through a 150NM local training area, guides them direct after initial climb, and supports vectors, direct-to-airport fixes (`DCT <ICAO>`), and resume-to-destination. Procedural routes use regional choices from the 168-airport catalog; airway routing, sector boundaries, and inter-center handoffs remain future work.
 - **Scope tooling.** A scope command line, DCB, datablocks, handoff tracking, point-outs and controller messaging.
 - **Voice.** Speech-to-text on the mic (whisper.cpp through the Rust backend), a clearance/intent parser, spoken pilot readbacks and ATIS.
 - **Training.** The whole app is the training simulator: procedural traffic, runway/taxiway/airborne safety monitoring, pause/resume, replay checkpoints, explainable scoring and exportable debrief reports. There is no separate scenario picker.
@@ -18,7 +18,7 @@ Every position the human controller is not working runs on its own AI timer (pus
 
 ## Airports
 
-Only KBUR ships inside the app. The catalog lists 162 airports across 15 countries; all others are downloaded on demand. The app fetches the catalog and airport files from this repository over GitHub's raw content CDN, so a new airport JSON plus a catalog entry becomes installable without an app release. Run `python3 scripts/generate_coverage_data.py` to regenerate Pages coverage and sync airport coordinates used by Center routes and the world map.
+Only KBUR ships inside the app. The catalog lists 168 airports across 15 countries; all others are downloaded on demand. The app fetches the catalog and airport files from this repository over GitHub's raw content CDN, so a new airport JSON plus a catalog entry becomes installable without an app release. Run `python3 scripts/generate_coverage_data.py` to regenerate Pages coverage and sync airport coordinates used by Center routes and the world map.
 
 The converter takes an Overpass JSON response plus the airport code, name, and output path:
 
