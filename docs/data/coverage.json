@@ -254,10 +254,34 @@
           "lon": 23.4230555
         },
         {
+          "icao": "EFHA",
+          "name": "Halli Airport",
+          "lat": 61.85621367272727,
+          "lon": 24.79161834545454
+        },
+        {
           "icao": "EFHK",
           "name": "Helsinki-Vantaa Airport",
           "lat": 60.32114117916665,
           "lon": 24.953134143055546
+        },
+        {
+          "icao": "EFHV",
+          "name": "Hyvink\u00e4\u00e4 Airfield",
+          "lat": 60.65460916470588,
+          "lon": 24.88166742941176
+        },
+        {
+          "icao": "EFIK",
+          "name": "Kiikala Airport",
+          "lat": 60.46269358235295,
+          "lon": 23.650799923529412
+        },
+        {
+          "icao": "EFIM",
+          "name": "Immola Airport",
+          "lat": 61.25004332222222,
+          "lon": 28.905627666666664
         },
         {
           "icao": "EFIV",
@@ -290,10 +314,28 @@
           "lon": 27.691433825000004
         },
         {
+          "icao": "EFKJ",
+          "name": "Kauhajoki Airport",
+          "lat": 62.46280603333334,
+          "lon": 22.388005855555562
+        },
+        {
           "icao": "EFKK",
           "name": "Kokkola-Pietarsaari Airport",
           "lat": 63.72032452857143,
           "lon": 23.140466857142858
+        },
+        {
+          "icao": "EFKM",
+          "name": "Kemij\u00e4rvi Airport",
+          "lat": 66.71255526153847,
+          "lon": 27.157067749999992
+        },
+        {
+          "icao": "EFKO",
+          "name": "Kalajoki Airport",
+          "lat": 64.22832412857143,
+          "lon": 23.825589571428573
         },
         {
           "icao": "EFKS",
@@ -312,6 +354,12 @@
           "name": "Kuopio Airport",
           "lat": 63.00863458749999,
           "lon": 27.7963621625
+        },
+        {
+          "icao": "EFLA",
+          "name": "Lahti-Vesivehmaa Airport",
+          "lat": 61.14460953272727,
+          "lon": 25.69178076
         },
         {
           "icao": "EFLP",

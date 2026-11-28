@@ -195,8 +195,28 @@
     "region": "Finland"
   },
   {
+    "icao": "EFHA",
+    "name": "Halli Airport",
+    "region": "Finland"
+  },
+  {
     "icao": "EFHK",
     "name": "Helsinki-Vantaa Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFHV",
+    "name": "Hyvinkää Airfield",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFIK",
+    "name": "Kiikala Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFIM",
+    "name": "Immola Airport",
     "region": "Finland"
   },
   {
@@ -225,8 +245,23 @@
     "region": "Finland"
   },
   {
+    "icao": "EFKJ",
+    "name": "Kauhajoki Airport",
+    "region": "Finland"
+  },
+  {
     "icao": "EFKK",
     "name": "Kokkola-Pietarsaari Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFKM",
+    "name": "Kemijärvi Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFKO",
+    "name": "Kalajoki Airport",
     "region": "Finland"
   },
   {
@@ -242,6 +277,11 @@
   {
     "icao": "EFKU",
     "name": "Kuopio Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFLA",
+    "name": "Lahti-Vesivehmaa Airport",
     "region": "Finland"
   },
   {
