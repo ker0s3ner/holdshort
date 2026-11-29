@@ -1,0 +1,353 @@
+{
+  "icao": "EFPY",
+  "name": "Pyh\u00e4salmi Airport",
+  "reference_point": {
+    "lat": 63.728770299999994,
+    "lon": 25.9329134
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "1657796011",
+      "lat": 63.7236754,
+      "lon": 25.938102,
+      "x": 255.65,
+      "y": -567.16
+    },
+    {
+      "id": "1657796029",
+      "lat": 63.7338652,
+      "lon": 25.9277248,
+      "x": -255.65,
+      "y": 567.16
+    },
+    {
+      "id": "synstand1",
+      "lat": 63.73290007368822,
+      "lon": 25.92859949527367,
+      "x": -212.56,
+      "y": 459.72
+    },
+    {
+      "id": "synstand2",
+      "lat": 63.73274509566009,
+      "lon": 25.92784031855943,
+      "x": -249.96,
+      "y": 442.47
+    },
+    {
+      "id": "synstand3",
+      "lat": 63.73253121767668,
+      "lon": 25.927735819711877,
+      "x": -255.11,
+      "y": 418.66
+    },
+    {
+      "id": "synstand4",
+      "lat": 63.732267156230414,
+      "lon": 25.927796250053873,
+      "x": -252.13,
+      "y": 389.27
+    },
+    {
+      "id": "synstand5",
+      "lat": 63.73234511879546,
+      "lon": 25.927286168071035,
+      "x": -277.27,
+      "y": 397.95
+    },
+    {
+      "id": "synstand6",
+      "lat": 63.73257773295308,
+      "lon": 25.926914574174152,
+      "x": -295.58,
+      "y": 423.84
+    },
+    {
+      "id": "synstand7",
+      "lat": 63.73260679021084,
+      "lon": 25.92652046023502,
+      "x": -315.0,
+      "y": 427.08
+    },
+    {
+      "id": "synstand8",
+      "lat": 63.73272844112268,
+      "lon": 25.927214159366578,
+      "x": -280.81,
+      "y": 440.62
+    },
+    {
+      "id": "synstand9",
+      "lat": 63.732783291713716,
+      "lon": 25.927350753342182,
+      "x": -274.08,
+      "y": 446.72
+    },
+    {
+      "id": "synstand10",
+      "lat": 63.73294146610865,
+      "lon": 25.928035834433384,
+      "x": -240.33,
+      "y": 464.33
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "1657796029",
+      "to": "1657796011",
+      "kind": "runway",
+      "ref": "15/33",
+      "length_m": 1244.23
+    },
+    {
+      "id": "synlink1",
+      "from": "synstand1",
+      "to": "1657796029",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 115.76
+    },
+    {
+      "id": "synlink2",
+      "from": "synstand2",
+      "to": "1657796029",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 124.82
+    },
+    {
+      "id": "synlink3",
+      "from": "synstand3",
+      "to": "1657796029",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 148.5
+    },
+    {
+      "id": "synlink4",
+      "from": "synstand4",
+      "to": "1657796029",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 177.93
+    },
+    {
+      "id": "synlink5",
+      "from": "synstand5",
+      "to": "1657796029",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 170.59
+    },
+    {
+      "id": "synlink6",
+      "from": "synstand6",
+      "to": "1657796029",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 148.78
+    },
+    {
+      "id": "synlink7",
+      "from": "synstand7",
+      "to": "1657796029",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 152.14
+    },
+    {
+      "id": "synlink8",
+      "from": "synstand8",
+      "to": "1657796029",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 129.02
+    },
+    {
+      "id": "synlink9",
+      "from": "synstand9",
+      "to": "1657796029",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 121.84
+    },
+    {
+      "id": "synlink10",
+      "from": "synstand10",
+      "to": "1657796029",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 103.96
+    }
+  ],
+  "runways": [
+    {
+      "ref": "15/33",
+      "ends": [
+        "15",
+        "33"
+      ],
+      "width_m": null,
+      "surface": "asphalt",
+      "node_start": "1657796029",
+      "node_end": "1657796011",
+      "heading_deg": 155.7
+    }
+  ],
+  "parking_positions": [
+    {
+      "id": "synstand1",
+      "ref": "STAND 1",
+      "node": "synstand1",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand2",
+      "ref": "STAND 2",
+      "node": "synstand2",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand3",
+      "ref": "STAND 3",
+      "node": "synstand3",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand4",
+      "ref": "STAND 4",
+      "node": "synstand4",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand5",
+      "ref": "STAND 5",
+      "node": "synstand5",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand6",
+      "ref": "STAND 6",
+      "node": "synstand6",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand7",
+      "ref": "STAND 7",
+      "node": "synstand7",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand8",
+      "ref": "STAND 8",
+      "node": "synstand8",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand9",
+      "ref": "STAND 9",
+      "node": "synstand9",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand10",
+      "ref": "STAND 10",
+      "node": "synstand10",
+      "parking_type": "gate"
+    }
+  ],
+  "areas": [
+    {
+      "kind": "apron",
+      "points": [
+        [
+          -208.13,
+          462.05
+        ],
+        [
+          -261.01,
+          438.31
+        ],
+        [
+          -245.42,
+          403.96
+        ],
+        [
+          -250.44,
+          400.25
+        ],
+        [
+          -243.3,
+          387.57
+        ],
+        [
+          -258.31,
+          381.25
+        ],
+        [
+          -270.23,
+          375.75
+        ],
+        [
+          -280.86,
+          398.76
+        ],
+        [
+          -293.27,
+          423.52
+        ],
+        [
+          -301.71,
+          422.71
+        ],
+        [
+          -303.21,
+          426.15
+        ],
+        [
+          -322.78,
+          417.69
+        ],
+        [
+          -326.73,
+          424.31
+        ],
+        [
+          -296.16,
+          435.93
+        ],
+        [
+          -284.44,
+          442.01
+        ],
+        [
+          -283.38,
+          447.56
+        ],
+        [
+          -288.14,
+          461.83
+        ],
+        [
+          -281.27,
+          465.27
+        ],
+        [
+          -275.19,
+          451.52
+        ],
+        [
+          -214.88,
+          477.73
+        ],
+        [
+          -208.13,
+          462.05
+        ]
+      ]
+    }
+  ],
+  "towers": []
+}

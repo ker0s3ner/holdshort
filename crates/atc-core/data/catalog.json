@@ -310,6 +310,16 @@
     "region": "Finland"
   },
   {
+    "icao": "EFPU",
+    "name": "Pudasjärvi Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFPY",
+    "name": "Pyhäsalmi Airport",
+    "region": "Finland"
+  },
+  {
     "icao": "EFRA",
     "name": "Rautavaara Airport",
     "region": "Finland"
@@ -327,6 +337,11 @@
   {
     "icao": "EFRO",
     "name": "Rovaniemi Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFRU",
+    "name": "Ranua Airport",
     "region": "Finland"
   },
   {
@@ -367,6 +382,16 @@
   {
     "icao": "EFVA",
     "name": "Vaasa Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFVP",
+    "name": "Vampula Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFWB",
+    "name": "Wredeby Airport",
     "region": "Finland"
   },
   {

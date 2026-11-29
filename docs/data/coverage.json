@@ -392,6 +392,18 @@
           "lon": 21.796602110000002
         },
         {
+          "icao": "EFPU",
+          "name": "Pudasj\u00e4rvi Airport",
+          "lat": 65.40224676,
+          "lon": 26.95410216
+        },
+        {
+          "icao": "EFPY",
+          "name": "Pyh\u00e4salmi Airport",
+          "lat": 63.728770299999994,
+          "lon": 25.9329134
+        },
+        {
           "icao": "EFRA",
           "name": "Rautavaara Airport",
           "lat": 63.426464164705884,
@@ -414,6 +426,12 @@
           "name": "Rovaniemi Airport",
           "lat": 66.56666685,
           "lon": 25.833934542857143
+        },
+        {
+          "icao": "EFRU",
+          "name": "Ranua Airport",
+          "lat": 65.97394807500001,
+          "lon": 26.3635126
         },
         {
           "icao": "EFSA",
@@ -462,6 +480,18 @@
           "name": "Vaasa Airport",
           "lat": 63.047603534999986,
           "lon": 21.762604689999996
+        },
+        {
+          "icao": "EFVP",
+          "name": "Vampula Airport",
+          "lat": 61.03963257272728,
+          "lon": 22.591538445454546
+        },
+        {
+          "icao": "EFWB",
+          "name": "Wredeby Airport",
+          "lat": 60.663750300000004,
+          "lon": 26.74578455
         },
         {
           "icao": "EFYL",
