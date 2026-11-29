@@ -1011,6 +1011,18 @@
           "lon": 23.354514238461544
         },
         {
+          "icao": "ENBL",
+          "name": "F\u00f8rde Airport, Bringeland",
+          "lat": 61.3920434375,
+          "lon": 5.7630589
+        },
+        {
+          "icao": "ENBN",
+          "name": "Br\u00f8nn\u00f8ysund Airport, Br\u00f8nn\u00f8y",
+          "lat": 65.45962078421051,
+          "lon": 12.214570599999997
+        },
+        {
           "icao": "ENBO",
           "name": "Bod\u00f8 Airport",
           "lat": 67.26878127083334,
@@ -1021,6 +1033,18 @@
           "name": "Bergen Flesland Airport",
           "lat": 60.29427161111111,
           "lon": 5.217841077777778
+        },
+        {
+          "icao": "ENBS",
+          "name": "B\u00e5tsfjord Airport",
+          "lat": 70.60092556000002,
+          "lon": 29.69463126
+        },
+        {
+          "icao": "ENBV",
+          "name": "Berlev\u00e5g Airport",
+          "lat": 70.87112601111113,
+          "lon": 29.0297585
         },
         {
           "icao": "ENCN",
@@ -1047,6 +1071,12 @@
           "lon": 5.022728188888888
         },
         {
+          "icao": "ENGK",
+          "name": "Arendal Airport, Gullknapp",
+          "lat": 58.51770405999999,
+          "lon": 8.705835260000002
+        },
+        {
           "icao": "ENGM",
           "name": "Oslo Gardermoen Airport",
           "lat": 60.1956788,
@@ -1059,10 +1089,34 @@
           "lon": 5.212171844444445
         },
         {
+          "icao": "ENHF",
+          "name": "Hammerfest Airport",
+          "lat": 70.68047815333333,
+          "lon": 23.67233851333333
+        },
+        {
+          "icao": "ENHK",
+          "name": "Hasvik Airport",
+          "lat": 70.48554208750001,
+          "lon": 22.145909700000004
+        },
+        {
+          "icao": "ENHV",
+          "name": "Honningsv\u00e5g Airport, Valan",
+          "lat": 71.009693625,
+          "lon": 25.980078762499996
+        },
+        {
           "icao": "ENKB",
           "name": "Kristiansund Airport, Kvernberget",
           "lat": 63.113193599999995,
           "lon": 7.8336312714285725
+        },
+        {
+          "icao": "ENKJ",
+          "name": "Kjeller Airport",
+          "lat": 59.968812715384615,
+          "lon": 11.04135683846154
         },
         {
           "icao": "ENKR",
@@ -1071,10 +1125,28 @@
           "lon": 29.883570118749997
         },
         {
+          "icao": "ENLK",
+          "name": "Leknes Airport",
+          "lat": 68.1535771125,
+          "lon": 13.6108599375
+        },
+        {
+          "icao": "ENMH",
+          "name": "Mehamn Airport",
+          "lat": 71.028101625,
+          "lon": 27.8264817875
+        },
+        {
           "icao": "ENML",
           "name": "Molde Airport, \u00c5r\u00f8",
           "lat": 62.745001592307695,
           "lon": 7.263859469230768
+        },
+        {
+          "icao": "ENMS",
+          "name": "Mosj\u00f8en Airport, Kj\u00e6rstad",
+          "lat": 65.78387251666666,
+          "lon": 13.215041316666666
         },
         {
           "icao": "ENNA",
@@ -1083,10 +1155,94 @@
           "lon": 24.974114394444445
         },
         {
+          "icao": "ENNM",
+          "name": "Namsos Airport",
+          "lat": 64.4721467,
+          "lon": 11.577699249999998
+        },
+        {
+          "icao": "ENNO",
+          "name": "Notodden Airport",
+          "lat": 59.56570013333334,
+          "lon": 9.211813650000002
+        },
+        {
+          "icao": "ENOL",
+          "name": "\u00d8rland Airport",
+          "lat": 63.700835072,
+          "lon": 9.601895284
+        },
+        {
+          "icao": "ENOV",
+          "name": "\u00d8rsta\u2013Volda Airport, Hovden",
+          "lat": 62.18038054,
+          "lon": 6.07555142
+        },
+        {
+          "icao": "ENRA",
+          "name": "Mo i Rana Airport, R\u00f8ssvoll",
+          "lat": 66.36436743,
+          "lon": 14.300432510000002
+        },
+        {
+          "icao": "ENRO",
+          "name": "R\u00f8ros Airport",
+          "lat": 62.57915585,
+          "lon": 11.34473955
+        },
+        {
+          "icao": "ENRS",
+          "name": "R\u00f8st Airport",
+          "lat": 67.52698004444444,
+          "lon": 12.102299700000001
+        },
+        {
+          "icao": "ENRY",
+          "name": "Rygge Air Station",
+          "lat": 59.37769991500001,
+          "lon": 10.789635109999999
+        },
+        {
           "icao": "ENSB",
           "name": "Svalbard Airport, Longyear",
           "lat": 78.24489455454547,
           "lon": 15.487659418181819
+        },
+        {
+          "icao": "ENSD",
+          "name": "Sandane Airport, Anda",
+          "lat": 61.83017765,
+          "lon": 6.108326600000001
+        },
+        {
+          "icao": "ENSH",
+          "name": "Svolv\u00e6r Airport, Helle",
+          "lat": 68.24402342307692,
+          "lon": 14.669389392307691
+        },
+        {
+          "icao": "ENSK",
+          "name": "Stokmarknes Airport, Skagen",
+          "lat": 68.58075160000001,
+          "lon": 15.022301457142857
+        },
+        {
+          "icao": "ENSO",
+          "name": "Stord Airport, S\u00f8rstokken",
+          "lat": 59.791285959999996,
+          "lon": 5.341777270000001
+        },
+        {
+          "icao": "ENSR",
+          "name": "S\u00f8rkjosen Airport",
+          "lat": 69.78676671428572,
+          "lon": 20.95953737142857
+        },
+        {
+          "icao": "ENSS",
+          "name": "Vard\u00f8 Airport, Svartnes",
+          "lat": 70.35632533999998,
+          "lon": 31.044057959999996
         },
         {
           "icao": "ENTC",
@@ -1105,6 +1261,12 @@
           "name": "Trondheim Vaernes Airport",
           "lat": 63.457591694117646,
           "lon": 10.923833011764707
+        },
+        {
+          "icao": "ENVD",
+          "name": "Vads\u00f8 Airport",
+          "lat": 70.06513677000001,
+          "lon": 29.839507969999993
         },
         {
           "icao": "ENZV",
