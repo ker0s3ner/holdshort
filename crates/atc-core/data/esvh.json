@@ -1,0 +1,52 @@
+{
+  "icao": "ESVH",
+  "name": "Hällefors Airport",
+  "reference_point": {
+    "lat": 59.86733595,
+    "lon": 14.4239528
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "5123906713",
+      "lat": 59.8705695,
+      "lon": 14.4238914,
+      "x": -3.43,
+      "y": 359.96
+    },
+    {
+      "id": "5123906714",
+      "lat": 59.8641024,
+      "lon": 14.4240142,
+      "x": 3.43,
+      "y": -359.96
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "5123906714",
+      "to": "5123906713",
+      "kind": "runway",
+      "ref": "18/36",
+      "length_m": 719.95
+    }
+  ],
+  "runways": [
+    {
+      "ref": "18/36",
+      "ends": [
+        "18",
+        "36"
+      ],
+      "width_m": 15.0,
+      "surface": "compacted",
+      "node_start": "5123906714",
+      "node_end": "5123906713",
+      "heading_deg": 359.5
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

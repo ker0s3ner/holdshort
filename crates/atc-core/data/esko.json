@@ -1,0 +1,147 @@
+{
+  "icao": "ESKO",
+  "name": "Munkfors Airport",
+  "reference_point": {
+    "lat": 59.798574349999996,
+    "lon": 13.490756000000001
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "3790687998",
+      "lat": 59.8013528,
+      "lon": 13.4936822,
+      "x": 163.86,
+      "y": 309.3
+    },
+    {
+      "id": "3790687999",
+      "lat": 59.7957959,
+      "lon": 13.4878298,
+      "x": -163.86,
+      "y": -309.3
+    },
+    {
+      "id": "5130110452",
+      "lat": 59.7976608,
+      "lon": 13.4901978,
+      "x": -31.26,
+      "y": -101.7
+    },
+    {
+      "id": "5130110453",
+      "lat": 59.7974453,
+      "lon": 13.4910446,
+      "x": 16.16,
+      "y": -125.69
+    },
+    {
+      "id": "synstand1",
+      "lat": 59.79754119587661,
+      "lon": 13.491358408086642,
+      "x": 33.73,
+      "y": -115.01
+    },
+    {
+      "id": "synstand2",
+      "lat": 59.79735411704306,
+      "lon": 13.49097278261391,
+      "x": 12.14,
+      "y": -135.84
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "3790687999",
+      "to": "3790687998",
+      "kind": "runway",
+      "ref": "03/21",
+      "length_m": 700.05
+    },
+    {
+      "id": "e2",
+      "from": "5130110453",
+      "to": "5130110452",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 53.14
+    },
+    {
+      "id": "synlink1",
+      "from": "synstand1",
+      "to": "5130110453",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 20.56
+    },
+    {
+      "id": "synlink2",
+      "from": "synstand2",
+      "to": "5130110453",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 10.91
+    }
+  ],
+  "runways": [
+    {
+      "ref": "03/21",
+      "ends": [
+        "03",
+        "21"
+      ],
+      "width_m": 40.0,
+      "surface": "grass",
+      "node_start": "3790687999",
+      "node_end": "3790687998",
+      "heading_deg": 27.9
+    }
+  ],
+  "parking_positions": [
+    {
+      "id": "synstand1",
+      "ref": "STAND 1",
+      "node": "synstand1",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand2",
+      "ref": "STAND 2",
+      "node": "synstand2",
+      "parking_type": "gate"
+    }
+  ],
+  "areas": [
+    {
+      "kind": "apron",
+      "points": [
+        [
+          37.49,
+          -111.71
+        ],
+        [
+          19.2,
+          -145.19
+        ],
+        [
+          8.65,
+          -139.42
+        ],
+        [
+          16.16,
+          -125.69
+        ],
+        [
+          26.95,
+          -105.95
+        ],
+        [
+          37.49,
+          -111.71
+        ]
+      ]
+    }
+  ],
+  "towers": []
+}

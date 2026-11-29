@@ -1,0 +1,67 @@
+{
+  "icao": "ESFS",
+  "name": "Sandvik Airport",
+  "reference_point": {
+    "lat": 57.06506976666666,
+    "lon": 16.8619678
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "4501805890",
+      "lat": 57.0622473,
+      "lon": 16.8625934,
+      "x": 37.86,
+      "y": -314.2
+    },
+    {
+      "id": "4501805891",
+      "lat": 57.0675989,
+      "lon": 16.8614072,
+      "x": -33.93,
+      "y": 281.54
+    },
+    {
+      "id": "5132568458",
+      "lat": 57.0653631,
+      "lon": 16.8619028,
+      "x": -3.93,
+      "y": 32.65
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "4501805891",
+      "to": "5132568458",
+      "kind": "runway",
+      "ref": "17/35",
+      "length_m": 250.69
+    },
+    {
+      "id": "e2",
+      "from": "5132568458",
+      "to": "4501805890",
+      "kind": "runway",
+      "ref": "17/35",
+      "length_m": 349.36
+    }
+  ],
+  "runways": [
+    {
+      "ref": "17/35",
+      "ends": [
+        "17",
+        "35"
+      ],
+      "width_m": 25.0,
+      "surface": "grass",
+      "node_start": "4501805891",
+      "node_end": "4501805890",
+      "heading_deg": 173.1
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

@@ -1,0 +1,52 @@
+{
+  "icao": "ESGH",
+  "name": "Herrljunga Airport",
+  "reference_point": {
+    "lat": 58.0324164,
+    "lon": 13.108665049999999
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "3654476344",
+      "lat": 58.0283741,
+      "lon": 13.1087004,
+      "x": 2.08,
+      "y": -449.99
+    },
+    {
+      "id": "3654476952",
+      "lat": 58.0364587,
+      "lon": 13.1086297,
+      "x": -2.08,
+      "y": 449.99
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "3654476344",
+      "to": "3654476952",
+      "kind": "runway",
+      "ref": "18/36",
+      "length_m": 899.99
+    }
+  ],
+  "runways": [
+    {
+      "ref": "18/36",
+      "ends": [
+        "18",
+        "36"
+      ],
+      "width_m": 70.0,
+      "surface": "grass",
+      "node_start": "3654476344",
+      "node_end": "3654476952",
+      "heading_deg": 359.7
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

@@ -1,0 +1,67 @@
+{
+  "icao": "ESVA",
+  "name": "Avesta Airport",
+  "reference_point": {
+    "lat": 60.181902666666666,
+    "lon": 16.119493733333332
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "1645544635",
+      "lat": 60.1826138,
+      "lon": 16.1185171,
+      "x": -54.06,
+      "y": 79.16
+    },
+    {
+      "id": "3393948997",
+      "lat": 60.1847018,
+      "lon": 16.1157494,
+      "x": -207.26,
+      "y": 311.6
+    },
+    {
+      "id": "3393949008",
+      "lat": 60.1783924,
+      "lon": 16.1242147,
+      "x": 261.32,
+      "y": -390.76
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "3393949008",
+      "to": "1645544635",
+      "kind": "runway",
+      "ref": "15/33",
+      "length_m": 565.94
+    },
+    {
+      "id": "e2",
+      "from": "1645544635",
+      "to": "3393948997",
+      "kind": "runway",
+      "ref": "15/33",
+      "length_m": 278.39
+    }
+  ],
+  "runways": [
+    {
+      "ref": "15/33",
+      "ends": [
+        "15",
+        "33"
+      ],
+      "width_m": 30.0,
+      "surface": "grass",
+      "node_start": "3393949008",
+      "node_end": "3393948997",
+      "heading_deg": 326.3
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

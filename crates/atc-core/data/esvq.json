@@ -1,0 +1,52 @@
+{
+  "icao": "ESVQ",
+  "name": "Köping Airport",
+  "reference_point": {
+    "lat": 59.52791795,
+    "lon": 15.9692761
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "5127003715",
+      "lat": 59.5266192,
+      "lon": 15.96363,
+      "x": -318.73,
+      "y": -144.58
+    },
+    {
+      "id": "5127003718",
+      "lat": 59.5292167,
+      "lon": 15.9749222,
+      "x": 318.73,
+      "y": 144.58
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "5127003715",
+      "to": "5127003718",
+      "kind": "runway",
+      "ref": "07/25",
+      "length_m": 699.98
+    }
+  ],
+  "runways": [
+    {
+      "ref": "07/25",
+      "ends": [
+        "07",
+        "25"
+      ],
+      "width_m": null,
+      "surface": "grass",
+      "node_start": "5127003715",
+      "node_end": "5127003718",
+      "heading_deg": 65.6
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

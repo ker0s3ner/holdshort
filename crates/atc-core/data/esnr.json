@@ -1,0 +1,193 @@
+{
+  "icao": "ESNR",
+  "name": "Orsa Airport",
+  "reference_point": {
+    "lat": 61.1905337,
+    "lon": 14.7126603
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "2918432329",
+      "lat": 61.1945319,
+      "lon": 14.7169065,
+      "x": 227.79,
+      "y": 445.08
+    },
+    {
+      "id": "2918432330",
+      "lat": 61.1865355,
+      "lon": 14.7084141,
+      "x": -227.79,
+      "y": -445.08
+    },
+    {
+      "id": "5130463514",
+      "lat": 61.1907042,
+      "lon": 14.7153009,
+      "x": 141.65,
+      "y": 18.98
+    },
+    {
+      "id": "5130463515",
+      "lat": 61.1911032,
+      "lon": 14.713579,
+      "x": 49.28,
+      "y": 63.4
+    },
+    {
+      "id": "synstand1",
+      "lat": 61.19066644139115,
+      "lon": 14.715986590319524,
+      "x": 178.44,
+      "y": 14.78
+    },
+    {
+      "id": "synstand2",
+      "lat": 61.19075240603434,
+      "lon": 14.715432142935436,
+      "x": 148.69,
+      "y": 24.35
+    },
+    {
+      "id": "synstand3",
+      "lat": 61.190470082548,
+      "lon": 14.715107599131047,
+      "x": 131.28,
+      "y": -7.08
+    },
+    {
+      "id": "synstand4",
+      "lat": 61.1903712710235,
+      "lon": 14.715690832221906,
+      "x": 162.57,
+      "y": -18.08
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "2918432330",
+      "to": "2918432329",
+      "kind": "runway",
+      "ref": "03/21",
+      "length_m": 999.97
+    },
+    {
+      "id": "e2",
+      "from": "5130463514",
+      "to": "5130463515",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 102.5
+    },
+    {
+      "id": "synlink1",
+      "from": "synstand1",
+      "to": "5130463514",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 37.03
+    },
+    {
+      "id": "synlink2",
+      "from": "synstand2",
+      "to": "5130463514",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 8.86
+    },
+    {
+      "id": "synlink3",
+      "from": "synstand3",
+      "to": "5130463514",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 28.05
+    },
+    {
+      "id": "synlink4",
+      "from": "synstand4",
+      "to": "5130463514",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 42.56
+    }
+  ],
+  "runways": [
+    {
+      "ref": "03/21",
+      "ends": [
+        "03",
+        "21"
+      ],
+      "width_m": 30.0,
+      "surface": "asphalt",
+      "node_start": "2918432330",
+      "node_end": "2918432329",
+      "heading_deg": 27.1
+    }
+  ],
+  "parking_positions": [
+    {
+      "id": "synstand1",
+      "ref": "STAND 1",
+      "node": "synstand1",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand2",
+      "ref": "STAND 2",
+      "node": "synstand2",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand3",
+      "ref": "STAND 3",
+      "node": "synstand3",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand4",
+      "ref": "STAND 4",
+      "node": "synstand4",
+      "parking_type": "gate"
+    }
+  ],
+  "areas": [
+    {
+      "kind": "apron",
+      "points": [
+        [
+          183.31,
+          15.9
+        ],
+        [
+          148.81,
+          33.22
+        ],
+        [
+          141.86,
+          19.39
+        ],
+        [
+          141.65,
+          18.98
+        ],
+        [
+          127.16,
+          -9.91
+        ],
+        [
+          161.67,
+          -27.23
+        ],
+        [
+          183.31,
+          15.9
+        ]
+      ]
+    }
+  ],
+  "towers": []
+}

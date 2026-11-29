@@ -1,0 +1,52 @@
+{
+  "icao": "ESKH",
+  "name": "Ekshärad Airport",
+  "reference_point": {
+    "lat": 60.15447255,
+    "lon": 13.528741799999999
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "3269259565",
+      "lat": 60.1522615,
+      "lon": 13.5307532,
+      "x": 111.43,
+      "y": -246.13
+    },
+    {
+      "id": "3269259566",
+      "lat": 60.1566836,
+      "lon": 13.5267304,
+      "x": -111.43,
+      "y": 246.13
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "3269259566",
+      "to": "3269259565",
+      "kind": "runway",
+      "ref": "15/33",
+      "length_m": 540.36
+    }
+  ],
+  "runways": [
+    {
+      "ref": "15/33",
+      "ends": [
+        "15",
+        "33"
+      ],
+      "width_m": null,
+      "surface": "grass",
+      "node_start": "3269259566",
+      "node_end": "3269259565",
+      "heading_deg": 155.6
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

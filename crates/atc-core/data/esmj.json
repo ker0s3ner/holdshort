@@ -1,0 +1,52 @@
+{
+  "icao": "ESMJ",
+  "name": "Kågeröd Airport",
+  "reference_point": {
+    "lat": 55.9950061,
+    "lon": 13.05019145
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "4033856698",
+      "lat": 55.9939268,
+      "lon": 13.056044,
+      "x": 364.36,
+      "y": -120.15
+    },
+    {
+      "id": "4033857153",
+      "lat": 55.9960854,
+      "lon": 13.0443389,
+      "x": -364.36,
+      "y": 120.15
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "4033857153",
+      "to": "4033856698",
+      "kind": "runway",
+      "ref": "11/29",
+      "length_m": 767.32
+    }
+  ],
+  "runways": [
+    {
+      "ref": "11/29",
+      "ends": [
+        "11",
+        "29"
+      ],
+      "width_m": null,
+      "surface": "grass",
+      "node_start": "4033857153",
+      "node_end": "4033856698",
+      "heading_deg": 108.3
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

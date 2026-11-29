@@ -1,0 +1,52 @@
+{
+  "icao": "ESKU",
+  "name": "Sunne Airport",
+  "reference_point": {
+    "lat": 59.86163295,
+    "lon": 13.11377035
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "1604803998",
+      "lat": 59.8582404,
+      "lon": 13.1128776,
+      "x": -49.9,
+      "y": -377.66
+    },
+    {
+      "id": "1604804001",
+      "lat": 59.8650255,
+      "lon": 13.1146631,
+      "x": 49.9,
+      "y": 377.66
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "1604804001",
+      "to": "1604803998",
+      "kind": "runway",
+      "ref": "01/19",
+      "length_m": 761.88
+    }
+  ],
+  "runways": [
+    {
+      "ref": "01/19",
+      "ends": [
+        "01",
+        "19"
+      ],
+      "width_m": 100.0,
+      "surface": "grass",
+      "node_start": "1604804001",
+      "node_end": "1604803998",
+      "heading_deg": 187.5
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

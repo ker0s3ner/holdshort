@@ -1,0 +1,52 @@
+{
+  "icao": "ESUJ",
+  "name": "Ånge/Tälje Airport",
+  "reference_point": {
+    "lat": 62.5653493,
+    "lon": 15.83402025
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "2410353934",
+      "lat": 62.5632024,
+      "lon": 15.8392693,
+      "x": 269.22,
+      "y": -238.99
+    },
+    {
+      "id": "2410353964",
+      "lat": 62.5674962,
+      "lon": 15.8287712,
+      "x": -269.22,
+      "y": 238.99
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "2410353964",
+      "to": "2410353934",
+      "kind": "runway",
+      "ref": "14/32",
+      "length_m": 719.99
+    }
+  ],
+  "runways": [
+    {
+      "ref": "14/32",
+      "ends": [
+        "14",
+        "32"
+      ],
+      "width_m": null,
+      "surface": "grass",
+      "node_start": "2410353964",
+      "node_end": "2410353934",
+      "heading_deg": 131.6
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

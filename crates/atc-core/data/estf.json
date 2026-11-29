@@ -1,0 +1,52 @@
+{
+  "icao": "ESTF",
+  "name": "Fjällbacka Airport",
+  "reference_point": {
+    "lat": 58.630273,
+    "lon": 11.315064750000001
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "2873831822",
+      "lat": 58.6282268,
+      "lon": 11.3093912,
+      "x": -328.77,
+      "y": -227.78
+    },
+    {
+      "id": "2873831833",
+      "lat": 58.6323192,
+      "lon": 11.3207383,
+      "x": 328.77,
+      "y": 227.78
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "2873831833",
+      "to": "2873831822",
+      "kind": "runway",
+      "ref": "06/24",
+      "length_m": 799.93
+    }
+  ],
+  "runways": [
+    {
+      "ref": "06/24",
+      "ends": [
+        "06",
+        "24"
+      ],
+      "width_m": null,
+      "surface": "grass",
+      "node_start": "2873831833",
+      "node_end": "2873831822",
+      "heading_deg": 235.3
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

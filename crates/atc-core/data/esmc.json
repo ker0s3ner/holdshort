@@ -1,0 +1,52 @@
+{
+  "icao": "ESMC",
+  "name": "Eksjö/Ränneslätt Airport",
+  "reference_point": {
+    "lat": 57.669987,
+    "lon": 14.942113299999999
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "1743573118",
+      "lat": 57.6657055,
+      "lon": 14.9404999,
+      "x": -96.05,
+      "y": -476.61
+    },
+    {
+      "id": "1743573121",
+      "lat": 57.6742685,
+      "lon": 14.9437267,
+      "x": 96.05,
+      "y": 476.61
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "1743573121",
+      "to": "1743573118",
+      "kind": "runway",
+      "ref": "01/19",
+      "length_m": 972.38
+    }
+  ],
+  "runways": [
+    {
+      "ref": "01/19",
+      "ends": [
+        "01",
+        "19"
+      ],
+      "width_m": 30.0,
+      "surface": "grass",
+      "node_start": "1743573121",
+      "node_end": "1743573118",
+      "heading_deg": 191.4
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

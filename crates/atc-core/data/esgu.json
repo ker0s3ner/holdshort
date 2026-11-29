@@ -1,0 +1,52 @@
+{
+  "icao": "ESGU",
+  "name": "Uddevalla/Rörkärr Airport",
+  "reference_point": {
+    "lat": 58.366547249999996,
+    "lon": 11.7738785
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "5134480629",
+      "lat": 58.3640972,
+      "lon": 11.7711775,
+      "x": -157.7,
+      "y": -272.74
+    },
+    {
+      "id": "5134480630",
+      "lat": 58.3689973,
+      "lon": 11.7765795,
+      "x": 157.7,
+      "y": 272.74
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "5134480630",
+      "to": "5134480629",
+      "kind": "runway",
+      "ref": "03/21",
+      "length_m": 630.1
+    }
+  ],
+  "runways": [
+    {
+      "ref": "03/21",
+      "ends": [
+        "03",
+        "21"
+      ],
+      "width_m": 30.0,
+      "surface": "grass",
+      "node_start": "5134480630",
+      "node_end": "5134480629",
+      "heading_deg": 210.0
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

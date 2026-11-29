@@ -1,0 +1,237 @@
+{
+  "icao": "ESUL",
+  "name": "Ljusdal Airport",
+  "reference_point": {
+    "lat": 61.8174249,
+    "lon": 16.003854133333334
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "3734942956",
+      "lat": 61.8174816,
+      "lon": 15.9978696,
+      "x": -314.63,
+      "y": 6.31
+    },
+    {
+      "id": "3734942957",
+      "lat": 61.8173699,
+      "lon": 16.00966,
+      "x": 305.24,
+      "y": -6.12
+    },
+    {
+      "id": "4833115787",
+      "lat": 61.8170459,
+      "lon": 16.0040089,
+      "x": 8.14,
+      "y": -42.19
+    },
+    {
+      "id": "5129476224",
+      "lat": 61.8172659,
+      "lon": 16.0040201,
+      "x": 8.73,
+      "y": -17.7
+    },
+    {
+      "id": "8420797389",
+      "lat": 61.8174232,
+      "lon": 16.0040328,
+      "x": 9.39,
+      "y": -0.19
+    },
+    {
+      "id": "synstand1",
+      "lat": 61.817014386760746,
+      "lon": 16.00354584061348,
+      "x": -16.21,
+      "y": -45.7
+    },
+    {
+      "id": "synstand2",
+      "lat": 61.81701715571423,
+      "lon": 16.00419944755203,
+      "x": 18.15,
+      "y": -45.39
+    },
+    {
+      "id": "synstand3",
+      "lat": 61.8168482373563,
+      "lon": 16.004541655053345,
+      "x": 36.15,
+      "y": -64.19
+    },
+    {
+      "id": "synstand4",
+      "lat": 61.816689086917606,
+      "lon": 16.004185631325733,
+      "x": 17.43,
+      "y": -81.91
+    },
+    {
+      "id": "synstand5",
+      "lat": 61.81670016614963,
+      "lon": 16.003544666957453,
+      "x": -16.27,
+      "y": -80.68
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "3734942956",
+      "to": "8420797389",
+      "kind": "runway",
+      "ref": "09/27",
+      "length_m": 324.09
+    },
+    {
+      "id": "e2",
+      "from": "8420797389",
+      "to": "3734942957",
+      "kind": "runway",
+      "ref": "09/27",
+      "length_m": 295.91
+    },
+    {
+      "id": "e3",
+      "from": "4833115787",
+      "to": "5129476224",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 24.5
+    },
+    {
+      "id": "e4",
+      "from": "5129476224",
+      "to": "8420797389",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 17.52
+    },
+    {
+      "id": "synlink1",
+      "from": "synstand1",
+      "to": "4833115787",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 24.6
+    },
+    {
+      "id": "synlink2",
+      "from": "synstand2",
+      "to": "4833115787",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 10.51
+    },
+    {
+      "id": "synlink3",
+      "from": "synstand3",
+      "to": "4833115787",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 35.62
+    },
+    {
+      "id": "synlink4",
+      "from": "synstand4",
+      "to": "4833115787",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 40.79
+    },
+    {
+      "id": "synlink5",
+      "from": "synstand5",
+      "to": "4833115787",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 45.58
+    }
+  ],
+  "runways": [
+    {
+      "ref": "09/27",
+      "ends": [
+        "09",
+        "27"
+      ],
+      "width_m": null,
+      "surface": "grass",
+      "node_start": "3734942956",
+      "node_end": "3734942957",
+      "heading_deg": 91.1
+    }
+  ],
+  "parking_positions": [
+    {
+      "id": "synstand1",
+      "ref": "STAND 1",
+      "node": "synstand1",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand2",
+      "ref": "STAND 2",
+      "node": "synstand2",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand3",
+      "ref": "STAND 3",
+      "node": "synstand3",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand4",
+      "ref": "STAND 4",
+      "node": "synstand4",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand5",
+      "ref": "STAND 5",
+      "node": "synstand5",
+      "parking_type": "gate"
+    }
+  ],
+  "areas": [
+    {
+      "kind": "apron",
+      "points": [
+        [
+          -20.06,
+          -42.51
+        ],
+        [
+          8.14,
+          -42.19
+        ],
+        [
+          40.85,
+          -41.81
+        ],
+        [
+          41.36,
+          -85.69
+        ],
+        [
+          -19.55,
+          -86.4
+        ],
+        [
+          -19.61,
+          -81.85
+        ],
+        [
+          -20.06,
+          -42.51
+        ]
+      ]
+    }
+  ],
+  "towers": []
+}

@@ -1,0 +1,200 @@
+{
+  "icao": "ESNC",
+  "name": "Hede/Hedlanda Airport",
+  "reference_point": {
+    "lat": 62.4103674,
+    "lon": 13.744243650000001
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "3600591224",
+      "lat": 62.407692,
+      "lon": 13.7344036,
+      "x": -507.31,
+      "y": -297.82
+    },
+    {
+      "id": "3600591245",
+      "lat": 62.4100426,
+      "lon": 13.7470321,
+      "x": 143.76,
+      "y": -36.16
+    },
+    {
+      "id": "3600591253",
+      "lat": 62.4103573,
+      "lon": 13.7466401,
+      "x": 123.55,
+      "y": -1.12
+    },
+    {
+      "id": "3600591274",
+      "lat": 62.4130428,
+      "lon": 13.7540837,
+      "x": 507.31,
+      "y": 297.82
+    },
+    {
+      "id": "5122933673",
+      "lat": 62.4107155,
+      "lon": 13.7461938,
+      "x": 100.54,
+      "y": 38.75
+    },
+    {
+      "id": "synstand1",
+      "lat": 62.410646622453775,
+      "lon": 13.746072234875571,
+      "x": 94.27,
+      "y": 31.08
+    },
+    {
+      "id": "synstand2",
+      "lat": 62.41038206369091,
+      "lon": 13.746405221978717,
+      "x": 111.44,
+      "y": 1.63
+    },
+    {
+      "id": "synstand3",
+      "lat": 62.41022285837077,
+      "lon": 13.745810355672473,
+      "x": 80.77,
+      "y": -16.09
+    },
+    {
+      "id": "synstand4",
+      "lat": 62.41049699831026,
+      "lon": 13.745497188185198,
+      "x": 64.63,
+      "y": 14.43
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "3600591224",
+      "to": "3600591274",
+      "kind": "runway",
+      "ref": "06/24",
+      "length_m": 1176.54
+    },
+    {
+      "id": "e2",
+      "from": "5122933673",
+      "to": "3600591253",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 46.03
+    },
+    {
+      "id": "e3",
+      "from": "3600591253",
+      "to": "3600591245",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 40.45
+    },
+    {
+      "id": "synlink1",
+      "from": "synstand1",
+      "to": "5122933673",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 9.9
+    },
+    {
+      "id": "synlink2",
+      "from": "synstand2",
+      "to": "3600591253",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 12.42
+    },
+    {
+      "id": "synlink3",
+      "from": "synstand3",
+      "to": "3600591253",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 45.32
+    },
+    {
+      "id": "synlink4",
+      "from": "synstand4",
+      "to": "5122933673",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 43.37
+    }
+  ],
+  "runways": [
+    {
+      "ref": "06/24",
+      "ends": [
+        "06",
+        "24"
+      ],
+      "width_m": null,
+      "surface": "asphalt",
+      "node_start": "3600591224",
+      "node_end": "3600591274",
+      "heading_deg": 59.6
+    }
+  ],
+  "parking_positions": [
+    {
+      "id": "synstand1",
+      "ref": "STAND 1",
+      "node": "synstand1",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand2",
+      "ref": "STAND 2",
+      "node": "synstand2",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand3",
+      "ref": "STAND 3",
+      "node": "synstand3",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand4",
+      "ref": "STAND 4",
+      "node": "synstand4",
+      "parking_type": "gate"
+    }
+  ],
+  "areas": [
+    {
+      "kind": "apron",
+      "points": [
+        [
+          95.65,
+          35.89
+        ],
+        [
+          115.92,
+          -0.61
+        ],
+        [
+          78.96,
+          -21.14
+        ],
+        [
+          59.18,
+          14.47
+        ],
+        [
+          95.65,
+          35.89
+        ]
+      ]
+    }
+  ],
+  "towers": []
+}

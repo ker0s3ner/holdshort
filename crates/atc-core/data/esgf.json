@@ -1,0 +1,52 @@
+{
+  "icao": "ESGF",
+  "name": "Falkenberg/Morup Airport",
+  "reference_point": {
+    "lat": 56.968595300000004,
+    "lon": 12.3880675
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "5121271544",
+      "lat": 56.9684988,
+      "lon": 12.3938329,
+      "x": 349.85,
+      "y": -10.74
+    },
+    {
+      "id": "5121271545",
+      "lat": 56.9686918,
+      "lon": 12.3823021,
+      "x": -349.85,
+      "y": 10.74
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "5121271545",
+      "to": "5121271544",
+      "kind": "runway",
+      "ref": "09/27",
+      "length_m": 700.03
+    }
+  ],
+  "runways": [
+    {
+      "ref": "09/27",
+      "ends": [
+        "09",
+        "27"
+      ],
+      "width_m": null,
+      "surface": "grass",
+      "node_start": "5121271545",
+      "node_end": "5121271544",
+      "heading_deg": 91.8
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

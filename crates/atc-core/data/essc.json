@@ -1,0 +1,52 @@
+{
+  "icao": "ESSC",
+  "name": "Eskilstuna/Ekeby Airport",
+  "reference_point": {
+    "lat": 59.3812003,
+    "lon": 16.44546895
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "8118285505",
+      "lat": 59.3837567,
+      "lon": 16.4504117,
+      "x": 280.24,
+      "y": 284.58
+    },
+    {
+      "id": "8118285506",
+      "lat": 59.3786439,
+      "lon": 16.4405262,
+      "x": -280.24,
+      "y": -284.58
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "8118285506",
+      "to": "8118285505",
+      "kind": "runway",
+      "ref": "05/23",
+      "length_m": 798.8
+    }
+  ],
+  "runways": [
+    {
+      "ref": "05/23",
+      "ends": [
+        "05",
+        "23"
+      ],
+      "width_m": null,
+      "surface": "grass",
+      "node_start": "8118285506",
+      "node_end": "8118285505",
+      "heading_deg": 44.6
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

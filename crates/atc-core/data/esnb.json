@@ -1,0 +1,212 @@
+{
+  "icao": "ESNB",
+  "name": "Sollefteå Airport",
+  "reference_point": {
+    "lat": 63.171252599999995,
+    "lon": 16.9856716
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "2833610515",
+      "lat": 63.168091,
+      "lon": 16.990922,
+      "x": 263.79,
+      "y": -351.95
+    },
+    {
+      "id": "2833610713",
+      "lat": 63.1739835,
+      "lon": 16.9811285,
+      "x": -228.25,
+      "y": 304.0
+    },
+    {
+      "id": "5132904275",
+      "lat": 63.172069,
+      "lon": 16.986065,
+      "x": 19.76,
+      "y": 90.88
+    },
+    {
+      "id": "5132904283",
+      "lat": 63.1717635,
+      "lon": 16.9851917,
+      "x": -24.11,
+      "y": 56.87
+    },
+    {
+      "id": "8420801753",
+      "lat": 63.1716833,
+      "lon": 16.9849643,
+      "x": -35.54,
+      "y": 47.95
+    },
+    {
+      "id": "synstand1",
+      "lat": 63.17193516414645,
+      "lon": 16.98634481675722,
+      "x": 33.82,
+      "y": 75.98
+    },
+    {
+      "id": "synstand2",
+      "lat": 63.172158281180074,
+      "lon": 16.985975813117165,
+      "x": 15.28,
+      "y": 100.82
+    },
+    {
+      "id": "synstand3",
+      "lat": 63.172368815160276,
+      "lon": 16.98622504068562,
+      "x": 27.81,
+      "y": 124.26
+    },
+    {
+      "id": "synstand4",
+      "lat": 63.17211956378682,
+      "lon": 16.986598836551522,
+      "x": 46.59,
+      "y": 96.51
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "2833610515",
+      "to": "8420801753",
+      "kind": "runway",
+      "ref": "14/32",
+      "length_m": 499.52
+    },
+    {
+      "id": "e2",
+      "from": "8420801753",
+      "to": "2833610713",
+      "kind": "runway",
+      "ref": "14/32",
+      "length_m": 320.47
+    },
+    {
+      "id": "e3",
+      "from": "5132904275",
+      "to": "5132904283",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 55.51
+    },
+    {
+      "id": "e4",
+      "from": "5132904283",
+      "to": "8420801753",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 14.5
+    },
+    {
+      "id": "synlink1",
+      "from": "synstand1",
+      "to": "5132904275",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 20.49
+    },
+    {
+      "id": "synlink2",
+      "from": "synstand2",
+      "to": "5132904275",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 10.9
+    },
+    {
+      "id": "synlink3",
+      "from": "synstand3",
+      "to": "5132904275",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 34.33
+    },
+    {
+      "id": "synlink4",
+      "from": "synstand4",
+      "to": "5132904275",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 27.41
+    }
+  ],
+  "runways": [
+    {
+      "ref": "14/32",
+      "ends": [
+        "14",
+        "32"
+      ],
+      "width_m": 30.0,
+      "surface": "asphalt",
+      "node_start": "2833610515",
+      "node_end": "2833610713",
+      "heading_deg": 323.1
+    }
+  ],
+  "parking_positions": [
+    {
+      "id": "synstand1",
+      "ref": "STAND 1",
+      "node": "synstand1",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand2",
+      "ref": "STAND 2",
+      "node": "synstand2",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand3",
+      "ref": "STAND 3",
+      "node": "synstand3",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand4",
+      "ref": "STAND 4",
+      "node": "synstand4",
+      "parking_type": "gate"
+    }
+  ],
+  "areas": [
+    {
+      "kind": "apron",
+      "points": [
+        [
+          34.9,
+          71.1
+        ],
+        [
+          19.76,
+          90.88
+        ],
+        [
+          4.26,
+          111.78
+        ],
+        [
+          27.47,
+          129.25
+        ],
+        [
+          58.1,
+          88.58
+        ],
+        [
+          34.9,
+          71.1
+        ]
+      ]
+    }
+  ],
+  "towers": []
+}

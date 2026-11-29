@@ -1,0 +1,97 @@
+{
+  "icao": "ESUI",
+  "name": "Mellansel Airport",
+  "reference_point": {
+    "lat": 63.391856999999995,
+    "lon": 18.321279733333334
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "2523344448",
+      "lat": 63.3918768,
+      "lon": 18.3282114,
+      "x": 345.6,
+      "y": 2.2
+    },
+    {
+      "id": "2523344466",
+      "lat": 63.3918293,
+      "lon": 18.3115804,
+      "x": -483.59,
+      "y": -3.08
+    },
+    {
+      "id": "2523344560",
+      "lat": 63.3930955,
+      "lon": 18.3241117,
+      "x": 141.2,
+      "y": 137.87
+    },
+    {
+      "id": "5129506373",
+      "lat": 63.3920223,
+      "lon": 18.3240553,
+      "x": 138.39,
+      "y": 18.4
+    },
+    {
+      "id": "8420824358",
+      "lat": 63.3918649,
+      "lon": 18.3240474,
+      "x": 137.99,
+      "y": 0.88
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "2523344560",
+      "to": "5129506373",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 119.5
+    },
+    {
+      "id": "e2",
+      "from": "5129506373",
+      "to": "8420824358",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 17.52
+    },
+    {
+      "id": "e3",
+      "from": "2523344466",
+      "to": "8420824358",
+      "kind": "runway",
+      "ref": "16/34",
+      "length_m": 621.59
+    },
+    {
+      "id": "e4",
+      "from": "8420824358",
+      "to": "2523344448",
+      "kind": "runway",
+      "ref": "16/34",
+      "length_m": 207.61
+    }
+  ],
+  "runways": [
+    {
+      "ref": "16/34",
+      "ends": [
+        "16",
+        "34"
+      ],
+      "width_m": null,
+      "surface": "grass",
+      "node_start": "2523344466",
+      "node_end": "2523344448",
+      "heading_deg": 89.6
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

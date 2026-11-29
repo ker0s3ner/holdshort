@@ -1,0 +1,52 @@
+{
+  "icao": "ESGC",
+  "name": "Ålleberg Airport",
+  "reference_point": {
+    "lat": 58.134740550000004,
+    "lon": 13.602456
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "2940210185",
+      "lat": 58.1326732,
+      "lon": 13.5993272,
+      "x": -183.87,
+      "y": -230.14
+    },
+    {
+      "id": "2940210385",
+      "lat": 58.1368079,
+      "lon": 13.6055848,
+      "x": 183.87,
+      "y": 230.14
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "2940210185",
+      "to": "2940210385",
+      "kind": "runway",
+      "ref": "03/21",
+      "length_m": 589.14
+    }
+  ],
+  "runways": [
+    {
+      "ref": "03/21",
+      "ends": [
+        "03",
+        "21"
+      ],
+      "width_m": null,
+      "surface": "grass",
+      "node_start": "2940210185",
+      "node_end": "2940210385",
+      "heading_deg": 38.6
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

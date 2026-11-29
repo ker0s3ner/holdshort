@@ -1,0 +1,58 @@
+{
+  "icao": "ESUV",
+  "name": "Älvsbyn Airport",
+  "reference_point": {
+    "lat": 65.64548275,
+    "lon": 21.061645149999997
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "270880270",
+      "lat": 65.6475174,
+      "lon": 21.0678803,
+      "x": 286.23,
+      "y": 226.5
+    },
+    {
+      "id": "270880271",
+      "lat": 65.6434481,
+      "lon": 21.05541,
+      "x": -286.23,
+      "y": -226.5
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "270880270",
+      "to": "270880271",
+      "kind": "runway",
+      "ref": "04/22",
+      "length_m": 730.01
+    }
+  ],
+  "runways": [
+    {
+      "ref": "04/22",
+      "ends": [
+        "04",
+        "22"
+      ],
+      "width_m": 30.0,
+      "surface": "grass",
+      "node_start": "270880270",
+      "node_end": "270880271",
+      "heading_deg": 231.6
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": [
+    {
+      "x": -34.16,
+      "y": 32.71,
+      "height_m": 30.0
+    }
+  ]
+}

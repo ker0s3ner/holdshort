@@ -1,0 +1,52 @@
+{
+  "icao": "ESTT",
+  "name": "Vellinge Airport",
+  "reference_point": {
+    "lat": 55.39114925,
+    "lon": 13.02194845
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "5134918032",
+      "lat": 55.3939419,
+      "lon": 13.0249729,
+      "x": 191.22,
+      "y": 310.88
+    },
+    {
+      "id": "5134918033",
+      "lat": 55.3883566,
+      "lon": 13.018924,
+      "x": -191.22,
+      "y": -310.88
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "5134918033",
+      "to": "5134918032",
+      "kind": "runway",
+      "ref": "03/21",
+      "length_m": 729.96
+    }
+  ],
+  "runways": [
+    {
+      "ref": "03/21",
+      "ends": [
+        "03",
+        "21"
+      ],
+      "width_m": 30.0,
+      "surface": "grass",
+      "node_start": "5134918033",
+      "node_end": "5134918032",
+      "heading_deg": 31.6
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

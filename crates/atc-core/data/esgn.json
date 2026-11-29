@@ -1,0 +1,52 @@
+{
+  "icao": "ESGN",
+  "name": "Götene/Brännebrona Airport",
+  "reference_point": {
+    "lat": 58.57339735,
+    "lon": 13.611244150000001
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "5122531019",
+      "lat": 58.5724266,
+      "lon": 13.6160665,
+      "x": 279.9,
+      "y": -108.06
+    },
+    {
+      "id": "5122531423",
+      "lat": 58.5743681,
+      "lon": 13.6064218,
+      "x": -279.9,
+      "y": 108.06
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "5122531019",
+      "to": "5122531423",
+      "kind": "runway",
+      "ref": "12/30",
+      "length_m": 600.07
+    }
+  ],
+  "runways": [
+    {
+      "ref": "12/30",
+      "ends": [
+        "12",
+        "30"
+      ],
+      "width_m": 40.0,
+      "surface": "grass",
+      "node_start": "5122531019",
+      "node_end": "5122531423",
+      "heading_deg": 291.1
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

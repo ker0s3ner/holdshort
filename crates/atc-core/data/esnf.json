@@ -1,0 +1,52 @@
+{
+  "icao": "ESNF",
+  "name": "Åviken/Åviken Fly Camp Airport",
+  "reference_point": {
+    "lat": 63.2127565,
+    "lon": 18.749056000000003
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "5135602404",
+      "lat": 63.210258,
+      "lon": 18.747876,
+      "x": -59.2,
+      "y": -278.13
+    },
+    {
+      "id": "5135602405",
+      "lat": 63.215255,
+      "lon": 18.750236,
+      "x": 59.2,
+      "y": 278.13
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "5135602404",
+      "to": "5135602405",
+      "kind": "runway",
+      "ref": "01/19",
+      "length_m": 568.72
+    }
+  ],
+  "runways": [
+    {
+      "ref": "01/19",
+      "ends": [
+        "01",
+        "19"
+      ],
+      "width_m": 30.0,
+      "surface": "grass",
+      "node_start": "5135602404",
+      "node_end": "5135602405",
+      "heading_deg": 12.0
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

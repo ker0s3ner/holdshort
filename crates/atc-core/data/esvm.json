@@ -1,0 +1,289 @@
+{
+  "icao": "ESVM",
+  "name": "Malung/Skinnlanda Airport",
+  "reference_point": {
+    "lat": 60.658786033333335,
+    "lon": 13.727025066666664
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "2947441247",
+      "lat": 60.6622994,
+      "lon": 13.7242822,
+      "x": -149.62,
+      "y": 391.11
+    },
+    {
+      "id": "2947441250",
+      "lat": 60.655587,
+      "lon": 13.7295225,
+      "x": 136.23,
+      "y": -356.11
+    },
+    {
+      "id": "4832534235",
+      "lat": 60.6585788,
+      "lon": 13.7280063,
+      "x": 53.52,
+      "y": -23.07
+    },
+    {
+      "id": "5129501039",
+      "lat": 60.6585081,
+      "lon": 13.7274681,
+      "x": 24.17,
+      "y": -30.94
+    },
+    {
+      "id": "8364701290",
+      "lat": 60.6584717,
+      "lon": 13.7272705,
+      "x": 13.39,
+      "y": -34.99
+    },
+    {
+      "id": "synstand1",
+      "lat": 60.65845429358079,
+      "lon": 13.728674998146333,
+      "x": 90.0,
+      "y": -36.93
+    },
+    {
+      "id": "synstand2",
+      "lat": 60.65848738240543,
+      "lon": 13.728152568328964,
+      "x": 61.5,
+      "y": -33.25
+    },
+    {
+      "id": "synstand3",
+      "lat": 60.65872393464429,
+      "lon": 13.7281625843121,
+      "x": 62.05,
+      "y": -6.91
+    },
+    {
+      "id": "synstand4",
+      "lat": 60.658977650920036,
+      "lon": 13.728227122968834,
+      "x": 65.57,
+      "y": 21.33
+    },
+    {
+      "id": "synstand5",
+      "lat": 60.65867650290228,
+      "lon": 13.728340286629667,
+      "x": 71.74,
+      "y": -12.19
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "4832534235",
+      "to": "5129501039",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 30.39
+    },
+    {
+      "id": "e2",
+      "from": "5129501039",
+      "to": "8364701290",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 11.52
+    },
+    {
+      "id": "e3",
+      "from": "2947441250",
+      "to": "8364701290",
+      "kind": "runway",
+      "ref": "16/34",
+      "length_m": 343.81
+    },
+    {
+      "id": "e4",
+      "from": "8364701290",
+      "to": "2947441247",
+      "kind": "runway",
+      "ref": "16/34",
+      "length_m": 456.22
+    },
+    {
+      "id": "synlink1",
+      "from": "synstand1",
+      "to": "4832534235",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 39.02
+    },
+    {
+      "id": "synlink2",
+      "from": "synstand2",
+      "to": "4832534235",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 12.93
+    },
+    {
+      "id": "synlink3",
+      "from": "synstand3",
+      "to": "4832534235",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 18.27
+    },
+    {
+      "id": "synlink4",
+      "from": "synstand4",
+      "to": "4832534235",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 46.01
+    },
+    {
+      "id": "synlink5",
+      "from": "synstand5",
+      "to": "4832534235",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 21.22
+    }
+  ],
+  "runways": [
+    {
+      "ref": "16/34",
+      "ends": [
+        "16",
+        "34"
+      ],
+      "width_m": 24.0,
+      "surface": "asphalt",
+      "node_start": "2947441250",
+      "node_end": "2947441247",
+      "heading_deg": 339.1
+    }
+  ],
+  "parking_positions": [
+    {
+      "id": "synstand1",
+      "ref": "STAND 1",
+      "node": "synstand1",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand2",
+      "ref": "STAND 2",
+      "node": "synstand2",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand3",
+      "ref": "STAND 3",
+      "node": "synstand3",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand4",
+      "ref": "STAND 4",
+      "node": "synstand4",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand5",
+      "ref": "STAND 5",
+      "node": "synstand5",
+      "parking_type": "gate"
+    }
+  ],
+  "areas": [
+    {
+      "kind": "apron",
+      "points": [
+        [
+          93.54,
+          -40.46
+        ],
+        [
+          77.2,
+          -47.17
+        ],
+        [
+          71.07,
+          -49.13
+        ],
+        [
+          64.05,
+          -47.08
+        ],
+        [
+          62.74,
+          -45.49
+        ],
+        [
+          53.52,
+          -23.07
+        ],
+        [
+          51.16,
+          -17.31
+        ],
+        [
+          56.49,
+          -15.0
+        ],
+        [
+          59.83,
+          -10.96
+        ],
+        [
+          60.64,
+          -6.86
+        ],
+        [
+          60.11,
+          -5.56
+        ],
+        [
+          49.55,
+          20.13
+        ],
+        [
+          64.99,
+          26.25
+        ],
+        [
+          65.97,
+          26.64
+        ],
+        [
+          75.19,
+          4.25
+        ],
+        [
+          76.66,
+          0.7
+        ],
+        [
+          72.11,
+          -1.12
+        ],
+        [
+          80.42,
+          -21.91
+        ],
+        [
+          85.15,
+          -20.02
+        ],
+        [
+          93.54,
+          -40.46
+        ]
+      ]
+    }
+  ],
+  "towers": []
+}

@@ -1,0 +1,240 @@
+{
+  "icao": "ESMH",
+  "name": "Höganäs Airport",
+  "reference_point": {
+    "lat": 56.1847722,
+    "lon": 12.5756216
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "4475464423",
+      "lat": 56.1841359,
+      "lon": 12.5732596,
+      "x": -146.33,
+      "y": -70.83
+    },
+    {
+      "id": "4475464424",
+      "lat": 56.1868371,
+      "lon": 12.5707348,
+      "x": -302.74,
+      "y": 229.86
+    },
+    {
+      "id": "4475464425",
+      "lat": 56.1819879,
+      "lon": 12.5802637,
+      "x": 287.58,
+      "y": -309.95
+    },
+    {
+      "id": "4475464426",
+      "lat": 56.1862723,
+      "lon": 12.5796027,
+      "x": 246.63,
+      "y": 166.99
+    },
+    {
+      "id": "4709741818",
+      "lat": 56.1852439,
+      "lon": 12.5804508,
+      "x": 299.17,
+      "y": 52.51
+    },
+    {
+      "id": "4709741819",
+      "lat": 56.1851012,
+      "lon": 12.5810769,
+      "x": 337.96,
+      "y": 36.62
+    },
+    {
+      "id": "4709741856",
+      "lat": 56.1852058,
+      "lon": 12.5806178,
+      "x": 309.52,
+      "y": 48.27
+    },
+    {
+      "id": "5124943015",
+      "lat": 56.1847,
+      "lon": 12.5749344,
+      "x": -42.57,
+      "y": -8.04
+    },
+    {
+      "id": "synstand1",
+      "lat": 56.184958530309736,
+      "lon": 12.58099536145121,
+      "x": 332.91,
+      "y": 20.74
+    },
+    {
+      "id": "synstand2",
+      "lat": 56.18526370447678,
+      "lon": 12.581207369847995,
+      "x": 346.04,
+      "y": 54.71
+    },
+    {
+      "id": "synstand3",
+      "lat": 56.18512178568036,
+      "lon": 12.581280170397804,
+      "x": 350.55,
+      "y": 38.92
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "4475464424",
+      "to": "5124943015",
+      "kind": "runway",
+      "ref": "14/32",
+      "length_m": 352.54
+    },
+    {
+      "id": "e2",
+      "from": "5124943015",
+      "to": "4475464425",
+      "kind": "runway",
+      "ref": "14/32",
+      "length_m": 447.38
+    },
+    {
+      "id": "e3",
+      "from": "4475464423",
+      "to": "5124943015",
+      "kind": "runway",
+      "ref": "06/24",
+      "length_m": 121.28
+    },
+    {
+      "id": "e4",
+      "from": "5124943015",
+      "to": "4475464426",
+      "kind": "runway",
+      "ref": "06/24",
+      "length_m": 338.04
+    },
+    {
+      "id": "e5",
+      "from": "4709741819",
+      "to": "4709741856",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 30.73
+    },
+    {
+      "id": "e6",
+      "from": "4709741856",
+      "to": "4709741818",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 11.18
+    },
+    {
+      "id": "synlink1",
+      "from": "synstand1",
+      "to": "4709741819",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 16.66
+    },
+    {
+      "id": "synlink2",
+      "from": "synstand2",
+      "to": "4709741819",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 19.82
+    },
+    {
+      "id": "synlink3",
+      "from": "synstand3",
+      "to": "4709741819",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 12.8
+    }
+  ],
+  "runways": [
+    {
+      "ref": "14/32",
+      "ends": [
+        "14",
+        "32"
+      ],
+      "width_m": null,
+      "surface": "grass",
+      "node_start": "4475464424",
+      "node_end": "4475464425",
+      "heading_deg": 132.4
+    },
+    {
+      "ref": "06/24",
+      "ends": [
+        "06",
+        "24"
+      ],
+      "width_m": null,
+      "surface": "grass",
+      "node_start": "4475464423",
+      "node_end": "4475464426",
+      "heading_deg": 58.8
+    }
+  ],
+  "parking_positions": [
+    {
+      "id": "synstand1",
+      "ref": "STAND 1",
+      "node": "synstand1",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand2",
+      "ref": "STAND 2",
+      "node": "synstand2",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand3",
+      "ref": "STAND 3",
+      "node": "synstand3",
+      "parking_type": "gate"
+    }
+  ],
+  "areas": [
+    {
+      "kind": "apron",
+      "points": [
+        [
+          330.14,
+          16.58
+        ],
+        [
+          337.96,
+          36.62
+        ],
+        [
+          350.09,
+          67.76
+        ],
+        [
+          363.49,
+          62.54
+        ],
+        [
+          343.54,
+          11.35
+        ],
+        [
+          330.14,
+          16.58
+        ]
+      ]
+    }
+  ],
+  "towers": []
+}

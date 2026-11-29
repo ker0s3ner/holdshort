@@ -1,0 +1,133 @@
+{
+  "icao": "ESKG",
+  "name": "Gryttjom Airport",
+  "reference_point": {
+    "lat": 60.2860725,
+    "lon": 17.4288637
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "289413023",
+      "lat": 60.2818594,
+      "lon": 17.4295658,
+      "x": 38.74,
+      "y": -469.0
+    },
+    {
+      "id": "289413024",
+      "lat": 60.2902856,
+      "lon": 17.4281616,
+      "x": -38.74,
+      "y": 469.0
+    },
+    {
+      "id": "synstand1",
+      "lat": 60.286309879828735,
+      "lon": 17.425910599727537,
+      "x": -162.95,
+      "y": 26.43
+    },
+    {
+      "id": "synstand2",
+      "lat": 60.286183363439484,
+      "lon": 17.425880328072115,
+      "x": -164.62,
+      "y": 12.34
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "289413023",
+      "to": "289413024",
+      "kind": "runway",
+      "ref": "17/35",
+      "length_m": 941.19
+    },
+    {
+      "id": "synlink1",
+      "from": "synstand1",
+      "to": "289413024",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 459.67
+    },
+    {
+      "id": "synlink2",
+      "from": "synstand2",
+      "to": "289413024",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 473.69
+    }
+  ],
+  "runways": [
+    {
+      "ref": "17/35",
+      "ends": [
+        "17",
+        "35"
+      ],
+      "width_m": 27.0,
+      "surface": "grass",
+      "node_start": "289413023",
+      "node_end": "289413024",
+      "heading_deg": 355.3
+    }
+  ],
+  "parking_positions": [
+    {
+      "id": "synstand1",
+      "ref": "STAND 1",
+      "node": "synstand1",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand2",
+      "ref": "STAND 2",
+      "node": "synstand2",
+      "parking_type": "gate"
+    }
+  ],
+  "areas": [
+    {
+      "kind": "apron",
+      "points": [
+        [
+          -161.71,
+          31.27
+        ],
+        [
+          -148.85,
+          18.26
+        ],
+        [
+          -160.99,
+          5.53
+        ],
+        [
+          -167.79,
+          10.71
+        ],
+        [
+          -172.38,
+          9.14
+        ],
+        [
+          -174.37,
+          11.29
+        ],
+        [
+          -176.3,
+          13.38
+        ],
+        [
+          -161.71,
+          31.27
+        ]
+      ]
+    }
+  ],
+  "towers": []
+}

@@ -1,0 +1,52 @@
+{
+  "icao": "ESGY",
+  "name": "Säffle Airport",
+  "reference_point": {
+    "lat": 59.0845045,
+    "lon": 12.94910075
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "1396326867",
+      "lat": 59.0875531,
+      "lon": 12.9501857,
+      "x": 62.05,
+      "y": 339.37
+    },
+    {
+      "id": "1396326882",
+      "lat": 59.0814559,
+      "lon": 12.9480158,
+      "x": -62.05,
+      "y": -339.37
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "1396326882",
+      "to": "1396326867",
+      "kind": "runway",
+      "ref": "01/19",
+      "length_m": 689.99
+    }
+  ],
+  "runways": [
+    {
+      "ref": "01/19",
+      "ends": [
+        "01",
+        "19"
+      ],
+      "width_m": null,
+      "surface": "grass",
+      "node_start": "1396326882",
+      "node_end": "1396326867",
+      "heading_deg": 10.4
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

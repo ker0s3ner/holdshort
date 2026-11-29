@@ -1,0 +1,52 @@
+{
+  "icao": "ESUG",
+  "name": "Gargnäs Airport",
+  "reference_point": {
+    "lat": 65.30402655,
+    "lon": 17.975236799999998
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "2344402729",
+      "lat": 65.3000841,
+      "lon": 17.9755225,
+      "x": 13.29,
+      "y": -438.87
+    },
+    {
+      "id": "2344402742",
+      "lat": 65.307969,
+      "lon": 17.9749511,
+      "x": -13.29,
+      "y": 438.87
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "2344402742",
+      "to": "2344402729",
+      "kind": "runway",
+      "ref": "17/35",
+      "length_m": 878.14
+    }
+  ],
+  "runways": [
+    {
+      "ref": "17/35",
+      "ends": [
+        "17",
+        "35"
+      ],
+      "width_m": null,
+      "surface": "grass",
+      "node_start": "2344402742",
+      "node_end": "2344402729",
+      "heading_deg": 178.3
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

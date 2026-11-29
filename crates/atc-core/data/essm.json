@@ -1,0 +1,52 @@
+{
+  "icao": "ESSM",
+  "name": "Brattforsheden Airport",
+  "reference_point": {
+    "lat": 59.6090065,
+    "lon": 13.91371895
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "4476218822",
+      "lat": 59.6086789,
+      "lon": 13.9066457,
+      "x": -398.34,
+      "y": -36.47
+    },
+    {
+      "id": "4476218823",
+      "lat": 59.6093341,
+      "lon": 13.9207922,
+      "x": 398.34,
+      "y": 36.47
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "4476218822",
+      "to": "4476218823",
+      "kind": "runway",
+      "ref": "08/26",
+      "length_m": 800.01
+    }
+  ],
+  "runways": [
+    {
+      "ref": "08/26",
+      "ends": [
+        "08",
+        "26"
+      ],
+      "width_m": 50.0,
+      "surface": "grass",
+      "node_start": "4476218822",
+      "node_end": "4476218823",
+      "heading_deg": 84.8
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

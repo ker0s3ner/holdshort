@@ -1,0 +1,52 @@
+{
+  "icao": "ESUB",
+  "name": "Arbrå Airport",
+  "reference_point": {
+    "lat": 61.513380600000005,
+    "lon": 16.3724098
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "2886771988",
+      "lat": 61.5164977,
+      "lon": 16.3715407,
+      "x": -46.14,
+      "y": 346.99
+    },
+    {
+      "id": "2886771994",
+      "lat": 61.5102635,
+      "lon": 16.3732789,
+      "x": 46.14,
+      "y": -346.99
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "2886771994",
+      "to": "2886771988",
+      "kind": "runway",
+      "ref": "18/36",
+      "length_m": 700.09
+    }
+  ],
+  "runways": [
+    {
+      "ref": "18/36",
+      "ends": [
+        "18",
+        "36"
+      ],
+      "width_m": 30.0,
+      "surface": "grass",
+      "node_start": "2886771994",
+      "node_end": "2886771988",
+      "heading_deg": 352.4
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

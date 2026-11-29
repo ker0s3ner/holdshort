@@ -1,0 +1,52 @@
+{
+  "icao": "ESUH",
+  "name": "Härnösand/Myran Airport",
+  "reference_point": {
+    "lat": 62.632749450000006,
+    "lon": 17.98260345
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "5124422656",
+      "lat": 62.6338055,
+      "lon": 17.9751317,
+      "x": -382.35,
+      "y": 117.56
+    },
+    {
+      "id": "5124422659",
+      "lat": 62.6316934,
+      "lon": 17.9900752,
+      "x": 382.35,
+      "y": -117.56
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "5124422659",
+      "to": "5124422656",
+      "kind": "runway",
+      "ref": "10/28",
+      "length_m": 800.03
+    }
+  ],
+  "runways": [
+    {
+      "ref": "10/28",
+      "ends": [
+        "10",
+        "28"
+      ],
+      "width_m": 23.0,
+      "surface": "fine_gravel",
+      "node_start": "5124422659",
+      "node_end": "5124422656",
+      "heading_deg": 287.1
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

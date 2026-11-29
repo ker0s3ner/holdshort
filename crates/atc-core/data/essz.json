@@ -1,0 +1,112 @@
+{
+  "icao": "ESSZ",
+  "name": "Gnesta/Vängsö Airport",
+  "reference_point": {
+    "lat": 59.101407249999994,
+    "lon": 17.211716375
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "447922008",
+      "lat": 59.0987577,
+      "lon": 17.2143601,
+      "x": 151.13,
+      "y": -294.95
+    },
+    {
+      "id": "447922013",
+      "lat": 59.103421,
+      "lon": 17.2082181,
+      "x": -199.98,
+      "y": 224.17
+    },
+    {
+      "id": "992925516",
+      "lat": 59.1045308,
+      "lon": 17.2161175,
+      "x": 251.59,
+      "y": 347.71
+    },
+    {
+      "id": "992925517",
+      "lat": 59.0989195,
+      "lon": 17.2081698,
+      "x": -202.74,
+      "y": -276.94
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "447922008",
+      "to": "447922013",
+      "kind": "runway",
+      "ref": "15/33",
+      "length_m": 626.71
+    },
+    {
+      "id": "e2",
+      "from": "992925516",
+      "to": "992925517",
+      "kind": "runway",
+      "ref": "03/21",
+      "length_m": 772.4
+    }
+  ],
+  "runways": [
+    {
+      "ref": "15/33",
+      "ends": [
+        "15",
+        "33"
+      ],
+      "width_m": 30.0,
+      "surface": "grass",
+      "node_start": "447922008",
+      "node_end": "447922013",
+      "heading_deg": 325.9
+    },
+    {
+      "ref": "03/21",
+      "ends": [
+        "03",
+        "21"
+      ],
+      "width_m": null,
+      "surface": "grass",
+      "node_start": "992925516",
+      "node_end": "992925517",
+      "heading_deg": 216.0
+    }
+  ],
+  "parking_positions": [],
+  "areas": [
+    {
+      "kind": "apron",
+      "points": [
+        [
+          438.72,
+          -17.39
+        ],
+        [
+          444.06,
+          -30.3
+        ],
+        [
+          451.03,
+          -27.41
+        ],
+        [
+          445.68,
+          -14.51
+        ],
+        [
+          438.72,
+          -17.39
+        ]
+      ]
+    }
+  ],
+  "towers": []
+}

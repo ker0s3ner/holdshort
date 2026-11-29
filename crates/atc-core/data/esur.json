@@ -1,0 +1,52 @@
+{
+  "icao": "ESUR",
+  "name": "Ramsele Airport",
+  "reference_point": {
+    "lat": 63.4903171,
+    "lon": 16.4834235
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "4828613936",
+      "lat": 63.4930716,
+      "lon": 16.4792568,
+      "x": -207.03,
+      "y": 306.63
+    },
+    {
+      "id": "4828613937",
+      "lat": 63.4875626,
+      "lon": 16.4875902,
+      "x": 207.03,
+      "y": -306.63
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "4828613937",
+      "to": "4828613936",
+      "kind": "runway",
+      "ref": "14/32",
+      "length_m": 739.96
+    }
+  ],
+  "runways": [
+    {
+      "ref": "14/32",
+      "ends": [
+        "14",
+        "32"
+      ],
+      "width_m": null,
+      "surface": "grass",
+      "node_start": "4828613937",
+      "node_end": "4828613936",
+      "heading_deg": 326.0
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

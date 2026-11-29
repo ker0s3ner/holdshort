@@ -1,0 +1,201 @@
+{
+  "icao": "ESGM",
+  "name": "Öresten Airport",
+  "reference_point": {
+    "lat": 57.44519515,
+    "lon": 12.648507850000001
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "4472284414",
+      "lat": 57.446807,
+      "lon": 12.6533291,
+      "x": 288.8,
+      "y": 179.43
+    },
+    {
+      "id": "4472284415",
+      "lat": 57.4435833,
+      "lon": 12.6436866,
+      "x": -288.8,
+      "y": -179.43
+    },
+    {
+      "id": "5135663359",
+      "lat": 57.4445086,
+      "lon": 12.6470078,
+      "x": -89.86,
+      "y": -76.43
+    },
+    {
+      "id": "5135663360",
+      "lat": 57.4443137,
+      "lon": 12.6472066,
+      "x": -77.95,
+      "y": -98.12
+    },
+    {
+      "id": "synstand1",
+      "lat": 57.44413945581169,
+      "lon": 12.646933082567243,
+      "x": -94.33,
+      "y": -117.52
+    },
+    {
+      "id": "synstand2",
+      "lat": 57.44428037077778,
+      "lon": 12.647235899329214,
+      "x": -76.19,
+      "y": -101.83
+    },
+    {
+      "id": "synstand3",
+      "lat": 57.444393103233864,
+      "lon": 12.647757966228427,
+      "x": -44.92,
+      "y": -89.28
+    },
+    {
+      "id": "synstand4",
+      "lat": 57.44422336548679,
+      "lon": 12.647315250225306,
+      "x": -71.44,
+      "y": -108.18
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "4472284415",
+      "to": "4472284414",
+      "kind": "runway",
+      "ref": "06/24",
+      "length_m": 680.0
+    },
+    {
+      "id": "e2",
+      "from": "5135663359",
+      "to": "5135663360",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 24.74
+    },
+    {
+      "id": "synlink1",
+      "from": "synstand1",
+      "to": "5135663360",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 25.39
+    },
+    {
+      "id": "synlink2",
+      "from": "synstand2",
+      "to": "5135663360",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 4.11
+    },
+    {
+      "id": "synlink3",
+      "from": "synstand3",
+      "to": "5135663360",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 34.19
+    },
+    {
+      "id": "synlink4",
+      "from": "synstand4",
+      "to": "5135663360",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 11.98
+    }
+  ],
+  "runways": [
+    {
+      "ref": "06/24",
+      "ends": [
+        "06",
+        "24"
+      ],
+      "width_m": null,
+      "surface": "grass",
+      "node_start": "4472284415",
+      "node_end": "4472284414",
+      "heading_deg": 58.1
+    }
+  ],
+  "parking_positions": [
+    {
+      "id": "synstand1",
+      "ref": "STAND 1",
+      "node": "synstand1",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand2",
+      "ref": "STAND 2",
+      "node": "synstand2",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand3",
+      "ref": "STAND 3",
+      "node": "synstand3",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand4",
+      "ref": "STAND 4",
+      "node": "synstand4",
+      "parking_type": "gate"
+    }
+  ],
+  "areas": [
+    {
+      "kind": "apron",
+      "points": [
+        [
+          -98.48,
+          -120.31
+        ],
+        [
+          -102.7,
+          -113.51
+        ],
+        [
+          -77.95,
+          -98.12
+        ],
+        [
+          -75.76,
+          -96.76
+        ],
+        [
+          -66.23,
+          -99.71
+        ],
+        [
+          -41.69,
+          -85.03
+        ],
+        [
+          -37.46,
+          -91.86
+        ],
+        [
+          -94.23,
+          -127.13
+        ],
+        [
+          -98.48,
+          -120.31
+        ]
+      ]
+    }
+  ],
+  "towers": []
+}

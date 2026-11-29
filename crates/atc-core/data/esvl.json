@@ -1,0 +1,230 @@
+{
+  "icao": "ESVL",
+  "name": "Enköping/Långtora Airport",
+  "reference_point": {
+    "lat": 59.747951175,
+    "lon": 17.1457327
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "2501968086",
+      "lat": 59.7493207,
+      "lon": 17.1417349,
+      "x": -224.21,
+      "y": 152.45
+    },
+    {
+      "id": "2501968089",
+      "lat": 59.7471343,
+      "lon": 17.1416598,
+      "x": -228.42,
+      "y": -90.93
+    },
+    {
+      "id": "2501968097",
+      "lat": 59.7465316,
+      "lon": 17.1501355,
+      "x": 246.92,
+      "y": -158.03
+    },
+    {
+      "id": "2501968098",
+      "lat": 59.7488181,
+      "lon": 17.1494006,
+      "x": 205.71,
+      "y": 96.51
+    },
+    {
+      "id": "synstand1",
+      "lat": 59.74553640506062,
+      "lon": 17.145195309741776,
+      "x": -30.14,
+      "y": -268.81
+    },
+    {
+      "id": "synstand2",
+      "lat": 59.74570268555353,
+      "lon": 17.144976491594736,
+      "x": -42.41,
+      "y": -250.3
+    },
+    {
+      "id": "synstand3",
+      "lat": 59.74579780207284,
+      "lon": 17.1445015934614,
+      "x": -69.04,
+      "y": -239.71
+    },
+    {
+      "id": "synstand4",
+      "lat": 59.74564240573479,
+      "lon": 17.144246165554623,
+      "x": -83.37,
+      "y": -257.01
+    },
+    {
+      "id": "synstand5",
+      "lat": 59.74565097060159,
+      "lon": 17.144750872710027,
+      "x": -55.06,
+      "y": -256.06
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "2501968097",
+      "to": "2501968086",
+      "kind": "runway",
+      "ref": "12/30",
+      "length_m": 564.24
+    },
+    {
+      "id": "e2",
+      "from": "2501968089",
+      "to": "2501968098",
+      "kind": "runway",
+      "ref": "07/25",
+      "length_m": 472.87
+    },
+    {
+      "id": "synlink1",
+      "from": "synstand1",
+      "to": "2501968089",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 266.38
+    },
+    {
+      "id": "synlink2",
+      "from": "synstand2",
+      "to": "2501968089",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 244.95
+    },
+    {
+      "id": "synlink3",
+      "from": "synstand3",
+      "to": "2501968089",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 218.03
+    },
+    {
+      "id": "synlink4",
+      "from": "synstand4",
+      "to": "2501968089",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 220.51
+    },
+    {
+      "id": "synlink5",
+      "from": "synstand5",
+      "to": "2501968089",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 239.41
+    }
+  ],
+  "runways": [
+    {
+      "ref": "12/30",
+      "ends": [
+        "12",
+        "30"
+      ],
+      "width_m": null,
+      "surface": "grass",
+      "node_start": "2501968097",
+      "node_end": "2501968086",
+      "heading_deg": 303.4
+    },
+    {
+      "ref": "07/25",
+      "ends": [
+        "07",
+        "25"
+      ],
+      "width_m": null,
+      "surface": "grass",
+      "node_start": "2501968089",
+      "node_end": "2501968098",
+      "heading_deg": 66.6
+    }
+  ],
+  "parking_positions": [
+    {
+      "id": "synstand1",
+      "ref": "STAND 1",
+      "node": "synstand1",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand2",
+      "ref": "STAND 2",
+      "node": "synstand2",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand3",
+      "ref": "STAND 3",
+      "node": "synstand3",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand4",
+      "ref": "STAND 4",
+      "node": "synstand4",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand5",
+      "ref": "STAND 5",
+      "node": "synstand5",
+      "parking_type": "gate"
+    }
+  ],
+  "areas": [
+    {
+      "kind": "apron",
+      "points": [
+        [
+          -25.56,
+          -270.82
+        ],
+        [
+          -19.69,
+          -254.96
+        ],
+        [
+          -80.56,
+          -232.39
+        ],
+        [
+          -89.54,
+          -256.58
+        ],
+        [
+          -77.55,
+          -261.02
+        ],
+        [
+          -74.46,
+          -252.68
+        ],
+        [
+          -63.55,
+          -256.72
+        ],
+        [
+          -25.56,
+          -270.82
+        ]
+      ]
+    }
+  ],
+  "towers": []
+}

@@ -1,0 +1,52 @@
+{
+  "icao": "ESUY",
+  "name": "Edsbyn Airport",
+  "reference_point": {
+    "lat": 61.3866882,
+    "lon": 15.833015849999999
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "4476735986",
+      "lat": 61.3875843,
+      "lon": 15.8268317,
+      "x": -329.68,
+      "y": 99.75
+    },
+    {
+      "id": "4476735987",
+      "lat": 61.3857921,
+      "lon": 15.8392,
+      "x": 329.68,
+      "y": -99.75
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "4476735987",
+      "to": "4476735986",
+      "kind": "runway",
+      "ref": "11/29",
+      "length_m": 688.88
+    }
+  ],
+  "runways": [
+    {
+      "ref": "11/29",
+      "ends": [
+        "11",
+        "29"
+      ],
+      "width_m": null,
+      "surface": "grass",
+      "node_start": "4476735987",
+      "node_end": "4476735986",
+      "heading_deg": 286.8
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

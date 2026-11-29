@@ -1,0 +1,191 @@
+{
+  "icao": "ESMU",
+  "name": "Älmhult/Möckeln Airport",
+  "reference_point": {
+    "lat": 56.572761899999996,
+    "lon": 14.169128300000002
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "5135617348",
+      "lat": 56.5730945,
+      "lon": 14.1691412,
+      "x": 0.79,
+      "y": 37.02
+    },
+    {
+      "id": "5135617349",
+      "lat": 56.5732025,
+      "lon": 14.1685637,
+      "x": -34.62,
+      "y": 49.05
+    },
+    {
+      "id": "5135617359",
+      "lat": 56.5750734,
+      "lon": 14.1710957,
+      "x": 120.65,
+      "y": 257.32
+    },
+    {
+      "id": "5135617360",
+      "lat": 56.5701605,
+      "lon": 14.1669142,
+      "x": -135.78,
+      "y": -289.59
+    },
+    {
+      "id": "8357340598",
+      "lat": 56.5730518,
+      "lon": 14.169375,
+      "x": 15.13,
+      "y": 32.27
+    },
+    {
+      "id": "synstand1",
+      "lat": 56.57349640348112,
+      "lon": 14.168739055376587,
+      "x": -23.87,
+      "y": 81.76
+    },
+    {
+      "id": "synstand2",
+      "lat": 56.57327332133338,
+      "lon": 14.168589801675033,
+      "x": -33.02,
+      "y": 56.93
+    },
+    {
+      "id": "synstand3",
+      "lat": 56.57335989428195,
+      "lon": 14.168555770395054,
+      "x": -35.11,
+      "y": 66.57
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "5135617349",
+      "to": "5135617348",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 37.4
+    },
+    {
+      "id": "e2",
+      "from": "5135617348",
+      "to": "8357340598",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 15.11
+    },
+    {
+      "id": "e3",
+      "from": "5135617360",
+      "to": "8357340598",
+      "kind": "runway",
+      "ref": "03/21",
+      "length_m": 355.48
+    },
+    {
+      "id": "e4",
+      "from": "8357340598",
+      "to": "5135617359",
+      "kind": "runway",
+      "ref": "03/21",
+      "length_m": 248.56
+    },
+    {
+      "id": "synlink1",
+      "from": "synstand1",
+      "to": "5135617349",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 34.44
+    },
+    {
+      "id": "synlink2",
+      "from": "synstand2",
+      "to": "5135617349",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 8.04
+    },
+    {
+      "id": "synlink3",
+      "from": "synstand3",
+      "to": "5135617349",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 17.53
+    }
+  ],
+  "runways": [
+    {
+      "ref": "03/21",
+      "ends": [
+        "03",
+        "21"
+      ],
+      "width_m": 30.0,
+      "surface": "grass",
+      "node_start": "5135617360",
+      "node_end": "5135617359",
+      "heading_deg": 25.1
+    }
+  ],
+  "parking_positions": [
+    {
+      "id": "synstand1",
+      "ref": "STAND 1",
+      "node": "synstand1",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand2",
+      "ref": "STAND 2",
+      "node": "synstand2",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand3",
+      "ref": "STAND 3",
+      "node": "synstand3",
+      "parking_type": "gate"
+    }
+  ],
+  "areas": [
+    {
+      "kind": "apron",
+      "points": [
+        [
+          -21.45,
+          86.14
+        ],
+        [
+          -34.62,
+          49.05
+        ],
+        [
+          -36.13,
+          44.79
+        ],
+        [
+          -46.04,
+          48.31
+        ],
+        [
+          -31.36,
+          89.67
+        ],
+        [
+          -21.45,
+          86.14
+        ]
+      ]
+    }
+  ],
+  "towers": []
+}
