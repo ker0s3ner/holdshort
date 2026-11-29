@@ -685,6 +685,21 @@
     "region": "Norway"
   },
   {
+    "icao": "ESCF",
+    "name": "Linköping/Malmen Air Base",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESCM",
+    "name": "Uppsala Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESDF",
+    "name": "Ronneby Airport",
+    "region": "Sweden"
+  },
+  {
     "icao": "ESGG",
     "name": "Gothenburg Landvetter Airport",
     "region": "Sweden"
@@ -692,6 +707,46 @@
   {
     "icao": "ESGJ",
     "name": "Jönköping Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESGP",
+    "name": "Säve Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESGT",
+    "name": "Trollhättan-Vänersborg Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESIA",
+    "name": "Karlsborg Air Base",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESIB",
+    "name": "Såtenäs Air Base",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESKM",
+    "name": "Mora-Siljan Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESKN",
+    "name": "Stockholm Skavsta Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESKS",
+    "name": "Scandinavian Mountains Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESMK",
+    "name": "Kristianstad Airport",
     "region": "Sweden"
   },
   {
@@ -705,8 +760,48 @@
     "region": "Sweden"
   },
   {
+    "icao": "ESMT",
+    "name": "Halmstad Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESMV",
+    "name": "Hagshult Air Base",
+    "region": "Sweden"
+  },
+  {
     "icao": "ESMX",
     "name": "Växjö Småland Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESND",
+    "name": "Sveg Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESNG",
+    "name": "Gällivare Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESNK",
+    "name": "Höga Kusten Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESNL",
+    "name": "Lycksele Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESNN",
+    "name": "Sundsvall-Timrå Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESNO",
+    "name": "Örnsköldsvik Airport",
     "region": "Sweden"
   },
   {
@@ -725,6 +820,11 @@
     "region": "Sweden"
   },
   {
+    "icao": "ESNV",
+    "name": "Vilhelmina Airport",
+    "region": "Sweden"
+  },
+  {
     "icao": "ESNX",
     "name": "Arvidsjaur Airport",
     "region": "Sweden"
@@ -737,6 +837,11 @@
   {
     "icao": "ESOE",
     "name": "Örebro Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESOH",
+    "name": "Hagfors Airport",
     "region": "Sweden"
   },
   {
@@ -755,6 +860,11 @@
     "region": "Sweden"
   },
   {
+    "icao": "ESPE",
+    "name": "Vidsel Air Base",
+    "region": "Sweden"
+  },
+  {
     "icao": "ESSA",
     "name": "Stockholm Arlanda Airport",
     "region": "Sweden"
@@ -770,6 +880,21 @@
     "region": "Sweden"
   },
   {
+    "icao": "ESSL",
+    "name": "Linköping City Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESSP",
+    "name": "Norrköping Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESST",
+    "name": "Torsby Airport",
+    "region": "Sweden"
+  },
+  {
     "icao": "ESSU",
     "name": "Eskilstuna Airport",
     "region": "Sweden"
@@ -777,6 +902,21 @@
   {
     "icao": "ESSV",
     "name": "Visby Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESTA",
+    "name": "Ängelholm-Helsingborg Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESTL",
+    "name": "Ljungbyhed Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESUP",
+    "name": "Pajala Airport",
     "region": "Sweden"
   },
   {

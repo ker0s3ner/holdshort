@@ -898,6 +898,24 @@
       "status": "partial",
       "airports": [
         {
+          "icao": "ESCF",
+          "name": "Link\u00f6ping/Malmen Air Base",
+          "lat": 58.39854520625,
+          "lon": 15.522713425
+        },
+        {
+          "icao": "ESCM",
+          "name": "Uppsala Airport",
+          "lat": 59.89958495555555,
+          "lon": 17.59133097777778
+        },
+        {
+          "icao": "ESDF",
+          "name": "Ronneby Airport",
+          "lat": 56.265559644444444,
+          "lon": 15.266952455555554
+        },
+        {
           "icao": "ESGG",
           "name": "Gothenburg Landvetter Airport",
           "lat": 57.66257928999998,
@@ -908,6 +926,54 @@
           "name": "J\u00f6nk\u00f6ping Airport",
           "lat": 57.756309075000004,
           "lon": 14.068979937500002
+        },
+        {
+          "icao": "ESGP",
+          "name": "S\u00e4ve Airport",
+          "lat": 57.777066899999994,
+          "lon": 11.87065965
+        },
+        {
+          "icao": "ESGT",
+          "name": "Trollh\u00e4ttan-V\u00e4nersborg Airport",
+          "lat": 58.31870014545453,
+          "lon": 12.342838945454547
+        },
+        {
+          "icao": "ESIA",
+          "name": "Karlsborg Air Base",
+          "lat": 58.5148161,
+          "lon": 14.510748975
+        },
+        {
+          "icao": "ESIB",
+          "name": "S\u00e5ten\u00e4s Air Base",
+          "lat": 58.42962639000001,
+          "lon": 12.70904578
+        },
+        {
+          "icao": "ESKM",
+          "name": "Mora-Siljan Airport",
+          "lat": 60.95662807142857,
+          "lon": 14.512275385714286
+        },
+        {
+          "icao": "ESKN",
+          "name": "Stockholm Skavsta Airport",
+          "lat": 58.78986873529412,
+          "lon": 16.90341832352941
+        },
+        {
+          "icao": "ESKS",
+          "name": "Scandinavian Mountains Airport",
+          "lat": 61.16316310833334,
+          "lon": 12.836211666666669
+        },
+        {
+          "icao": "ESMK",
+          "name": "Kristianstad Airport",
+          "lat": 55.922877312500006,
+          "lon": 14.085799475
         },
         {
           "icao": "ESMQ",
@@ -922,10 +988,58 @@
           "lon": 13.372842791666665
         },
         {
+          "icao": "ESMT",
+          "name": "Halmstad Airport",
+          "lat": 56.68703841818183,
+          "lon": 12.81793719090909
+        },
+        {
+          "icao": "ESMV",
+          "name": "Hagshult Air Base",
+          "lat": 57.291274892857146,
+          "lon": 14.137161985714284
+        },
+        {
           "icao": "ESMX",
           "name": "V\u00e4xj\u00f6 Sm\u00e5land Airport",
           "lat": 56.92904935714286,
           "lon": 14.727951114285714
+        },
+        {
+          "icao": "ESND",
+          "name": "Sveg Airport",
+          "lat": 62.04770875,
+          "lon": 14.420166750000002
+        },
+        {
+          "icao": "ESNG",
+          "name": "G\u00e4llivare Airport",
+          "lat": 67.13322921666666,
+          "lon": 20.8106447
+        },
+        {
+          "icao": "ESNK",
+          "name": "H\u00f6ga Kusten Airport",
+          "lat": 63.048293075,
+          "lon": 17.768954174999998
+        },
+        {
+          "icao": "ESNL",
+          "name": "Lycksele Airport",
+          "lat": 64.5498764375,
+          "lon": 18.7134866125
+        },
+        {
+          "icao": "ESNN",
+          "name": "Sundsvall-Timr\u00e5 Airport",
+          "lat": 62.52763899999999,
+          "lon": 17.44429502222222
+        },
+        {
+          "icao": "ESNO",
+          "name": "\u00d6rnsk\u00f6ldsvik Airport",
+          "lat": 63.40918825,
+          "lon": 18.988466925
         },
         {
           "icao": "ESNQ",
@@ -946,6 +1060,12 @@
           "lon": 20.286767944444446
         },
         {
+          "icao": "ESNV",
+          "name": "Vilhelmina Airport",
+          "lat": 64.5789853375,
+          "lon": 16.8344951875
+        },
+        {
           "icao": "ESNX",
           "name": "Arvidsjaur Airport",
           "lat": 65.59433535555556,
@@ -962,6 +1082,12 @@
           "name": "\u00d6rebro Airport",
           "lat": 59.22291911875,
           "lon": 15.038945675
+        },
+        {
+          "icao": "ESOH",
+          "name": "Hagfors Airport",
+          "lat": 60.0219965,
+          "lon": 13.578683133333334
         },
         {
           "icao": "ESOK",
@@ -982,6 +1108,12 @@
           "lon": 22.124837615384614
         },
         {
+          "icao": "ESPE",
+          "name": "Vidsel Air Base",
+          "lat": 65.87664144666665,
+          "lon": 20.133871653333333
+        },
+        {
           "icao": "ESSA",
           "name": "Stockholm Arlanda Airport",
           "lat": 59.65000093333333,
@@ -1000,6 +1132,24 @@
           "lon": 15.509180045454544
         },
         {
+          "icao": "ESSL",
+          "name": "Link\u00f6ping City Airport",
+          "lat": 58.403532211111106,
+          "lon": 15.693137422222224
+        },
+        {
+          "icao": "ESSP",
+          "name": "Norrk\u00f6ping Airport",
+          "lat": 58.58635233333333,
+          "lon": 16.25005046
+        },
+        {
+          "icao": "ESST",
+          "name": "Torsby Airport",
+          "lat": 60.15453323333333,
+          "lon": 12.993810733333335
+        },
+        {
           "icao": "ESSU",
           "name": "Eskilstuna Airport",
           "lat": 59.353547475,
@@ -1010,6 +1160,24 @@
           "name": "Visby Airport",
           "lat": 57.65877104705882,
           "lon": 18.344593911764708
+        },
+        {
+          "icao": "ESTA",
+          "name": "\u00c4ngelholm-Helsingborg Airport",
+          "lat": 56.2909257,
+          "lon": 12.856009890909093
+        },
+        {
+          "icao": "ESTL",
+          "name": "Ljungbyhed Airport",
+          "lat": 56.083779629999995,
+          "lon": 13.20020705
+        },
+        {
+          "icao": "ESUP",
+          "name": "Pajala Airport",
+          "lat": 67.24419567499999,
+          "lon": 23.076900937499996
         },
         {
           "icao": "ESUT",
