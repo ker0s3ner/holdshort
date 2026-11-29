@@ -1,0 +1,52 @@
+{
+  "icao": "EFKR",
+  "name": "Kärsämäki Airfield",
+  "reference_point": {
+    "lat": 63.98937815,
+    "lon": 25.74507665
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "3422253098",
+      "lat": 63.9891188,
+      "lon": 25.7526995,
+      "x": 372.13,
+      "y": -28.87
+    },
+    {
+      "id": "3422253099",
+      "lat": 63.9896375,
+      "lon": 25.7374538,
+      "x": -372.13,
+      "y": 28.87
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "3422253099",
+      "to": "3422253098",
+      "kind": "runway",
+      "ref": "27/09",
+      "length_m": 746.5
+    }
+  ],
+  "runways": [
+    {
+      "ref": "27/09",
+      "ends": [
+        "27",
+        "09"
+      ],
+      "width_m": 18.0,
+      "surface": "gravel",
+      "node_start": "3422253099",
+      "node_end": "3422253098",
+      "heading_deg": 94.4
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

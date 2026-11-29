@@ -1,0 +1,52 @@
+{
+  "icao": "EFPN",
+  "name": "Punkaharju Airfield",
+  "reference_point": {
+    "lat": 61.72726245,
+    "lon": 29.394883
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "325084029",
+      "lat": 61.7301081,
+      "lon": 29.3939831,
+      "x": -47.45,
+      "y": 316.78
+    },
+    {
+      "id": "325084031",
+      "lat": 61.7244168,
+      "lon": 29.3957829,
+      "x": 47.45,
+      "y": -316.78
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "325084029",
+      "to": "325084031",
+      "kind": "runway",
+      "ref": "16/34",
+      "length_m": 640.63
+    }
+  ],
+  "runways": [
+    {
+      "ref": "16/34",
+      "ends": [
+        "16",
+        "34"
+      ],
+      "width_m": 15.0,
+      "surface": null,
+      "node_start": "325084029",
+      "node_end": "325084031",
+      "heading_deg": 171.5
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

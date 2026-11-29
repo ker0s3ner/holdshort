@@ -1,0 +1,362 @@
+{
+  "icao": "EFIT",
+  "name": "Kitee Airfield",
+  "reference_point": {
+    "lat": 62.16771263333334,
+    "lon": 30.075339733333333
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "294878909",
+      "lat": 62.1594508,
+      "lon": 30.0682964,
+      "x": -366.07,
+      "y": -919.7
+    },
+    {
+      "id": "294878911",
+      "lat": 62.1738476,
+      "lon": 30.0805702,
+      "x": 271.85,
+      "y": 682.94
+    },
+    {
+      "id": "4510588356",
+      "lat": 62.1687139,
+      "lon": 30.0787153,
+      "x": 175.44,
+      "y": 111.46
+    },
+    {
+      "id": "4510588357",
+      "lat": 62.1694435,
+      "lon": 30.0793292,
+      "x": 207.35,
+      "y": 192.68
+    },
+    {
+      "id": "4510588358",
+      "lat": 62.1694863,
+      "lon": 30.0791154,
+      "x": 196.23,
+      "y": 197.44
+    },
+    {
+      "id": "4510588359",
+      "lat": 62.1695998,
+      "lon": 30.0784841,
+      "x": 163.42,
+      "y": 210.08
+    },
+    {
+      "id": "4510588360",
+      "lat": 62.1697896,
+      "lon": 30.0774317,
+      "x": 108.73,
+      "y": 231.21
+    },
+    {
+      "id": "4510588361",
+      "lat": 62.1698395,
+      "lon": 30.0771526,
+      "x": 94.22,
+      "y": 236.76
+    },
+    {
+      "id": "synstand1",
+      "lat": 62.16861424314538,
+      "lon": 30.0783850474873,
+      "x": 158.28,
+      "y": 100.37
+    },
+    {
+      "id": "synstand2",
+      "lat": 62.1689182098326,
+      "lon": 30.07868901568001,
+      "x": 174.07,
+      "y": 134.2
+    },
+    {
+      "id": "synstand3",
+      "lat": 62.169175558365076,
+      "lon": 30.078915834051493,
+      "x": 185.86,
+      "y": 162.85
+    },
+    {
+      "id": "synstand4",
+      "lat": 62.16949141188207,
+      "lon": 30.079152098321305,
+      "x": 198.14,
+      "y": 198.01
+    },
+    {
+      "id": "synstand5",
+      "lat": 62.16942722723651,
+      "lon": 30.079735456544007,
+      "x": 228.46,
+      "y": 190.87
+    },
+    {
+      "id": "synstand6",
+      "lat": 62.16921734913063,
+      "lon": 30.079910046424015,
+      "x": 237.53,
+      "y": 167.5
+    },
+    {
+      "id": "synstand7",
+      "lat": 62.168931607377125,
+      "lon": 30.07962289440319,
+      "x": 222.61,
+      "y": 135.7
+    },
+    {
+      "id": "synstand8",
+      "lat": 62.1686420536011,
+      "lon": 30.079398111870535,
+      "x": 210.93,
+      "y": 103.46
+    },
+    {
+      "id": "synstand9",
+      "lat": 62.16849388026394,
+      "lon": 30.079011695997945,
+      "x": 190.84,
+      "y": 86.97
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "294878909",
+      "to": "4510588361",
+      "kind": "runway",
+      "ref": "01/19",
+      "length_m": 1244.7
+    },
+    {
+      "id": "e2",
+      "from": "4510588361",
+      "to": "294878911",
+      "kind": "runway",
+      "ref": "01/19",
+      "length_m": 480.24
+    },
+    {
+      "id": "e3",
+      "from": "4510588356",
+      "to": "4510588357",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 87.26
+    },
+    {
+      "id": "e4",
+      "from": "4510588357",
+      "to": "4510588358",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 12.1
+    },
+    {
+      "id": "e5",
+      "from": "4510588358",
+      "to": "4510588359",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 35.16
+    },
+    {
+      "id": "e6",
+      "from": "4510588359",
+      "to": "4510588360",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 58.63
+    },
+    {
+      "id": "e7",
+      "from": "4510588360",
+      "to": "4510588361",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 15.54
+    },
+    {
+      "id": "synlink1",
+      "from": "synstand1",
+      "to": "4510588356",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 20.44
+    },
+    {
+      "id": "synlink2",
+      "from": "synstand2",
+      "to": "4510588356",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 22.79
+    },
+    {
+      "id": "synlink3",
+      "from": "synstand3",
+      "to": "4510588358",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 36.11
+    },
+    {
+      "id": "synlink4",
+      "from": "synstand4",
+      "to": "4510588358",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 2.0
+    },
+    {
+      "id": "synlink5",
+      "from": "synstand5",
+      "to": "4510588357",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 21.19
+    },
+    {
+      "id": "synlink6",
+      "from": "synstand6",
+      "to": "4510588357",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 39.31
+    },
+    {
+      "id": "synlink7",
+      "from": "synstand7",
+      "to": "4510588356",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 53.03
+    },
+    {
+      "id": "synlink8",
+      "from": "synstand8",
+      "to": "4510588356",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 36.38
+    },
+    {
+      "id": "synlink9",
+      "from": "synstand9",
+      "to": "4510588356",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 28.93
+    }
+  ],
+  "runways": [
+    {
+      "ref": "01/19",
+      "ends": [
+        "01",
+        "19"
+      ],
+      "width_m": 30.0,
+      "surface": "asphalt",
+      "node_start": "294878909",
+      "node_end": "294878911",
+      "heading_deg": 21.7
+    }
+  ],
+  "parking_positions": [
+    {
+      "id": "synstand1",
+      "ref": "STAND 1",
+      "node": "synstand1",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand2",
+      "ref": "STAND 2",
+      "node": "synstand2",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand3",
+      "ref": "STAND 3",
+      "node": "synstand3",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand4",
+      "ref": "STAND 4",
+      "node": "synstand4",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand5",
+      "ref": "STAND 5",
+      "node": "synstand5",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand6",
+      "ref": "STAND 6",
+      "node": "synstand6",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand7",
+      "ref": "STAND 7",
+      "node": "synstand7",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand8",
+      "ref": "STAND 8",
+      "node": "synstand8",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand9",
+      "ref": "STAND 9",
+      "node": "synstand9",
+      "parking_type": "gate"
+    }
+  ],
+  "areas": [
+    {
+      "kind": "apron",
+      "points": [
+        [
+          155.13,
+          96.48
+        ],
+        [
+          196.23,
+          197.44
+        ],
+        [
+          200.5,
+          207.52
+        ],
+        [
+          249.19,
+          187.63
+        ],
+        [
+          203.82,
+          76.58
+        ],
+        [
+          155.13,
+          96.48
+        ]
+      ]
+    }
+  ],
+  "towers": []
+}

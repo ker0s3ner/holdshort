@@ -1,0 +1,221 @@
+{
+  "icao": "EFKV",
+  "name": "Kivijärvi Airport",
+  "reference_point": {
+    "lat": 63.12537425,
+    "lon": 25.126331399999998
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "2893473373",
+      "lat": 63.1277862,
+      "lon": 25.1190777,
+      "x": -365.01,
+      "y": 268.5
+    },
+    {
+      "id": "2893473374",
+      "lat": 63.1229623,
+      "lon": 25.1335851,
+      "x": 365.01,
+      "y": -268.5
+    },
+    {
+      "id": "synstand1",
+      "lat": 63.12719630681207,
+      "lon": 25.121619015841887,
+      "x": -237.13,
+      "y": 202.83
+    },
+    {
+      "id": "synstand2",
+      "lat": 63.12740470275627,
+      "lon": 25.121652278728803,
+      "x": -235.46,
+      "y": 226.03
+    },
+    {
+      "id": "synstand3",
+      "lat": 63.12764459302719,
+      "lon": 25.121975005509864,
+      "x": -219.22,
+      "y": 252.73
+    },
+    {
+      "id": "synstand4",
+      "lat": 63.12747234767496,
+      "lon": 25.1225465216521,
+      "x": -190.46,
+      "y": 233.56
+    },
+    {
+      "id": "synstand5",
+      "lat": 63.12725121452934,
+      "lon": 25.12253659345295,
+      "x": -190.96,
+      "y": 208.94
+    },
+    {
+      "id": "synstand6",
+      "lat": 63.12724978393338,
+      "lon": 25.12203932048388,
+      "x": -215.98,
+      "y": 208.78
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "2893473373",
+      "to": "2893473374",
+      "kind": "runway",
+      "ref": "12/30",
+      "length_m": 906.26
+    },
+    {
+      "id": "synlink1",
+      "from": "synstand1",
+      "to": "2893473373",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 143.76
+    },
+    {
+      "id": "synlink2",
+      "from": "synstand2",
+      "to": "2893473373",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 136.34
+    },
+    {
+      "id": "synlink3",
+      "from": "synstand3",
+      "to": "2893473373",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 146.64
+    },
+    {
+      "id": "synlink4",
+      "from": "synstand4",
+      "to": "2893473373",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 178.01
+    },
+    {
+      "id": "synlink5",
+      "from": "synstand5",
+      "to": "2893473373",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 183.96
+    },
+    {
+      "id": "synlink6",
+      "from": "synstand6",
+      "to": "2893473373",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 160.55
+    }
+  ],
+  "runways": [
+    {
+      "ref": "12/30",
+      "ends": [
+        "12",
+        "30"
+      ],
+      "width_m": null,
+      "surface": "asphalt",
+      "node_start": "2893473373",
+      "node_end": "2893473374",
+      "heading_deg": 126.3
+    }
+  ],
+  "parking_positions": [
+    {
+      "id": "synstand1",
+      "ref": "STAND 1",
+      "node": "synstand1",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand2",
+      "ref": "STAND 2",
+      "node": "synstand2",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand3",
+      "ref": "STAND 3",
+      "node": "synstand3",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand4",
+      "ref": "STAND 4",
+      "node": "synstand4",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand5",
+      "ref": "STAND 5",
+      "node": "synstand5",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand6",
+      "ref": "STAND 6",
+      "node": "synstand6",
+      "parking_type": "gate"
+    }
+  ],
+  "areas": [
+    {
+      "kind": "apron",
+      "points": [
+        [
+          -241.28,
+          200.04
+        ],
+        [
+          -227.62,
+          221.02
+        ],
+        [
+          -240.73,
+          229.56
+        ],
+        [
+          -221.46,
+          259.18
+        ],
+        [
+          -173.15,
+          227.75
+        ],
+        [
+          -192.22,
+          198.44
+        ],
+        [
+          -210.03,
+          210.02
+        ],
+        [
+          -223.89,
+          188.73
+        ],
+        [
+          -241.28,
+          200.04
+        ]
+      ]
+    }
+  ],
+  "towers": []
+}

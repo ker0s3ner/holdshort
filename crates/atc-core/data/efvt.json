@@ -1,0 +1,82 @@
+{
+  "icao": "EFVT",
+  "name": "Sulkaharju Airfield",
+  "reference_point": {
+    "lat": 63.3977435,
+    "lon": 24.0309275
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "1385884983",
+      "lat": 63.3987435,
+      "lon": 24.0378818,
+      "x": 346.66,
+      "y": 111.32
+    },
+    {
+      "id": "1385884988",
+      "lat": 63.3966073,
+      "lon": 24.0230261,
+      "x": -393.87,
+      "y": -126.48
+    },
+    {
+      "id": "6066394407",
+      "lat": 63.3978797,
+      "lon": 24.0318746,
+      "x": 47.21,
+      "y": 15.16
+    },
+    {
+      "id": "6066394408",
+      "lat": 63.3986621,
+      "lon": 24.0322466,
+      "x": 65.75,
+      "y": 102.26
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "1385884988",
+      "to": "6066394407",
+      "kind": "runway",
+      "ref": "08/26",
+      "length_m": 463.26
+    },
+    {
+      "id": "e2",
+      "from": "6066394407",
+      "to": "1385884983",
+      "kind": "runway",
+      "ref": "08/26",
+      "length_m": 314.51
+    },
+    {
+      "id": "e3",
+      "from": "6066394407",
+      "to": "6066394408",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 89.05
+    }
+  ],
+  "runways": [
+    {
+      "ref": "08/26",
+      "ends": [
+        "08",
+        "26"
+      ],
+      "width_m": 19.0,
+      "surface": "gravel",
+      "node_start": "1385884988",
+      "node_end": "1385884983",
+      "heading_deg": 72.2
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

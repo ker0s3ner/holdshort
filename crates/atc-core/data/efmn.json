@@ -1,0 +1,52 @@
+{
+  "icao": "EFMN",
+  "name": "Mäntsälä Airfield",
+  "reference_point": {
+    "lat": 60.572218050000004,
+    "lon": 25.508627349999998
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "1219536852",
+      "lat": 60.5736018,
+      "lon": 25.5111761,
+      "x": 139.4,
+      "y": 154.04
+    },
+    {
+      "id": "1219536858",
+      "lat": 60.5708343,
+      "lon": 25.5060786,
+      "x": -139.4,
+      "y": -154.04
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "1219536858",
+      "to": "1219536852",
+      "kind": "runway",
+      "ref": "04/22",
+      "length_m": 415.5
+    }
+  ],
+  "runways": [
+    {
+      "ref": "04/22",
+      "ends": [
+        "04",
+        "22"
+      ],
+      "width_m": 18.0,
+      "surface": "grass",
+      "node_start": "1219536858",
+      "node_end": "1219536852",
+      "heading_deg": 42.1
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

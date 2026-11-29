@@ -1,0 +1,227 @@
+{
+  "icao": "EFAA",
+  "name": "Aavahelukka Airfield",
+  "reference_point": {
+    "lat": 67.60381986666667,
+    "lon": 23.972151366666665
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "669874911",
+      "lat": 67.6008419,
+      "lon": 23.9792076,
+      "x": 299.28,
+      "y": -331.51
+    },
+    {
+      "id": "669874912",
+      "lat": 67.6065961,
+      "lon": 23.9655728,
+      "x": -279.02,
+      "y": 309.05
+    },
+    {
+      "id": "3452828109",
+      "lat": 67.6044311,
+      "lon": 23.9727655,
+      "x": 26.05,
+      "y": 68.04
+    },
+    {
+      "id": "3452828110",
+      "lat": 67.6040216,
+      "lon": 23.9716737,
+      "x": -20.26,
+      "y": 22.46
+    },
+    {
+      "id": "7185230564",
+      "lat": 67.6042829,
+      "lon": 23.9723665,
+      "x": 9.12,
+      "y": 51.54
+    },
+    {
+      "id": "7331318705",
+      "lat": 67.6043261,
+      "lon": 23.9724829,
+      "x": 14.06,
+      "y": 56.35
+    },
+    {
+      "id": "synstand1",
+      "lat": 67.6043491964069,
+      "lon": 23.973047760218883,
+      "x": 38.02,
+      "y": 58.92
+    },
+    {
+      "id": "synstand2",
+      "lat": 67.60450836194765,
+      "lon": 23.97353255639236,
+      "x": 58.58,
+      "y": 76.64
+    },
+    {
+      "id": "synstand3",
+      "lat": 67.60471113568342,
+      "lon": 23.973084825261402,
+      "x": 39.59,
+      "y": 99.22
+    },
+    {
+      "id": "synstand4",
+      "lat": 67.60452971127329,
+      "lon": 23.97261617816735,
+      "x": 19.71,
+      "y": 79.02
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "669874912",
+      "to": "3452828110",
+      "kind": "runway",
+      "ref": "14/32",
+      "length_m": 386.12
+    },
+    {
+      "id": "e2",
+      "from": "3452828110",
+      "to": "669874911",
+      "kind": "runway",
+      "ref": "14/32",
+      "length_m": 476.87
+    },
+    {
+      "id": "e3",
+      "from": "3452828109",
+      "to": "7331318705",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 16.75
+    },
+    {
+      "id": "e4",
+      "from": "7331318705",
+      "to": "7185230564",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 6.89
+    },
+    {
+      "id": "e5",
+      "from": "7185230564",
+      "to": "3452828110",
+      "kind": "taxiway",
+      "ref": "",
+      "length_m": 41.34
+    },
+    {
+      "id": "synlink1",
+      "from": "synstand1",
+      "to": "3452828109",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 15.05
+    },
+    {
+      "id": "synlink2",
+      "from": "synstand2",
+      "to": "3452828109",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 33.65
+    },
+    {
+      "id": "synlink3",
+      "from": "synstand3",
+      "to": "3452828109",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 33.99
+    },
+    {
+      "id": "synlink4",
+      "from": "synstand4",
+      "to": "3452828109",
+      "kind": "gate_link",
+      "ref": "",
+      "length_m": 12.68
+    }
+  ],
+  "runways": [
+    {
+      "ref": "14/32",
+      "ends": [
+        "14",
+        "32"
+      ],
+      "width_m": 15.0,
+      "surface": "asphalt",
+      "node_start": "669874912",
+      "node_end": "669874911",
+      "heading_deg": 137.9
+    }
+  ],
+  "parking_positions": [
+    {
+      "id": "synstand1",
+      "ref": "STAND 1",
+      "node": "synstand1",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand2",
+      "ref": "STAND 2",
+      "node": "synstand2",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand3",
+      "ref": "STAND 3",
+      "node": "synstand3",
+      "parking_type": "gate"
+    },
+    {
+      "id": "synstand4",
+      "ref": "STAND 4",
+      "node": "synstand4",
+      "parking_type": "gate"
+    }
+  ],
+  "areas": [
+    {
+      "kind": "apron",
+      "points": [
+        [
+          38.41,
+          53.94
+        ],
+        [
+          64.27,
+          76.6
+        ],
+        [
+          40.1,
+          104.19
+        ],
+        [
+          14.24,
+          81.52
+        ],
+        [
+          26.05,
+          68.04
+        ],
+        [
+          38.41,
+          53.94
+        ]
+      ]
+    }
+  ],
+  "towers": []
+}

@@ -1,0 +1,52 @@
+{
+  "icao": "EFHL",
+  "name": "Hailuoto Airfield",
+  "reference_point": {
+    "lat": 64.96962644999999,
+    "lon": 24.704150650000003
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "10224560969",
+      "lat": 64.9683663,
+      "lon": 24.6983953,
+      "x": -271.07,
+      "y": -140.28
+    },
+    {
+      "id": "10224560970",
+      "lat": 64.9708866,
+      "lon": 24.709906,
+      "x": 271.07,
+      "y": 140.28
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "10224560969",
+      "to": "10224560970",
+      "kind": "runway",
+      "ref": "06/24",
+      "length_m": 610.43
+    }
+  ],
+  "runways": [
+    {
+      "ref": "06/24",
+      "ends": [
+        "06",
+        "24"
+      ],
+      "width_m": 20.0,
+      "surface": "gravel",
+      "node_start": "10224560969",
+      "node_end": "10224560970",
+      "heading_deg": 62.6
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

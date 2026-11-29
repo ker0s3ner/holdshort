@@ -248,10 +248,46 @@
       "status": "partial",
       "airports": [
         {
+          "icao": "EFAA",
+          "name": "Aavahelukka Airfield",
+          "lat": 67.60381986666667,
+          "lon": 23.972151366666665
+        },
+        {
+          "icao": "EFAH",
+          "name": "Ahmosuo Airfield",
+          "lat": 64.89517330000001,
+          "lon": 25.751795
+        },
+        {
+          "icao": "EFAL",
+          "name": "Alavus Airfield",
+          "lat": 62.55424005,
+          "lon": 23.565473775
+        },
+        {
           "icao": "EFET",
           "name": "Enonteki\u00f6 Airport",
           "lat": 68.36192113333333,
           "lon": 23.4230555
+        },
+        {
+          "icao": "EFEU",
+          "name": "Eura Airfield",
+          "lat": 61.11659315,
+          "lon": 22.199493537499997
+        },
+        {
+          "icao": "EFFO",
+          "name": "Forssa Airfield",
+          "lat": 60.803687833333335,
+          "lon": 23.6508623
+        },
+        {
+          "icao": "EFGE",
+          "name": "Genb\u00f6le Airfield",
+          "lat": 60.0869938,
+          "lon": 22.5220693
         },
         {
           "icao": "EFHA",
@@ -266,10 +302,40 @@
           "lon": 24.953134143055546
         },
         {
+          "icao": "EFHL",
+          "name": "Hailuoto Airfield",
+          "lat": 64.96962644999999,
+          "lon": 24.704150650000003
+        },
+        {
+          "icao": "EFHM",
+          "name": "H\u00e4meenkyr\u00f6 Airport",
+          "lat": 61.689666149999994,
+          "lon": 23.0740742
+        },
+        {
+          "icao": "EFHN",
+          "name": "Hanko Airport",
+          "lat": 59.847511399999995,
+          "lon": 23.08432688
+        },
+        {
+          "icao": "EFHP",
+          "name": "Haapavesi Airfield",
+          "lat": 64.11225963333334,
+          "lon": 25.505093849999998
+        },
+        {
           "icao": "EFHV",
           "name": "Hyvink\u00e4\u00e4 Airfield",
           "lat": 60.65460916470588,
           "lon": 24.88166742941176
+        },
+        {
+          "icao": "EFII",
+          "name": "Iisalmi Partala Airfield",
+          "lat": 63.632205023076914,
+          "lon": 27.124102569230768
         },
         {
           "icao": "EFIK",
@@ -284,10 +350,22 @@
           "lon": 28.905627666666664
         },
         {
+          "icao": "EFIT",
+          "name": "Kitee Airfield",
+          "lat": 62.16771263333334,
+          "lon": 30.075339733333333
+        },
+        {
           "icao": "EFIV",
           "name": "Ivalo Airport",
           "lat": 68.60933723333333,
           "lon": 27.41141208333333
+        },
+        {
+          "icao": "EFJM",
+          "name": "J\u00e4mij\u00e4rvi Airfield",
+          "lat": 61.77671434,
+          "lon": 22.71537752
         },
         {
           "icao": "EFJO",
@@ -302,10 +380,22 @@
           "lon": 25.675718199999995
         },
         {
+          "icao": "EFKA",
+          "name": "Kauhava Airfield",
+          "lat": 63.12402566,
+          "lon": 23.051768353333337
+        },
+        {
           "icao": "EFKE",
           "name": "Kemi-Tornio Airport",
           "lat": 65.78102098000001,
           "lon": 24.582156599999998
+        },
+        {
+          "icao": "EFKG",
+          "name": "Kumlinge Airfield",
+          "lat": 60.24551196666666,
+          "lon": 20.80374826666667
         },
         {
           "icao": "EFKH",
@@ -344,6 +434,12 @@
           "lon": 23.825589571428573
         },
         {
+          "icao": "EFKR",
+          "name": "K\u00e4rs\u00e4m\u00e4ki Airfield",
+          "lat": 63.98937815,
+          "lon": 25.74507665
+        },
+        {
           "icao": "EFKS",
           "name": "Kuusamo Airport",
           "lat": 65.98976270000001,
@@ -362,10 +458,28 @@
           "lon": 27.7963621625
         },
         {
+          "icao": "EFKV",
+          "name": "Kivij\u00e4rvi Airport",
+          "lat": 63.12537425,
+          "lon": 25.126331399999998
+        },
+        {
+          "icao": "EFKY",
+          "name": "Kymin Airfield",
+          "lat": 60.575172712500006,
+          "lon": 26.893816225000002
+        },
+        {
           "icao": "EFLA",
           "name": "Lahti-Vesivehmaa Airport",
           "lat": 61.14460953272727,
           "lon": 25.69178076
+        },
+        {
+          "icao": "EFLN",
+          "name": "Lieksa-Nurmes Airfield",
+          "lat": 63.512240495238096,
+          "lon": 29.627674885714285
         },
         {
           "icao": "EFLP",
@@ -380,16 +494,76 @@
           "lon": 19.8996983
         },
         {
+          "icao": "EFME",
+          "name": "Menkij\u00e4rvi Airfield",
+          "lat": 62.946349272727275,
+          "lon": 23.518223827272724
+        },
+        {
+          "icao": "EFMI",
+          "name": "Mikkeli Airport",
+          "lat": 61.686452775,
+          "lon": 27.203227612499997
+        },
+        {
+          "icao": "EFMN",
+          "name": "M\u00e4nts\u00e4l\u00e4 Airfield",
+          "lat": 60.572218050000004,
+          "lon": 25.508627349999998
+        },
+        {
+          "icao": "EFNS",
+          "name": "Savikko Airfield",
+          "lat": 60.519702200000005,
+          "lon": 24.83187963333333
+        },
+        {
+          "icao": "EFNU",
+          "name": "Nummela Airfield",
+          "lat": 60.33380860666667,
+          "lon": 24.295371293333336
+        },
+        {
+          "icao": "EFOP",
+          "name": "Orip\u00e4\u00e4 Airfield",
+          "lat": 60.87527022105263,
+          "lon": 22.74389298421052
+        },
+        {
           "icao": "EFOU",
           "name": "Oulu Airport",
           "lat": 64.93030302777778,
           "lon": 25.35365397777777
         },
         {
+          "icao": "EFPI",
+          "name": "Piikaj\u00e4rvi Airport",
+          "lat": 61.24574269230769,
+          "lon": 22.193092969230765
+        },
+        {
+          "icao": "EFPK",
+          "name": "Pieks\u00e4m\u00e4ki Airfield",
+          "lat": 62.26585384666667,
+          "lon": 27.001558873333337
+        },
+        {
+          "icao": "EFPN",
+          "name": "Punkaharju Airfield",
+          "lat": 61.72726245,
+          "lon": 29.394883
+        },
+        {
           "icao": "EFPO",
           "name": "Pori Airport",
           "lat": 61.46269879499998,
           "lon": 21.796602110000002
+        },
+        {
+          "icao": "EFPR",
+          "name": "Redstone Aero Airport",
+          "lat": 60.48041154285715,
+          "lon": 26.59296218571429
         },
         {
           "icao": "EFPU",
@@ -434,6 +608,18 @@
           "lon": 26.3635126
         },
         {
+          "icao": "EFRV",
+          "name": "Kiuruvesi Airport",
+          "lat": 63.70317756666666,
+          "lon": 26.618196933333333
+        },
+        {
+          "icao": "EFRY",
+          "name": "R\u00e4ysk\u00e4l\u00e4 Airfield",
+          "lat": 60.74375816842107,
+          "lon": 24.112281221052633
+        },
+        {
           "icao": "EFSA",
           "name": "Savonlinna Airport",
           "lat": 61.9436561419355,
@@ -458,10 +644,28 @@
           "lon": 26.61902364
         },
         {
+          "icao": "EFSU",
+          "name": "Suomussalmi Airfield",
+          "lat": 64.82198941818181,
+          "lon": 28.708194336363636
+        },
+        {
+          "icao": "EFTO",
+          "name": "Torbacka Airfield",
+          "lat": 60.07908495,
+          "lon": 24.171836300000002
+        },
+        {
           "icao": "EFTP",
           "name": "Tampere-Pirkkala Airport",
           "lat": 61.41376767727272,
           "lon": 23.602683
+        },
+        {
+          "icao": "EFTS",
+          "name": "Teisko Airport",
+          "lat": 61.773564262499995,
+          "lon": 24.0274122875
         },
         {
           "icao": "EFTU",
@@ -482,10 +686,28 @@
           "lon": 21.762604689999996
         },
         {
+          "icao": "EFVL",
+          "name": "Vaala Airfield",
+          "lat": 64.50179436666666,
+          "lon": 26.759460866666668
+        },
+        {
           "icao": "EFVP",
           "name": "Vampula Airport",
           "lat": 61.03963257272728,
           "lon": 22.591538445454546
+        },
+        {
+          "icao": "EFVR",
+          "name": "Varkaus Airport",
+          "lat": 62.17399638333333,
+          "lon": 27.864797275
+        },
+        {
+          "icao": "EFVT",
+          "name": "Sulkaharju Airfield",
+          "lat": 63.3977435,
+          "lon": 24.0309275
         },
         {
           "icao": "EFWB",

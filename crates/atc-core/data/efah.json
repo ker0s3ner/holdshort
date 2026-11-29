@@ -1,0 +1,52 @@
+{
+  "icao": "EFAH",
+  "name": "Ahmosuo Airfield",
+  "reference_point": {
+    "lat": 64.89517330000001,
+    "lon": 25.751795
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "487514587",
+      "lat": 64.8973814,
+      "lon": 25.7452403,
+      "x": -309.58,
+      "y": 245.8
+    },
+    {
+      "id": "487514599",
+      "lat": 64.8929652,
+      "lon": 25.7583497,
+      "x": 309.58,
+      "y": -245.8
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "487514587",
+      "to": "487514599",
+      "kind": "runway",
+      "ref": "12/30",
+      "length_m": 790.59
+    }
+  ],
+  "runways": [
+    {
+      "ref": "12/30",
+      "ends": [
+        "12",
+        "30"
+      ],
+      "width_m": 23.0,
+      "surface": "asphalt",
+      "node_start": "487514587",
+      "node_end": "487514599",
+      "heading_deg": 128.4
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

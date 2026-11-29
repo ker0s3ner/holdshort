@@ -190,8 +190,38 @@
     "region": "Estonia"
   },
   {
+    "icao": "EFAA",
+    "name": "Aavahelukka Airfield",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFAH",
+    "name": "Ahmosuo Airfield",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFAL",
+    "name": "Alavus Airfield",
+    "region": "Finland"
+  },
+  {
     "icao": "EFET",
     "name": "Enontekiö Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFEU",
+    "name": "Eura Airfield",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFFO",
+    "name": "Forssa Airfield",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFGE",
+    "name": "Genböle Airfield",
     "region": "Finland"
   },
   {
@@ -205,8 +235,33 @@
     "region": "Finland"
   },
   {
+    "icao": "EFHL",
+    "name": "Hailuoto Airfield",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFHM",
+    "name": "Hämeenkyrö Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFHN",
+    "name": "Hanko Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFHP",
+    "name": "Haapavesi Airfield",
+    "region": "Finland"
+  },
+  {
     "icao": "EFHV",
     "name": "Hyvinkää Airfield",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFII",
+    "name": "Iisalmi Partala Airfield",
     "region": "Finland"
   },
   {
@@ -220,8 +275,18 @@
     "region": "Finland"
   },
   {
+    "icao": "EFIT",
+    "name": "Kitee Airfield",
+    "region": "Finland"
+  },
+  {
     "icao": "EFIV",
     "name": "Ivalo Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFJM",
+    "name": "Jämijärvi Airfield",
     "region": "Finland"
   },
   {
@@ -235,8 +300,18 @@
     "region": "Finland"
   },
   {
+    "icao": "EFKA",
+    "name": "Kauhava Airfield",
+    "region": "Finland"
+  },
+  {
     "icao": "EFKE",
     "name": "Kemi-Tornio Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFKG",
+    "name": "Kumlinge Airfield",
     "region": "Finland"
   },
   {
@@ -270,6 +345,11 @@
     "region": "Finland"
   },
   {
+    "icao": "EFKR",
+    "name": "Kärsämäki Airfield",
+    "region": "Finland"
+  },
+  {
     "icao": "EFKS",
     "name": "Kuusamo Airport",
     "region": "Finland"
@@ -285,8 +365,23 @@
     "region": "Finland"
   },
   {
+    "icao": "EFKV",
+    "name": "Kivijärvi Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFKY",
+    "name": "Kymin Airfield",
+    "region": "Finland"
+  },
+  {
     "icao": "EFLA",
     "name": "Lahti-Vesivehmaa Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFLN",
+    "name": "Lieksa-Nurmes Airfield",
     "region": "Finland"
   },
   {
@@ -300,13 +395,63 @@
     "region": "Finland"
   },
   {
+    "icao": "EFME",
+    "name": "Menkijärvi Airfield",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFMI",
+    "name": "Mikkeli Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFMN",
+    "name": "Mäntsälä Airfield",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFNS",
+    "name": "Savikko Airfield",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFNU",
+    "name": "Nummela Airfield",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFOP",
+    "name": "Oripää Airfield",
+    "region": "Finland"
+  },
+  {
     "icao": "EFOU",
     "name": "Oulu Airport",
     "region": "Finland"
   },
   {
+    "icao": "EFPI",
+    "name": "Piikajärvi Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFPK",
+    "name": "Pieksämäki Airfield",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFPN",
+    "name": "Punkaharju Airfield",
+    "region": "Finland"
+  },
+  {
     "icao": "EFPO",
     "name": "Pori Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFPR",
+    "name": "Redstone Aero Airport",
     "region": "Finland"
   },
   {
@@ -345,6 +490,16 @@
     "region": "Finland"
   },
   {
+    "icao": "EFRV",
+    "name": "Kiuruvesi Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFRY",
+    "name": "Räyskälä Airfield",
+    "region": "Finland"
+  },
+  {
     "icao": "EFSA",
     "name": "Savonlinna Airport",
     "region": "Finland"
@@ -365,8 +520,23 @@
     "region": "Finland"
   },
   {
+    "icao": "EFSU",
+    "name": "Suomussalmi Airfield",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFTO",
+    "name": "Torbacka Airfield",
+    "region": "Finland"
+  },
+  {
     "icao": "EFTP",
     "name": "Tampere-Pirkkala Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFTS",
+    "name": "Teisko Airport",
     "region": "Finland"
   },
   {
@@ -385,8 +555,23 @@
     "region": "Finland"
   },
   {
+    "icao": "EFVL",
+    "name": "Vaala Airfield",
+    "region": "Finland"
+  },
+  {
     "icao": "EFVP",
     "name": "Vampula Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFVR",
+    "name": "Varkaus Airport",
+    "region": "Finland"
+  },
+  {
+    "icao": "EFVT",
+    "name": "Sulkaharju Airfield",
     "region": "Finland"
   },
   {
