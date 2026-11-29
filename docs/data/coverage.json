@@ -895,7 +895,7 @@
     {
       "name": "Sweden",
       "iso": 752,
-      "status": "partial",
+      "status": "full",
       "airports": [
         {
           "icao": "ESCF",
@@ -944,6 +944,12 @@
           "name": "\u00c5lleberg Airport",
           "lat": 58.134740550000004,
           "lon": 13.602456
+        },
+        {
+          "icao": "ESGD",
+          "name": "Tidaholm/B\u00e4mmelshed Airport",
+          "lat": 58.19309873333333,
+          "lon": 13.999323466666667
         },
         {
           "icao": "ESGE",
@@ -1256,6 +1262,12 @@
           "name": "\u00d6landa Airport",
           "lat": 57.328864225,
           "lon": 17.0501114
+        },
+        {
+          "icao": "ESNA",
+          "name": "Hallviken Airport",
+          "lat": 63.738131640000006,
+          "lon": 15.45960196
         },
         {
           "icao": "ESNB",
@@ -1622,6 +1634,12 @@
           "name": "Mohed Airport",
           "lat": 61.29121692,
           "lon": 16.847181499999998
+        },
+        {
+          "icao": "ESUO",
+          "name": "Oviken Airport",
+          "lat": 63.03696535,
+          "lon": 14.000826499999999
         },
         {
           "icao": "ESUP",

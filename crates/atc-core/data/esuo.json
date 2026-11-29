@@ -1,0 +1,52 @@
+{
+  "icao": "ESUO",
+  "name": "Oviken Airport",
+  "reference_point": {
+    "lat": 63.03696535,
+    "lon": 14.000826499999999
+  },
+  "attribution": "Surface layout derived from OpenStreetMap contributors data, ODbL.",
+  "nodes": [
+    {
+      "id": "1416160396",
+      "lat": 63.0407568,
+      "lon": 14.0018125,
+      "x": 49.77,
+      "y": 422.06
+    },
+    {
+      "id": "1416160399",
+      "lat": 63.0331739,
+      "lon": 13.9998405,
+      "x": -49.77,
+      "y": -422.06
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "1416160396",
+      "to": "1416160399",
+      "kind": "runway",
+      "ref": "18/36",
+      "length_m": 849.97
+    }
+  ],
+  "runways": [
+    {
+      "ref": "18/36",
+      "ends": [
+        "18",
+        "36"
+      ],
+      "width_m": 20.0,
+      "surface": "grass",
+      "node_start": "1416160396",
+      "node_end": "1416160399",
+      "heading_deg": 186.7
+    }
+  ],
+  "parking_positions": [],
+  "areas": [],
+  "towers": []
+}

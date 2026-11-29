@@ -19,9 +19,10 @@ ISO = {
     "United Arab Emirates": 784, "United Kingdom": 826, "United States": 840,
 }
 
-# Countries where the catalog includes the country-level list used for the
-# coverage map. Denmark follows NAVIAIR VFG AD 1.3's public aerodromes.
-FULL_COVERAGE = {"Denmark", "Estonia", "Latvia", "Lithuania"}
+# Countries where the catalog covers the notable airport aerodromes used by the
+# coverage map. Denmark follows NAVIAIR VFG AD 1.3; Sweden follows LFV AD 1.3's
+# runway aerodromes (48 AD 2 + 91 AD 1.1.12; heliports are outside this map).
+FULL_COVERAGE = {"Denmark", "Estonia", "Latvia", "Lithuania", "Sweden"}
 
 # Countries deliberately left out, with the reason shown on hover.
 EXCLUDED = [

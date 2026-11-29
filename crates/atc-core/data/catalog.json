@@ -725,6 +725,11 @@
     "region": "Sweden"
   },
   {
+    "icao": "ESGD",
+    "name": "Tidaholm/Bämmelshed Airport",
+    "region": "Sweden"
+  },
+  {
     "icao": "ESGE",
     "name": "Borås Airport",
     "region": "Sweden"
@@ -982,6 +987,11 @@
   {
     "icao": "ESMZ",
     "name": "Ölanda Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESNA",
+    "name": "Hallviken Airport",
     "region": "Sweden"
   },
   {
@@ -1287,6 +1297,11 @@
   {
     "icao": "ESUM",
     "name": "Mohed Airport",
+    "region": "Sweden"
+  },
+  {
+    "icao": "ESUO",
+    "name": "Oviken Airport",
     "region": "Sweden"
   },
   {
