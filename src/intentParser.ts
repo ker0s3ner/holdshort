@@ -121,7 +121,7 @@ function toClearance(raw: unknown): Clearance | null {
     case "DirectToDestination":
       return type;
     case "DirectToFix":
-      return typeof obj.fix === "string" && /^[A-Z0-9]{4}$/i.test(obj.fix)
+      return typeof obj.fix === "string" && /^[A-Z0-9]{4,5}$/i.test(obj.fix)
         ? { DirectToFix: { fix: obj.fix.toUpperCase() } }
         : null;
     case "TaxiToRunway":

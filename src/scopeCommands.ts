@@ -38,7 +38,7 @@ export interface CommandResult {
 }
 
 const HELP =
-  "HDG 090 · ALT 8000/A080/FL180 · SPD 210 · DCT [ICAO]|DEST · CA · leading callsign slews · " +
+  "HDG 090 · ALT 8000/A080/FL180 · SPD 210 · DCT [ICAO|FIX]|DEST · CA · leading callsign slews · " +
   "PT <pos> · MSG <pos|ALL> <text> · QL <pos|OFF> · DB ALL|SEL|OFF · RINGS ON|OFF · " +
   "LEN 6-40 · DIR 0-359 · R 20 · ROT 030 · VIS 15 · PS SAVE|LOAD|DEL|LIST <name>";
 
@@ -251,7 +251,7 @@ export async function runCommand(raw: string, ctx: CommandContext): Promise<Comm
   const aFeet = /^A(\d{4})$/.exec(cmd);
   const flMatch = /^FL(\d{2,3})$/.exec(cmd);
 
-  if (cmd === "DCT" && /^[A-Z0-9]{4}$/.test(arg) && arg !== "DEST") {
+  if (cmd === "DCT" && /^[A-Z0-9]{4,5}$/.test(arg) && arg !== "DEST") {
     return invoke({ DirectToFix: { fix: arg } }, `DCT ${arg}`);
   }
 

@@ -27,7 +27,7 @@ export function parseClearance(heard: string): Clearance | null {
   if (/\b(?:resume\s+direct|direct\s+to\s+(?:the\s+)?(?:destination|filed\s+destination))\b/.test(text)) {
     return "DirectToDestination";
   }
-  const directFix = text.match(/\bdirect\s+to\s+([a-z0-9]{4})\b/);
+  const directFix = text.match(/\bdirect\s+to\s+([a-z0-9]{4,5})\b/);
   if (directFix) return { DirectToFix: { fix: directFix[1].toUpperCase() } };
 
   if (/\bclear(ed)?\s*(for\s*the\s*|for\s*)?(ils\s*|visual\s*|rnav\s*)?approach\b/.test(text)) {
@@ -105,7 +105,7 @@ export function parseCommand(input: string): Clearance | null {
   const text = input.trim().toUpperCase();
   if (text === "DCT" || text === "DIRECT") return "DirectToDestination";
   if (text === "DCT DEST" || text === "DCT DESTINATION") return "DirectToDestination";
-  const directFix = /^DCT\s+([A-Z0-9]{4})$/.exec(text);
+  const directFix = /^DCT\s+([A-Z0-9]{4,5})$/.exec(text);
   if (directFix && directFix[1] !== "DEST") return { DirectToFix: { fix: directFix[1] } };
   if (text === "CA") return "ClearedApproach";
   if (text === "GA") return "GoAround";

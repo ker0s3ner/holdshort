@@ -334,7 +334,7 @@ impl Simulation {
 
         let direct_fix = if let Clearance::DirectToFix { ref fix } = cmd.clearance {
             let fix = fix.trim().to_ascii_uppercase();
-            let (x, y) = crate::airport_coords::destination_xy(
+            let (x, y) = crate::airport_coords::route_point_xy(
                 &fix,
                 self.airport.reference_point.lat,
                 self.airport.reference_point.lon,
@@ -611,7 +611,7 @@ impl Simulation {
                     // fly direct to the filed destination when its coordinates
                     // are known. A controller vector takes precedence over the
                     // route guidance and is cleared by returning direct.
-                    let destination = crate::airport_coords::destination_xy(
+                    let destination = crate::airport_coords::route_point_xy(
                         &ac.flight_plan.destination,
                         airport_lat,
                         airport_lon,
@@ -619,7 +619,7 @@ impl Simulation {
                     let elapsed = (self.clock_s - ac.departed_at_s.unwrap_or(self.clock_s))
                         .rem_euclid(86400.0);
                     let fix_xy = ac.direct_to_fix.as_ref().and_then(|fix| {
-                        crate::airport_coords::destination_xy(fix, airport_lat, airport_lon)
+                        crate::airport_coords::route_point_xy(fix, airport_lat, airport_lon)
                     });
                     if ac.assigned_heading_deg.is_none() {
                         if let Some((fix_x, fix_y)) = fix_xy {
@@ -631,7 +631,7 @@ impl Simulation {
                         }
                     }
                     let waypoint = ac.direct_to_fix.as_ref().and_then(|fix| {
-                        crate::airport_coords::destination_xy(fix, airport_lat, airport_lon)
+                        crate::airport_coords::route_point_xy(fix, airport_lat, airport_lon)
                     });
                     let direct_heading = if ac.altitude_ft >= DEPARTURE_DIRECT_TO_ALT_FT
                         || elapsed >= DEPARTURE_DIRECT_TO_AFTER_S

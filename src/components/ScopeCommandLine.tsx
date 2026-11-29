@@ -78,7 +78,7 @@ export function ScopeCommandLine({
         placeholder={
           selectedCallsign
             ? role === "center"
-              ? `${selectedCallsign} — HDG 090 · A080 · SPD 210 · DCT ICAO · DCT · HELP`
+              ? `${selectedCallsign} — HDG 090 · A080 · SPD 210 · DCT ICAO/FIX · DCT · HELP`
               : `${selectedCallsign} slewed — HDG 090 · A080 · SPD 210 · DCT · PT TWR · HELP`
             : "click a target to slew, or lead with a callsign — HELP"
         }
