@@ -124,8 +124,11 @@ pub struct Aircraft {
     /// profile", Some means Approach has actually vectored it.
     pub assigned_heading_deg: Option<f64>,
     /// Temporary en-route fix assigned by Center. Once reached, navigation
-    /// resumes toward the filed destination.
+    /// resumes on the filed route.
     pub direct_to_fix: Option<String>,
+    /// Published airway fixes remaining on this aircraft's filed route.
+    pub filed_route_waypoints: Vec<String>,
+    pub filed_route_index: usize,
     pub assigned_altitude_ft: Option<f64>,
     pub assigned_speed_kt: Option<f64>,
     /// Required before an arrival may transition from OnApproach into

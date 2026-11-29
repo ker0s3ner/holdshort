@@ -218,19 +218,27 @@ export function ApproachView({
         ctx.lineWidth = 1;
         ctx.setLineDash([5, 5]);
         for (const ac of tracks) {
-          const routeTarget = ac.direct_to_fix ?? ac.destination;
-          const destination = AIRPORT_COORDS[routeTarget];
-          if (!destination) continue;
-          const [lat, lon] = destination;
-          const x = (lon - airport.reference_point.lon) * Math.PI / 180 * radiusM * Math.cos(refLatRad);
-          const y = (lat - airport.reference_point.lat) * Math.PI / 180 * radiusM;
-          const start = toScreen(ac.x, ac.y);
-          const end = toScreen(x, y);
-          ctx.beginPath();
-          ctx.moveTo(start.sx, start.sy);
-          ctx.lineTo(end.sx, end.sy);
-          ctx.stroke();
-          ctx.fillText(routeTarget, end.sx + 4, end.sy - 4);
+          const remaining = (ac.filed_route_waypoints ?? []).slice(ac.filed_route_index ?? 0);
+          const targets = [
+            ...(ac.direct_to_fix ? [ac.direct_to_fix] : []),
+            ...remaining,
+            ac.destination,
+          ];
+          let start = toScreen(ac.x, ac.y);
+          for (const routeTarget of targets) {
+            const destination = AIRPORT_COORDS[routeTarget];
+            if (!destination) continue;
+            const [lat, lon] = destination;
+            const x = (lon - airport.reference_point.lon) * Math.PI / 180 * radiusM * Math.cos(refLatRad);
+            const y = (lat - airport.reference_point.lat) * Math.PI / 180 * radiusM;
+            const end = toScreen(x, y);
+            ctx.beginPath();
+            ctx.moveTo(start.sx, start.sy);
+            ctx.lineTo(end.sx, end.sy);
+            ctx.stroke();
+            ctx.fillText(routeTarget, end.sx + 4, end.sy - 4);
+            start = end;
+          }
         }
         ctx.restore();
       }

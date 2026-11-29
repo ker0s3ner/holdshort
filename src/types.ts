@@ -104,6 +104,8 @@ export interface AircraftSnapshot {
   altitude_ft: number;
   assigned_heading_deg: number | null;
   direct_to_fix?: string | null;
+  filed_route_waypoints?: string[];
+  filed_route_index?: number;
   assigned_altitude_ft: number | null;
   assigned_speed_kt: number | null;
   cleared_approach: boolean;

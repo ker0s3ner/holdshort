@@ -190,6 +190,8 @@ impl Simulation {
             altitude_ft: 0.0,
             assigned_heading_deg: None,
             direct_to_fix: None,
+            filed_route_waypoints: Vec::new(),
+            filed_route_index: 0,
             assigned_altitude_ft: None,
             assigned_speed_kt: None,
             cleared_approach: false,
@@ -289,6 +291,8 @@ impl Simulation {
             altitude_ft: APPROACH_SPAWN_DISTANCE_M * GLIDESLOPE_FT_PER_M,
             assigned_heading_deg: None,
             direct_to_fix: None,
+            filed_route_waypoints: Vec::new(),
+            filed_route_index: 0,
             assigned_altitude_ft: None,
             assigned_speed_kt: None,
             cleared_approach: false,
@@ -481,6 +485,7 @@ impl Simulation {
             Clearance::DirectToDestination => {
                 ac.assigned_heading_deg = None;
                 ac.direct_to_fix = None;
+                ac.filed_route_index = ac.filed_route_waypoints.len();
                 ac.flight_plan.route = format!(
                     "{} DCT {}",
                     ac.flight_plan.origin, ac.flight_plan.destination
@@ -628,9 +633,22 @@ impl Simulation {
                             {
                                 ac.direct_to_fix = None;
                             }
+                        } else if let Some(fix) = ac.filed_route_waypoints.get(ac.filed_route_index) {
+                            if crate::airport_coords::route_point_xy(fix, airport_lat, airport_lon)
+                                .is_some_and(|(fix_x, fix_y)| {
+                                    (fix_x - ac.x).hypot(fix_y - ac.y)
+                                        <= CENTER_FIX_ARRIVAL_RADIUS_M
+                                })
+                            {
+                                ac.filed_route_index += 1;
+                            }
                         }
                     }
-                    let waypoint = ac.direct_to_fix.as_ref().and_then(|fix| {
+                    let active_route_point = ac
+                        .direct_to_fix
+                        .as_ref()
+                        .or_else(|| ac.filed_route_waypoints.get(ac.filed_route_index));
+                    let waypoint = active_route_point.and_then(|fix| {
                         crate::airport_coords::route_point_xy(fix, airport_lat, airport_lon)
                     });
                     let direct_heading = if ac.altitude_ft >= DEPARTURE_DIRECT_TO_ALT_FT

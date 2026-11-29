@@ -16,6 +16,11 @@ fn coordinates() -> &'static HashMap<String, [f64; 2]> {
     })
 }
 
+/// Geographic point for an airport or published en-route waypoint.
+pub fn geographic_point(identifier: &str) -> Option<[f64; 2]> {
+    coordinates().get(&identifier.to_ascii_uppercase()).copied()
+}
+
 /// Convert a known destination airport's geographic point into the current
 /// airport's local equirectangular meter plane, matching the converter's
 /// projection used by the surface graph.
@@ -24,7 +29,7 @@ pub fn route_point_xy(
     reference_lat: f64,
     reference_lon: f64,
 ) -> Option<(f64, f64)> {
-    let [lat, lon] = coordinates().get(&identifier.to_ascii_uppercase()).copied()?;
+    let [lat, lon] = geographic_point(identifier)?;
     let radius_m = 6_378_137.0;
     let x = (lon - reference_lon).to_radians() * radius_m * reference_lat.to_radians().cos();
     let y = (lat - reference_lat).to_radians() * radius_m;

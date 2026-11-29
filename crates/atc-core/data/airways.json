@@ -1,0 +1,181 @@
+{
+  "effective_date": "2026-11-26",
+  "routes": {
+    "M130": [
+      "GATRI",
+      "IXUBI",
+      "ASRIS",
+      "ODRUB",
+      "BAVMO",
+      "XEVLO",
+      "SOPEB",
+      "KOFUT",
+      "TOHAT"
+    ],
+    "N156": [
+      "RUDAM",
+      "DEPUK"
+    ],
+    "T82": [
+      "RATMU",
+      "ARVEP"
+    ],
+    "T83": [
+      "LUSEP",
+      "OTPAL",
+      "NAPRU"
+    ],
+    "T95": [
+      "UGLUM",
+      "ETROD",
+      "ASRIS",
+      "UBIGA",
+      "UGMOR",
+      "EVSET"
+    ],
+    "T255": [
+      "DIVEG",
+      "RERBU",
+      "ATPEL",
+      "VAXUN",
+      "IXONO",
+      "LOBGA",
+      "NOPNI",
+      "RIBVU"
+    ],
+    "Y71": [
+      "DIVEG",
+      "DODEP",
+      "BAVMO"
+    ],
+    "Y75": [
+      "TEVRU",
+      "DIPUM",
+      "USUPO",
+      "ROMOP",
+      "OTLUD",
+      "OSKEK",
+      "ADEDO",
+      "MIMRU",
+      "ELPOP",
+      "SUVIB",
+      "RIBVU",
+      "ASLUP",
+      "NEPIX",
+      "APTEN",
+      "IBSAN",
+      "EVIMI",
+      "GITEV"
+    ],
+    "Y77": [
+      "TADOX",
+      "ABOXU",
+      "BAVMO"
+    ],
+    "Y81": [
+      "PENIV",
+      "SAFEK",
+      "LOFAD",
+      "XEVLO"
+    ],
+    "Y86": [
+      "LUSEP",
+      "ERNUT",
+      "IBOSU",
+      "BEPEM",
+      "ATSEN",
+      "GOSVA",
+      "ELSOV",
+      "XEVLO",
+      "ABOXU",
+      "DODEP",
+      "OTBAR",
+      "MIKNU",
+      "EVSET",
+      "GULDU",
+      "UPEDU",
+      "RENVI",
+      "ULROM",
+      "OSLIT",
+      "TUGPU",
+      "GITEV"
+    ],
+    "Y232": [
+      "IDEPI",
+      "TUSBI",
+      "ADOPO"
+    ],
+    "Y349": [
+      "UXADA",
+      "AMROT"
+    ],
+    "Y351": [
+      "RUDAM",
+      "NOELA"
+    ],
+    "Y357": [
+      "NEPEK",
+      "EVLIT"
+    ],
+    "Y358": [
+      "VEPIN",
+      "ROKVI"
+    ],
+    "Y359": [
+      "VEPIN",
+      "ARLOM"
+    ],
+    "Y361": [
+      "NEPEK",
+      "NISVI"
+    ],
+    "Y362": [
+      "LAKUT",
+      "AMROT",
+      "ENETI"
+    ],
+    "Y363": [
+      "LAKUT",
+      "PEKUX",
+      "IBVUT"
+    ],
+    "Y364": [
+      "RIRIP",
+      "ODESO",
+      "LAKUT"
+    ],
+    "Y365": [
+      "POGOK",
+      "PEPIG",
+      "ADIVO"
+    ],
+    "Y366": [
+      "USITU",
+      "UMUGI",
+      "KUVEM"
+    ],
+    "Y367": [
+      "OLPED",
+      "EKNID",
+      "ABSER",
+      "NUNTO"
+    ],
+    "Y368": [
+      "OTKIL",
+      "BEVOM",
+      "IPMOT",
+      "LAKUT"
+    ],
+    "Y369": [
+      "REKDO",
+      "PISOX",
+      "NUNTO"
+    ],
+    "Y370": [
+      "EVADI",
+      "RUMEP",
+      "NIPIB",
+      "DIVAM"
+    ]
+  }
+}

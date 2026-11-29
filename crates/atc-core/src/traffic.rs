@@ -296,7 +296,13 @@ impl TrafficGenerator {
         {
             if let Some(ac) = sim.aircraft.get_mut(&callsign) {
                 ac.flight_plan.destination = other_airport.to_string();
-                ac.flight_plan.route = format!("{} DCT {}", sim.airport.icao, other_airport);
+                if let Some(route) = crate::airways::plan_route(&sim.airport.icao, other_airport) {
+                    ac.flight_plan.route = route.route;
+                    ac.filed_route_waypoints = route.waypoints;
+                    ac.filed_route_index = 0;
+                } else {
+                    ac.flight_plan.route = format!("{} DCT {}", sim.airport.icao, other_airport);
+                }
                 ac.flight_plan.wake_category = match wake_category {
                     Some('H') => WakeCategory::Heavy,
                     _ => WakeCategory::Medium,
